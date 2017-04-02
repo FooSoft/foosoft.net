@@ -1,0 +1,17 @@
+{{define "breadcrumbs"}}
+{{if and .Meta.CrumbParent .Meta.Crumbs}}
+<div>
+    <br>
+    <ol class="breadcrumb">
+        {{range .Meta.Crumbs.Ancestors}}
+        <li><a href="/{{.File.Path}}">{{.File.Meta.Title}}</a></li>
+        {{end}}
+        {{if .Meta.Title}}
+        <li class="active">{{.Meta.Title}}</li>
+        {{else if eq .Meta.Layout "tag"}}
+        <li class="active">Tagged &ldquo;{{.Meta.Tags.Index}}&rdquo;</li>
+        {{end}}
+    </ol>
+</div>
+{{end}}
+{{end}}

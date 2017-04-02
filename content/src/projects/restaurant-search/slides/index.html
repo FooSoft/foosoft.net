@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Restaurant Search</title>
+
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+
+        <link rel="stylesheet" href="reveal.js-3.2.0/css/reveal.css">
+        <link rel="stylesheet" href="reveal.js-3.2.0/css/theme/night.css" id="theme">
+        <link rel="stylesheet" href="reveal.js-3.2.0/lib/css/zenburn.css">
+    </head>
+    <body>
+        <div class="reveal">
+            <div class="slides">
+                <section>
+                    <h2>Restaurant Search with Predictive Multispace Queries</h2>
+
+                    <p>Alexei Alexandrovich Yatskov &bull; Keio University</p>
+
+                    <hr>
+
+                    <p><strong>Research Advisors</strong></p>
+                    <p>Yasushi Kiyoki &bull; Yoshiyasu Takefuji &bull; Kuniaki Mukai</p>
+
+                    <p><strong>This Presentation Online</strong></p>
+                    <p><a href="http://foosoft.net/research/search/slides">https://foosoft.net/research/search/slides</a></p>
+                </section>
+
+                <section>
+                    <h2>Research Objectives</h2>
+
+                    <ul>
+                        <li>Develop an interactive search space visualization system.</li>
+                        <li>Convey information which cannot be understood through text.</li>
+                        <li>Build a vector space using geophysical and informational properties (AKA <strong>features</strong>).</li>
+                        <li>Use live training data to improve the search efficiency.</li>
+                        <li>Design a knowledge import method for accessing data for compatibility with existing database systems.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Conferences and Publications</h2>
+
+                    <ul>
+                        <li>Presented in Brussels, Belgium at <strong>iiWAS 2015</strong>.</li>
+                        <li>Published by <strong>ACM</strong> (<code>ISBN 978-1-4503-3491-4/15/12</code>).</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <section>
+                        <h1>Why Change Search?</h1>
+                    </section>
+
+                    <section>
+                        <h2>Sometimes too few results&hellip;</h2>
+
+                        <p><img src="img/search_no_results.jpg" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Sometimes too many results&hellip;</h2>
+
+                        <p><img src="img/search_many_results.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>&hellip;and importantly&hellip;</h2>
+
+                        <ul>
+                            <li>User is limited to performing <strong>one query at a time</strong>.</li>
+                            <li>Cognitive gap exists between query and results.</li>
+                            <li>Difficult to leverage knowledge of peer users.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Search in the real world&hellip;</h2>
+
+                        <p><img src="img/stock_crowd.jpg" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Search on the internet&hellip;</h2>
+
+                        <p><img src="img/stock_computer.jpg" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Root of the Problem</h2>
+
+                        <ul>
+                            <li>
+                                Difficult to qualitatively comprehend the data:
+                                <ul>
+                                    <li>What are the contents of the search space?</li>
+                                    <li>Why do I get get unsatisfactory results?</li>
+                                    <li>How do I improve my search query?</li>
+                                    <li>What are similar users are searching for?</li>
+                                </ul>
+                            </li>
+                            <li class="fragment">
+                                Frustrated users are left with few options:
+                                <ul>
+                                    <li>Give up trying to find an optimal result.</li>
+                                    <li>Settle for search by trial and error.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Analogy: Find the Red Nose</h2>
+
+                        <p><img src="img/example_reindeer.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Traditional Search</h2>
+
+                        <p><img src="img/example_traditional_search.png" alt></p>
+
+                        <h3>User executes many queries directly:</h3>
+                        <ul>
+                            <li>Server executes one search operation per query.</li>
+                            <li>Finding a desired result may take a long time.</li>
+                            <li>No feedback on how to improve search parameters.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Reactive Search</h2>
+
+                        <p><img src="img/example_reactive_search.png" alt></p>
+
+                        <h3>User executes many queries indirectly:</h3>
+                        <ul>
+                            <li>Server executes thousands of searches for the user.</li>
+                            <li>Coarse representation of search space is created.</li>
+                            <li>Possible to quickly narrow down on desired result.</li>
+                        </ul>
+                    </section>
+                </section>
+
+                <section>
+                    <section>
+                        <h1>Search Technology Overview</h1>
+                    </section>
+
+                    <section>
+                        <h2>Search System</h2>
+
+                        <ul>
+                            <li>Client software implemented as an HTML5 web application.</li>
+                            <li>Server software developed in Go, runs on Linux (Ubuntu).</li>
+                            <li>Knowledge importer software written as a Go application.</li>
+                            <li>Live search data used to group users with matching interests.</li>
+                            <li>System scales to work with spaces of arbitrary dimensionality.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Web Frameworks</h2>
+                        <dl>
+                            <dt>Bootstrap</dt>
+                            <dd>user interface widgets</dd>
+
+                            <dt>Handlebars.js</dt>
+                            <dd>templating engine</dd>
+
+                            <dt>SQLite</dt>
+                            <dd>database engine</dd>
+
+                            <dt>Snap.svg</dt>
+                            <dd>vector scalar graphics library</dd>
+
+                            <dt>Tinycolor</dt>
+                            <dd>color transformation library</dd>
+
+                            <dt>Underscore.js</dt>
+                            <dd>JavaScript utility library</dd>
+
+                            <dt>jQuery</dt>
+                            <dd>DOM manipulation and AJAX</dd>
+                        </dl>
+                    </section>
+
+                    <section>
+                        <h2>Network Architecture</h2>
+
+                        <ul>
+                            <li>Responsive interface realized through <strong>AJAX queries</strong>.</li>
+                            <li>System implements a <strong>stateless</strong>, RESTful API.</li>
+                        </ul>
+
+                        <p><img src="img/system_architecture.png" alt></p>
+                    </section>
+                </section>
+
+                <section>
+                    <section>
+                        <h1>Restaurant Data</h1>
+                    </section>
+
+                    <section>
+                        <h2>Search Space</h2>
+
+                        <ul>
+                            <li>Restaurant data is represented in a <strong>six-dimensional</strong> space.</li>
+                            <li>
+                                Vectors, known as <strong>features</strong> indicate <strong>content position</strong>:
+                                <ul>
+                                    <li>
+                                        <strong>Informational</strong> features
+                                        <ul>
+                                            <li><code>accommodating</code></li>
+                                            <li><code>affordable</code></li>
+                                            <li><code>atmospheric</code></li>
+                                            <li><code>delicious</code></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <strong>Contextual</strong> features
+                                        <ul>
+                                            <li><code>accessible</code></li>
+                                            <li><code>nearby</code></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Real Data Obstacles</h2>
+
+                        <ul>
+                            <li>Existing data must be converted to our semantic database format.</li>
+                            <li>Restaurant rating and organisation schemes vary from site to site.</li>
+                            <li>Companies have little interest in making their data accessible.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>General Solution</h2>
+
+                        <ul>
+                            <li>Develop a custom, <strong>data-driven</strong> semantic knowledge importer.</li>
+                            <li>Site structure and rating details are stored as <strong>profile data</strong>.</li>
+                            <li>Profiles automatically selected based on provided review URLs.</li>
+                        </ul>
+
+                        <p><img src="img/system_importer.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Formalizing Navigation</h2>
+
+                        <ul>
+                            <li>
+                                Websites have <strong>index pages</strong>, <strong>review pages</strong>, and <strong>pagers</strong>.
+                                <ul>
+                                    <li><em>Index pages</em> contain links to a subset of <em>review pages</em>.</li>
+                                    <li><em>Pagers</em> allow users to navigate between <em>index pages</em>.</li>
+                                    <li><em>Review pages</em> contain detailed restaurant information.</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <p>
+                            <img src="img/site_yelp_pager.png" width="500" height="186" alt>
+                            <img src="img/site_yelp_review.png" width="300" height="260" alt>
+                        </p>
+                    </section>
+
+                    <section>
+                        <h2>Import Logic</h2>
+
+                        <p><img src="img/system_flow.png" alt></p>
+
+                        <p>Most review sites can be processed with a <strong>common method</strong>!</p>
+                    </section>
+
+                    <section>
+                        <h2>Selective Knowledge Extraction</h2>
+
+                        <ul>
+                            <li>Useful data is buried deep inside web site layout.</li>
+                            <li>Apply <strong>knowledge selectors</strong> to extract it:
+                                <ul>
+                                    <li><strong>CSS selectors</strong> are used to locate an <em>HTML element</em>.</li>
+                                    <li><strong>Attribute selectors</strong> are used to specify an <em>element property</em>.</li>
+                                    <li><strong>Regular expressions</strong> are used to post-process <em>element data</em>.</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+<pre class="fragment highlight-current-blue">
+[index.next]
+    path = "div.deckTools.btm a.nav.next.rndBtn.rndBtnGreen.taLnk"
+    attr = "href"
+</pre>
+<pre class="fragment highlight-current-blue">
+[item.count]
+    path = "h3.reviews_header"
+    regEx = "^(\\d+)"
+</pre>
+                    </section>
+
+                    <section>
+                        <h2>Content Vector Projection</h2>
+
+                        <ul>
+                            <li>
+                                Ratings are mapped onto an orthogonal vector space:
+                                <ul>
+                                    <li>Restaurant review sites have <strong>unique rating scales</strong>.</li>
+                                    <li><strong>Profiles</strong> express ratings in terms of core features.</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <pre>
+[item.props.service]
+    accommodating = 1.0
+    affordable = 0.0
+    atmospheric = 0.0
+    delicious = 0.0
+    scale = 5.0
+    path = "dl#js-rating-detail > dd:nth-child(4)"
+                        </pre>
+                    </section>
+
+                    <section>
+                        <h2>Sample Profile for &ldquo;Yelp&rdquo; </h2>
+
+<pre class="fragment highlight-current-blue">
+name = "yelp"
+domains = ["www.yelp.co.jp"]
+</pre>
+<pre class="fragment highlight-current-blue">
+[index.items]
+    path = "a.biz-name"
+    attr = "href"
+
+[index.next]
+    path = "a.next"
+    attr = "href"
+</pre>
+<pre class="fragment highlight-current-blue">
+[item.name]
+    path = "h1.biz-page-title"
+
+[item.address]
+    path = "div.media-story address"
+
+[item.count]
+    path = "span.review-count > span"
+</pre>
+<pre class="fragment highlight-current-blue">
+[item.props]
+    [item.props.overall]
+        accommodating = 1.0
+        affordable = 1.0
+        atmospheric = 1.0
+        delicious = 1.0
+        scale = 5.0
+        path = "#wrap > div.biz-country-jp > div > div.top-shelf > [...] > div > i"
+        regEx = "^([0-9]*\\.?[0-9]+)"
+        attr = "title"
+</pre>
+                    </section>
+
+                    <section>
+                        <h2>Our Data Sources</h2>
+
+                        <p>
+                            <img src="img/logo_tripadvisor.png" alt>
+                            <img src="img/logo_tabelog.png" alt>
+                            <img src="img/logo_yelp.png" alt>
+                        </p>
+
+                        <p>&hellip;different rating systems, site designs, and users!</p>
+                    </section>
+
+                    <section>
+                        <h2>Tabelog</h2>
+
+                        <p><img src="img/site_tabelog.png" width="500" height="526" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Yelp</h2>
+
+                        <p><img src="img/site_yelp.png" width="500" height="526" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>TripAdvisor</h2>
+
+                        <p><img src="img/site_tripadvisor.png" width="500" height="526" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Data Overview</h2>
+
+                        <ul>
+                            <li>Over <strong>1500 unique</strong> restaurant entries converted and stored.</li>
+                            <li>Over <strong>5.5 gigabytes</strong> of web data scraped and geocoded.</li>
+                            <li>Restaurants joined based on <strong>name</strong>, <strong>latitude</strong>, and <strong>longitude</strong>.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Problems Encountered</h2>
+
+                        <p class="fragment"><img src="img/problem_banned.png" alt></p>
+                        <p class="fragment"><img src="img/problem_blocked.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Data Representation</h2>
+
+                        <ul>
+                            <li>All data is stored on sever in an <strong>SQLite database</strong>.</li>
+                            <li>
+                                Primary database tables are:
+                                <ul>
+                                    <li><code>reviews</code> &rArr; review data</li>
+                                    <li><code>categories</code> &rArr; user <em>categories</em></li>
+                                    <li><code>history</code> &rArr; review access <em>history</em></li>
+                                    <li><code>historyGroups</code> &rArr; <em>history</em> to <em>category</em> grouping</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+                </section>
+
+                <section>
+                    <section>
+                        <h1>User Interaction</h1>
+                    </section>
+
+                    <section>
+                        <h2>Rendering Dimensionality</h2>
+
+                        <ul>
+                            <li>Multidimensional spaces are difficult to imagine and visualize.</li>
+                            <li>Parameterized projections of <strong>content</strong> and <strong>compatibility</strong> make dimensional simplification possible (AKA <strong>shadowing</strong>).</li>
+                        </ul>
+
+                        <div class="fragment">
+                            <p><img src="img/system_density.png" style="float: right; background-color: #ffffff" alt></p>
+
+                            <p><strong>Analogy Using a 2D Vector Space</strong></p>
+
+                            <p>For each axis (feature):</p>
+                            <ol>
+                                <li class="fragment highlight-current-blue">Select a static subspace.</li>
+                                <li class="fragment highlight-current-blue">Represent the axis with<br>a discrete function.</li>
+                                <li class="fragment highlight-current-blue">Gradually mutate the axis<br>value over the axis range.</li>
+                                <li class="fragment highlight-current-blue">Plot simplified projection<br>of the desired data<br>(<strong>data pressure</strong>).</li>
+                            </ol>
+                        </div>
+
+                    </section>
+
+                    <section>
+                        <h2>Projecting Data Pressure</h2>
+
+                        <p><img src="img/system_feature.png" style="background-color: #ffffff; float: right" alt></p>
+
+                        <ul>
+                            <li class="fragment">
+                                <strong>Data pressure</strong> is displayed for each<br>dimension as a gradient.
+                                <ul>
+                                    <li><strong>white</strong> &rArr; low pressure</li>
+                                    <li><strong>gray</strong> &rArr; medium pressure</li>
+                                    <li><strong>black</strong> &rArr; high pressure</li>
+                                </ul>
+                            </li>
+                            <li class="fragment">User can dynamically change<br>query parameters to modify the<br>number of results.</li>
+                            <li class="fragment">
+                                <strong>Query resolution</strong> can be improved<br>at the cost of performance.<br>
+                                <img src="img/system_resolution.png" style="background-color: #ffffff" alt>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Rejected Results are Important</h2>
+
+                        <p><img src="img/system_representation.png" alt></p>
+
+                        <p>Our system's secondary visual output increases user awareness.</p>
+                    </section>
+
+                    <!--
+                    <section>
+                        <h2>Minimum Score Selection</h2>
+
+                        <ul>
+                            <li>User relaxes or tightens search by adjusting a number:<p><img src="img/system_score.png" alt></p></li>
+                            <li class="fragment">Limitations of this approach:
+                                <ul>
+                                    <li>Not clear how to vary the results intelligently.</li>
+                                    <li>
+                                        Amount of change is difficult to predict:
+                                        <ul>
+                                            <li><em>Lower value</em> &rArr; more results?</li>
+                                            <li><em>Higher value</em> &rArr; less results?</li>
+                                        </ul>
+                                    </li>
+                                    <li>Unclear <em>heterogeneity</em> and <em>homogeneity</em> of the result set.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+                    -->
+
+                    <!--
+                    <section>
+                        <h2>Visualizing Data Grouping</h2>
+
+                        <p>Immediate feedback for changes to minimum score:</p>
+
+                        <p><img src="img/system_score_change.png" alt></p>
+                    </section>
+                    -->
+
+                    <section>
+                        <h2>Searching Content Space</h2>
+
+                        <p>Users browse restaurant reviews in a <strong>six-dimensional</strong> vector space.</p>
+
+                        <p><img src="img/system_query.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Parameter: &ldquo;<code>nearby</code>&rdquo;</h2>
+
+                        <ul>
+                            <li>Results vary in response to changes in position.</li>
+                            <li>
+                                Location accessible through JavaScript
+                                <ul>
+                                    <li>Hardware GPS enabled devices can get precise position.</li>
+                                    <li>Other devices rely on Geo-IP database for approximation.</li>
+                                </ul>
+                            </li>
+                            <li>Position is provided as <strong>latitude</strong> and <strong>longitude</strong>.</li>
+                            <li>Linearly mapped between closest and farthest restaurant.</li>
+                        </ul>
+
+                        <p><img src="img/system_eq_nearby.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Compute Distance to Address</h2>
+
+                        <p><img src="img/stock_greatcircle.png" style="float: right" alt></p>
+
+                        <ul>
+                            <li>Google Maps Geocoding API was<br>used to convert <strong>street address</strong> to<br><strong>latitude</strong> and <strong>longitude</strong> pairs.</li>
+                            <li>The <strong>haversine formula</strong> was applied to<br>efficiently approximate distance<br>between the user and the target.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Parameter: &ldquo;<code>accessibility</code>&rdquo;</h2>
+
+                        <ul>
+                            <li>Accessibility is the ease of getting to a restaurant location.</li>
+                            <li>We assume that the user is traveling via public transit (train).</li>
+                            <li>The user determines distance to walk from a <strong>JR East</strong> station.</li>
+                        </ul>
+
+                        <p><img src="img/system_eq_accessible.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Distance From Nearest Station</h2>
+
+                        <ul>
+                            <li>
+                                Distance from <strong>JR East</strong> stations precomputed for <strong>accessibility</strong>:
+                                <ul>
+                                    <li>623 stations were matched with restaurant locations.</li>
+                                    <li>Closest station name and distance is shown in results.</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <p><img src="img/stock_train.jpg" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Problems with Rating Systems</h2>
+
+                        <ul>
+                            <li class="fragment">
+                                User ratings are highly subjective and polarized; there are fewer negative reviews than positive and even fewer average reviews.<br>
+                                <img src="img/system_bias1.png" alt>
+                                <img src="img/system_bias2.png" alt>
+                            </li>
+                            <li class="fragment">
+                                Interest is an improved metric for expressing quality; modern social media does not feature ratings.<br>
+                                <img src="img/stock_like.png" alt>
+                                <img src="img/stock_plus.png" alt>
+                                <img src="img/stock_trending.png" alt>
+                            </li>
+                        </li>
+                        <li class="fragment">
+                            We avoid ratings, instead grouping users with similar preferences:
+                            <ul>
+                                <li>Similar opinions often translate to a shared tastes.</li>
+                                <li>Search based entirely on indirect recommendations is possible.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    </section>
+
+                    <section>
+                        <h2>Defining Compatibility Space</h2>
+
+                        <ul>
+                            <li>
+                                Use the profile editor to answer questions:
+                                <ul>
+                                    <li>Possible answers are <strong>agree</strong>, <strong>disagree</strong>, and <strong>neither</strong>.</li>
+                                    <li>Only need to answer questions that users find meaningful.</li>
+                                    <li>Unanswered questions are ignored in search.</li>
+                                    <li>Answer data is stored persistently in browser local storage.</li>
+                                </ul>
+                            </li>
+                            <li>
+                                Users are allowed to freely author new question categories:
+                                <ul>
+                                    <li>Limited overhead as only data for answered questions is used.</li>
+                                    <li>Irrelevant questions can be skipped by other users.</li>
+                                </ul>
+                            </li>
+                            <li>Unused question categories can be trivially deleted.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Building Compatibility Space</h2>
+
+                        <ul>
+                            <li>Each question category represents a dimension in the system.</li>
+                            <li>User answers correspond to axis values (limited to <code>-1</code>, <code>0</code>, and <code>1</code>).</li>
+                            <li>Deleting a question is only possible when axis is not referenced.</li>
+                        </ul>
+
+                        <p><img src="img/system_profile.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Using Profile Data</h2>
+
+                        <ul>
+                            <li>User sends profile to server when accessing restaurants via AJAX.</li>
+                            <li>Server uses profile data to position reviews in compatibility space.</li>
+                            <li>Other users perform search, sending their profile with query.</li>
+                            <li>Compatibility is computed between user profile and review.</li>
+                            <li>Users can switch between content and compatibility visualization.</li>
+                        </ul>
+
+                        <p><img src="img/system_display_type.png" alt></p>
+                    </section>
+
+                    <section>
+                        <h2>Map Display</h2>
+
+                        <p><img src="img/system_map.png" alt></p>
+                    </section>
+                </section>
+
+                <section>
+                    <video>
+                        <source data-src="video/presentation.mp4" type="video/mp4">
+                    </video>
+                </section>
+
+                <section>
+                    <h2>Try it out!</h2>
+
+                    <p>Prototype application is publicly accessible:</p>
+
+                    <p><a href="https://search.foosoft.net">https://search.foosoft.net</a></p>
+
+                    <p>Complete source code available on GitHub:</p>
+
+                    <p><a href="https://github.com/FooSoft/search">https://github.com/FooSoft/search</a></p>
+                </section>
+
+                <section>
+                    <h1>Thank you!</h1>
+                </section>
+            </div>
+        </div>
+
+        <script src="reveal.js-3.2.0/lib/js/head.min.js"></script>
+        <script src="reveal.js-3.2.0/js/reveal.js"></script>
+
+        <script>
+            Reveal.initialize({
+                progress: true,
+                history: true
+            });
+        </script>
+    </body>
+</html>

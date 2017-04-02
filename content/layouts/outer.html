@@ -1,0 +1,55 @@
+{{define "header"}}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/lib/bootstrap-3.3.7-dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="/lib/bootstrap-3.3.7-dist/css/bootstrap-theme.min.css">
+        <link rel="stylesheet" href="/lib/ekko-lightbox/ekko-lightbox.min.css">
+        <link rel="stylesheet" href="/main.css">
+        {{if .Meta.Title}}
+        <title>FooSoft Productions - {{.Meta.Title}}</title>
+        {{else if eq .Meta.Layout "tag"}}
+        <title>FooSoft Productions - Tagged "{{.Meta.Tags.Index}}"</title>
+        {{else if eq .Meta.Layout "index"}}
+        <title>FooSoft Productions - Index of /{{.Dir}}</title>
+        {{end}}
+    </head>
+    <body>
+{{end}}
+
+{{define "navbar"}}
+<nav class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a href="/" class="navbar-brand">FooSoft Productions</a>
+        </div>
+        <div class="navbar-collapse collapse" id="navbar">
+            <ul class="nav navbar-nav navbar-right">
+                {{$area := .Meta.Area}}
+                <li {{if $area}}{{if eq $area "home"}}class="active"{{end}}{{end}}><a href="/">Home</a></li>
+                <li {{if $area}}{{if eq $area "portfolio"}}class="active"{{end}}{{end}}><a href="/portfolio/">Portfolio</a></li>
+                <li {{if $area}}{{if eq $area "projects"}}class="active"{{end}}{{end}}><a href="/projects/">Projects</a></li>
+                <li {{if $area}}{{if eq $area "tags"}}class="active"{{end}}{{end}}><a href="/tags/">Tags</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+{{end}}
+
+{{define "footer"}}
+    <script src="/lib/jquery-2.2.4.min.js"></script>
+    <script src="/lib/bootstrap-3.3.7-dist/js/bootstrap.min.js"></script>
+    <script src="/lib/ekko-lightbox/ekko-lightbox.min.js"></script>
+    <script src="/main.js"></script>
+
+    </body>
+</html>
+{{end}}

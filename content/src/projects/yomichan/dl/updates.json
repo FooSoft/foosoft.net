@@ -1,0 +1,16 @@
+{
+    "addons": {
+        "yomichan-live@foosoft.net": {
+            "updates": [
+                {
+                    "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan-1.1.10-an+fx-windows.xpi",
+                    "version": "1.1.10"
+                },
+                {
+                    "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan-1.1.9-an+fx-windows.xpi",
+                    "version": "1.1.9"
+                }
+            ]
+        }
+    }
+}
