@@ -3,7 +3,7 @@ Area = "projects"
 CrumbParent = "projects"
 GitHub = "zero-epwing"
 Layout = "page"
-Tags = ["c", "epwing", "jansson", "japanese", "libeb", "mit license", "zero-epwing"]
+Tags = ["c", "epwing", "jansson", "japanese", "libeb", "gpl license", "zero-epwing"]
 Title = "Zero-EPWING"
 +++
 
@@ -93,4 +93,4 @@ The bitmaps for these font glyphs can be dumped by executing this application wi
 
 ## License ##
 
-MIT
+GPL
