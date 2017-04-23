@@ -26,11 +26,11 @@ contributions are welcome.
 
 ## Installation ##
 
-Yomichan Import is currently available for Linux, Mac OS X, and Windows:
+Yomichan Import is currently available for Linux, Mac OS X, and Windows (64 bit builds only):
 
-*   [yomichan-import_linux.tar.gz](dl/yomichan-import_linux.tar.gz) (GTK+ 3 required for GUI)
+*   [yomichan-import_linux.tar.gz](dl/yomichan-import_linux.tar.gz): (GTK+ 3 required for GUI)
 *   [yomichan-import_darwin.tar.gz](dl/yomichan-import_darwin.tar.gz)
-*   [yomichan-import_windows.zip](dl/yomichan-import_windows.zip)
+*   [yomichan-import_windows.zip](dl/yomichan-import_windows.zip) (Vista and up, no console output)
 
 ## Usage ##
 
