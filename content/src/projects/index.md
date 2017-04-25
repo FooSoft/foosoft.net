@@ -3,7 +3,6 @@ Area = "projects"
 CrumbName = "projects"
 CrumbParent = "home"
 Layout = "page"
-Node = "projects"
 Title = "Projects"
 +++
 
