@@ -39,6 +39,32 @@ Yomichan provides advanced features not available in other browser-based diction
     review process can take several months to complete, the approved version of the extension is often out of date. If
     you are interested in using the latest and greatest version, please consider using the [locally hosted](dl/latest.xpi) version instead.
 
+## Dictionaries ##
+
+There are three free Japanese dictionaries available for Yomichan, with two of them having versions with glossaries in
+different languages. You must download and import the dictionaries you wish to use in order to enable Yomichan
+definition lookups. If you have proprietary EPWING dictionaries that you would like to use, please see the [Yomichan
+Import](../yomichan-import) page to learn how to convert and import them into Yomichan.
+
+*   **JMdict** (Japanese vocabulary)
+    *   [Dutch](dl/dict/jmdict_dutch.zip)
+    *   [English](dl/dict/jmdict_english.zip)
+    *   [French](dl/dict/jmdict_french.zip)
+    *   [German](dl/dict/jmdict_german.zip)
+    *   [Hungarian](dl/dict/jmdict_hungarian.zip)
+    *   [Italian](dl/dict/jmdict_italian.zip)
+    *   [Russian](dl/dict/jmdict_russian.zip)
+    *   [Slovenian](dl/dict/jmdict_slovenian.zip)
+    *   [Spanish](dl/dict/jmdict_spanish.zip)
+    *   [Swedish](dl/dict/jmdict_swedish.zip)
+*   **JMnedict** (Japanese names)
+    *   [Universal](dl/dict/jmnedict.zip)
+*   **KANJIDIC** (Japanese Kanji)
+    *   [English](dl/dict/kanjidic_english.zip)
+    *   [French](dl/dict/kanjidic_french.zip)
+    *   [Portuguese](dl/dict/kanjidic_portuguese.zip)
+    *   [Spanish](dl/dict/kanjidic_spanish.zip)
+
 ## Basic Usage ##
 
 1.  Click on the ![](img/yomichan-icon.png) icon in the browser toolbar to open the Yomichan actions dialog.
