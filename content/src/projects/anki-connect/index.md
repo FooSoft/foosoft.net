@@ -84,18 +84,16 @@ ankiInvoke('version').then(response => {
 Or using [`curl`](https://curl.haxx.se):
 
 ```
-curl localhost:8765 -X POST -d '{"action": "version", "params": {}}'
+curl localhost:8765 -X POST -d '{"action": "version"}'
 ```
 
 ### Supported Actions ###
 
-Below is a list of currently supported actions. Note that the sample requests are written here as JavaScript objects
-rather than raw JSON. If you are writing raw requests be sure to send valid JSON (i.e. quote all keys and strings with
-`"`, and remove any comments).
+Below is a list of currently supported actions. Requests with invalid actions or parameters will a return `null` result.
 
 *   **version**
 
-    Gets the version of the API exposed by this plugin. Currently versions `1` through `3` are defined.
+    Gets the version of the API exposed by this plugin. Currently versions `1` through `4` are defined.
 
     This should be the first call you make to make sure that your application and AnkiConnect are able to communicate
     properly with each other. New versions of AnkiConnect will backwards compatible; as long as you are using actions
@@ -104,14 +102,13 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'version',
-        params: {}
+        "action": "version"
     }
     ```
 
     *Sample response*:
     ```
-    3
+    4
     ```
 *   **deckNames**
 
@@ -120,16 +117,14 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'deckNames',
-        params: {}
+        "action": "deckNames"
     }
     ```
 
     *Sample response*:
     ```
     [
-        'Default',
-        /* ... */
+        "Default"
     ]
     ```
 
@@ -140,17 +135,15 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'modelNames',
-        params: {}
+        "action": "modelNames"
     }
     ```
 
     *Sample response*:
     ```
     [
-        'Basic',
-        'Basic (and reversed card)',
-        /* ... */
+        "Basic",
+        "Basic (and reversed card)"
     ]
     ```
 
@@ -161,9 +154,9 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'modelFieldNames',
-        params: {
-            modelName: 'Basic'
+        "action": "modelFieldNames",
+        "params": {
+            "modelName": "Basic"
         }
     }
     ```
@@ -171,9 +164,8 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample response*:
     ```
     [
-        'Front',
-        'Back',
-        /* ... */
+        "Front",
+        "Back"
     ]
     ```
 
@@ -190,24 +182,22 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'addNote',
-        params: {
-            note: {
-                deckName: 'Default',
-                modelName: 'Basic',
-                fields: {
-                    Front: 'front content',
-                    Back: 'back content',
-                    /* ... */
+        "action": "addNote",
+        "params": {
+            "note": {
+                "deckName": "Default",
+                "modelName": "Basic",
+                "fields": {
+                    "Front": "front content",
+                    "Back": "back content",
                 },
-                tags: [
-                    'yomichan',
-                    /* ... */
+                "tags": [
+                    "yomichan",
                 ],
-                audio: /* optional */ {
-                    url: 'https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kanji=猫&kana=ねこ',
-                    filename: 'yomichan_ねこ_猫.mp3',
-                    skipHash: '7e2c2f954ef6051373ba916f000168dc'
+                "audio": {
+                    "url": "https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kanji=猫&kana=ねこ",
+                    "filename": "yomichan_ねこ_猫.mp3",
+                    "skipHash": "7e2c2f954ef6051373ba916f000168dc"
                 }
             }
         }
@@ -228,28 +218,25 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'addNotes',
-        params: {
-            notes: [
+        "action": "addNotes",
+        "params": {
+            "notes": [
                 {
-                    deckName: 'Default',
-                    modelName: 'Basic',
-                    fields: {
-                        Front: 'front content',
-                        Back: 'back content',
-                        /* ... */
+                    "deckName": "Default",
+                    "modelName": "Basic",
+                    "fields": {
+                        "Front": "front content",
+                        "Back": "back content"
                     },
-                    tags: [
-                        'yomichan',
-                        /* ... */
+                    "tags": [
+                        "yomichan"
                     ],
-                    audio: /* optional */ {
-                        url: 'https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kanji=猫&kana=ねこ',
-                        filename: 'yomichan_ねこ_猫.mp3',
-                        skipHash: '7e2c2f954ef6051373ba916f000168dc'
+                    "audio": {
+                        "url": "https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kanji=猫&kana=ねこ",
+                        "filename": "yomichan_ねこ_猫.mp3",
+                        "skipHash": "7e2c2f954ef6051373ba916f000168dc"
                     }
-                },
-                /* ... */
+                }
             ]
         }
     }
@@ -259,8 +246,7 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     ```
     [
         1496198395707,
-        null,
-        /* ... */
+        null
     ]
     ```
 
@@ -272,23 +258,20 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'canAddNotes',
-        params: {
-            notes: [
+        "action": "canAddNotes",
+        "params": {
+            "notes": [
                 {
-                    deckName: 'Default',
-                    modelName: 'Basic',
-                    fields: {
-                        Front: 'front content',
-                        Back: 'back content',
-                        /* ... */
+                    "deckName": "Default",
+                    "modelName": "Basic",
+                    "fields": {
+                        "Front": "front content",
+                        "Back": "back content"
                     },
-                    tags: [
-                        'yomichan',
-                        /* ... */
+                    "tags": [
+                        "yomichan"
                     ]
-                },
-                /* ... */
+                }
             ]
         }
     }
@@ -297,8 +280,7 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample response*:
     ```
     [
-        true,
-        /* ... */
+        true
     ]
     ```
 
@@ -309,9 +291,9 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'guiBrowse',
-        params: {
-            query: 'deck:current'
+        "action": "guiBrowse",
+        "params": {
+            "query": "deck:current"
         }
     }
     ```
@@ -321,8 +303,7 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     [
         1494723142483,
         1494703460437,
-        1494703479525,
-        /* ... */
+        1494703479525
     ]
     ```
 
@@ -333,14 +314,88 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'guiAddCards',
-        params: {}
+        "action": "guiAddCards"
     }
     ```
 
     *Sample response*:
     ```
     null
+    ```
+
+*   **guiCurrentCard**
+
+    Returns information about the current card or `null` if not in review mode.
+
+    *Sample request*:
+    ```
+    {
+        "action": "guiCurrentCard"
+    }
+    ```
+
+    *Sample response*:
+    ```
+    {
+        "answer": "back content",
+        "question": "front content",
+        "deckName": "Default",
+        "modelName": "Basic",
+        "cardId": 1498938915662,
+        "buttons": [1, 2, 3]
+    }
+    ```
+
+*   **guiShowQuestion**
+
+    Shows question text for the current card; returns `true` if in review mode or `false` otherwise.
+
+    *Sample request*:
+    ```
+    {
+        "action": "guiShowQuestion"
+    }
+    ```
+
+    *Sample response*:
+    ```
+    true
+    ```
+
+*   **guiShowAnswer**
+
+    Shows answer text for the current card; returns `true` if in review mode or `false` otherwise.
+
+    *Sample request*:
+    ```
+    {
+        "action": "guiShowAnswer"
+    }
+    ```
+
+    *Sample response*:
+    ```
+    true
+    ```
+
+*   **guiAnswerCard**
+
+    Answers the current card; returns `true` if succeeded or `false` otherwise. Note that the answer for the current
+    card must be displayed before before any answer can be accepted by Anki.
+
+    *Sample request*:
+    ```
+    {
+        "action": "guiAnswerCard",
+        "params": {
+            "ease": 1
+        }
+    }
+    ```
+
+    *Sample response*:
+    ```
+    true
     ```
 
 *   **upgrade**
@@ -352,8 +407,7 @@ rather than raw JSON. If you are writing raw requests be sure to send valid JSON
     *Sample request*:
     ```
     {
-        action: 'upgrade',
-        params: {}
+        "action": "upgrade"
     }
     ```
 
