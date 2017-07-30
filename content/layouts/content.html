@@ -62,7 +62,9 @@
 
     <ul class="list-unstyled">
         {{range .Meta.Files}}
-        <li><span class="glyphicon {{if .IsDir}}glyphicon-folder-close{{else}}glyphicon-file{{end}}"></span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></li>
+        {{if .IsDir}}<strong>{{end}}
+        <li><a href="/{{.Path}}">{{.Name}}</a></li>
+        {{if .IsDir}}</strong>{{end}}
         {{end}}
     </ul>
 </div>
