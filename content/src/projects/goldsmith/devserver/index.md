@@ -58,4 +58,4 @@ func main() {
 
 ## License ##
 
-GPL
+MIT
