@@ -12,18 +12,10 @@ into the action adventure genre, and follows the storyline of the Disney movie. 
 campaign, this title features a co-op multi-player mode and three mini-games: *Walk the Plank*, *Shoot the Monkey*, and
 *Boom Barge*.
 
-Release date
-:   June 27, 2006
-
-Platform
-:   [Nintendo DS](http://www.nintendo.com/channel/ds/)
-
-Developers
-:   [Griptonite Games](http://en.wikipedia.org/wiki/Griptonite_Games)
-:   [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment)
-
-Publisher
-:   [Buena Vista Games](http://www.buenavistagames.com/)
+*   **Release date**: June 27, 2006
+*   **Platform(s)**: [Nintendo DS](http://www.nintendo.com/channel/ds/)
+*   **Developer(s)**: [Griptonite Games](http://en.wikipedia.org/wiki/Griptonite_Games), [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment)
+*   **Publisher**: [Buena Vista Games](http://www.buenavistagames.com/)
 
 ## Accomplishments ##
 

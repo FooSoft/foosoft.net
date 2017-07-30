@@ -18,74 +18,35 @@ code contributions and suggestions.
 
 These projects are ready to be used, but are still under active development.
 
-[AnkiConnect](/projects/anki-connect/)
-:   Anki plugin to expose a remote API for creating flash cards.
-
-[ArgWrap](/projects/vim-argwrap/)
-:   Wrap and unwrap function arguments, lists, and dictionaries in Vim.
-
-[Goldsmith](/projects/goldsmith/)
-:   Static pipeline-based website generator written in Go.
-
-[Homemaker](/projects/homemaker/)
-:   Efficiently manage your dot-file configuration settings.
-
-[Yomichan](/projects/yomichan/)
-:   Japanese pop-up dictionary extension for Chrome and Firefox.
-
-[Yomichan Import](/projects/yomichan-import/)
-:   External dictionary importer for the Yomichan browser extension.
-
-[Zero-EPWING](/projects/zero-epwing/)
-:   Sane data exporter for an insane dictionary format.
+*   [AnkiConnect](/projects/anki-connect/): anki plugin to expose a remote API for creating flash cards.
+*   [ArgWrap](/projects/vim-argwrap/): wrap and unwrap function arguments, lists, and dictionaries in Vim.
+*   [Goldsmith](/projects/goldsmith/): static pipeline-based website generator written in Go.
+*   [Homemaker](/projects/homemaker/): efficiently manage your dot-file configuration settings.
+*   [Yomichan](/projects/yomichan/): japanese pop-up dictionary extension for Chrome and Firefox.
+*   [Yomichan Import](/projects/yomichan-import/): external dictionary importer for the Yomichan browser extension.
+*   [Zero-EPWING](/projects/zero-epwing/): sane data exporter for an insane dictionary format.
 
 ## Complete ##
 
 These projects have either met or exceeded the goals I had envisioned for them.
 
-[AnkiJoy](/projects/ankijoy/)
-:   Gamepad input plugin for Anki on Linux-based systems.
-
-[BTAC](/projects/btac/)
-:   Colored ASCII art generator that I wrote a really long time ago.
-
-[HLM2 Wad Extract](/projects/hlm2-wad-extract/)
-:   Asset extractor for Hotline Miami 2 WAD files.
-
-[Kanji Frequency](/projects/kanji-frequency/)
-:   A frequency analysis of Kanji in the Japanese Wikipedia and various novels.
-
-[Mangle](/projects/mangle/)
-:   Manga processor for the Kindle e-book reader.
-
-[Metacall](/projects/metacall/)
-:   Cross platform C++ template-based IPC library.
-
-[Md2Vim](/projects/md2vim/)
-:   Tool for automatically converting markdown to vimdoc format.
-
-[Restaurant Search](/projects/restaurant-search/)
-:   Kansei-based semantic restaurant search engine prototype.
-
-[Scrawl](/projects/scrawl/)
-:   Command line CSS selector-based web scraper and downloader.
-
-[Tetrys](/projects/tetrys/)
-:   Simple Tetris clone written in Python.
-
-[Yomichan Anki](/projects/yomichan-anki/)
-:   Plugin for sentence/vocab mining Japanese books in Anki.
+*   [AnkiJoy](/projects/ankijoy/): gamepad input plugin for Anki on Linux-based systems.
+*   [BTAC](/projects/btac/): colored ASCII art generator that I wrote a really long time ago.
+*   [HLM2 Wad Extract](/projects/hlm2-wad-extract/): asset extractor for Hotline Miami 2 WAD files.
+*   [Kanji Frequency](/projects/kanji-frequency/): a frequency analysis of Kanji in the Japanese Wikipedia and various novels.
+*   [Mangle](/projects/mangle/): manga processor for the Kindle e-book reader.
+*   [Metacall](/projects/metacall/): cross platform C++ template-based IPC library.
+*   [Md2Vim](/projects/md2vim/): tool for automatically converting markdown to vimdoc format.
+*   [Restaurant Search](/projects/restaurant-search/): kansei-based semantic restaurant search engine prototype.
+*   [Scrawl](/projects/scrawl/): command line CSS selector-based web scraper and downloader.
+*   [Tetrys](/projects/tetrys/): simple Tetris clone written in Python.
+*   [Yomichan Anki](/projects/yomichan-anki/): plugin for sentence/vocab mining Japanese books in Anki.
 
 ## Abandoned ##
 
 These projects were abandoned due to lack of time or interest, but may be of use as reference.
 
-[Meganekko](/projects/meganekko/)
-:   Flash card program I created and used prior to switching to Anki.
-
-[Moonfall](/projects/moonfall/)
-:   Role playing game that combines farm simulation with survival horror.
-
-[Versioning FS](/projects/vfs/)
-:   Simple versioning file system created for Linux with FUSE.
+*   [Meganekko](/projects/meganekko/): flash card program I created and used prior to switching to Anki.
+*   [Moonfall](/projects/moonfall/): role playing game that combines farm simulation with survival horror.
+*   [Versioning FS](/projects/vfs/): simple versioning file system created for Linux with FUSE.
 

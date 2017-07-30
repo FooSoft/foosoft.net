@@ -24,18 +24,10 @@ working with my coworkers to help see it become an award winning, best selling r
 application stack for many years was an incredible learning experience for me; I acquired countless skills that shaped
 my career as a software engineer.
 
-Release date
-:   August 28, 2012
-
-Platforms
-:   Microsoft Windows
-:   Mac OS X
-
-Developer
-:   [ArenaNet](http://www.arena.net/)
-
-Publisher
-:   [NCsoft](http://us.ncsoft.com/en/)
+*   **Release date**: August 28, 2012
+*   **Platform(s)**: Microsoft Windows, Mac OS X
+*   **Developer(s)**: [ArenaNet](http://www.arena.net/)
+*   **Publisher**: [NCsoft](http://us.ncsoft.com/en/)
 
 ## Accomplishments ##
 

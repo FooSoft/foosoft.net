@@ -3,15 +3,14 @@
 {{template "navbar" .}}
 {{template "github" .}}
 <div class="container">
-    <div class="page-header">
-        <h1>
-            {{.Meta.Title}}
-            {{if .Meta.SubTitle}}
-            <small>{{.Meta.SubTitle}}</small>
-            {{end}}
-        </h1>
-        {{template "cloud" .}}
-    </div>
+    <h1>
+        {{.Meta.Title}}
+        {{if .Meta.SubTitle}}
+        <small>{{.Meta.SubTitle}}</small>
+        {{end}}
+    </h1>
+    {{template "cloud" .}}
+    <hr>
     {{.Meta.Content}}
     {{template "breadcrumbs" .}}
 </div>
@@ -22,9 +21,8 @@
 {{template "header" .}}
 {{template "navbar" .}}
 <div class="container">
-    <div class="page-header">
-        <h1>Tagged &ldquo;{{.Meta.Tags.Index}}&rdquo;</h1>
-    </div>
+    <h1>Tagged &ldquo;{{.Meta.Tags.Index}}&rdquo;</h1>
+    <hr>
     <ul>
         {{range (index .Meta.Tags.Info .Meta.Tags.Index).Files}}
         <li><a href="/{{.Path}}">{{.Meta.Title}}</a></li>
@@ -39,9 +37,8 @@
 {{template "header" .}}
 {{template "navbar" .}}
 <div class="container">
-    <div class="page-header">
-        <h1>Tags</h1>
-    </div>
+    <h1>Tags</h1>
+    <hr>
     <ul>
         {{range $key, $value := .Meta.TagState.Info}}
         <li><a href="/{{(index $.Meta.TagState.Info $key).Path}}">{{$key}}</a> ({{len $value.Files}})</li>
@@ -56,10 +53,7 @@
 {{template "header" .}}
 {{template "navbar" .}}
 <div class="container">
-    <div class="page-header">
-        <h1>Index of /{{.Dir}}</h1>
-    </div>
-
+    <h1>Index of /{{.Dir}}</h1>
     <ul class="list-unstyled">
         {{range .Meta.Files}}
         {{if .IsDir}}<strong>{{end}}
