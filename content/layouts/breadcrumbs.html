@@ -1,17 +1,16 @@
 {{define "breadcrumbs"}}
 {{if and .Meta.CrumbParent .Meta.Crumbs}}
 <div>
-    <br>
-    <ol class="breadcrumb">
+    <nav class="breadcrumb">
         {{range .Meta.Crumbs.Ancestors}}
-        <li><a href="/{{.File.Path}}">{{.File.Meta.Title}}</a></li>
+        <a href="/{{.File.Path}}" class="breadcrumb-item">{{.File.Meta.Title}}</a>
         {{end}}
         {{if .Meta.Title}}
-        <li class="active">{{.Meta.Title}}</li>
+        <span class="breadcrumb-item active">{{.Meta.Title}}</span>
         {{else if eq .Meta.Layout "tag"}}
-        <li class="active">Tagged &ldquo;{{.Meta.Tags.Index}}&rdquo;</li>
+        <span class="breadcrumb-item active">Tagged &ldquo;{{.Meta.Tags.Index}}&rdquo;</span>
         {{end}}
-    </ol>
+    </nav>
 </div>
 {{end}}
 {{end}}

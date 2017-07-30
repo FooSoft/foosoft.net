@@ -21,16 +21,19 @@
 {{end}}
 
 {{define "navbar"}}
-<nav class="navbar navbar-light bg-faded fixed-top navbar-toggleable-sm">
-    <div class="container">
-        <button type="button" class="navbar-toggler collapsed float-right hidden-md-up" data-toggle="collapse" data-target="#navbar">☰</button>
-        <a href="/" class="navbar-brand">FooSoft Productions</a>
-        <ul class="nav navbar-nav ml-auto">{{$area := .Meta.Area}}
-            <li eq="eq" home="home" class="nav-item"><a href="/" class="nav-link">Home</a></li>
-            <li eq="eq" portfolio="portfolio" class="nav-item"><a href="/portfolio/" class="nav-link">Portfolio</a></li>
-            <li eq="eq" projects="projects" class="nav-item"><a href="/projects/" class="nav-link">Projects</a></li>
-            <li eq="eq" tags="tags" class="nav-item"><a href="/tags/" class="nav-link">Tags</a></li>
-        </ul>
+<nav class="navbar navbar-toggleable-md navbar-inverse bg-inverse fixed-top">
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand" href="/">FooSoft Productions</a>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+            {{$area := .Meta.Area}}
+            <a class="nav-item nav-link {{if $area}}{{if eq $area "home"}}active{{end}}{{end}}" href="/">Home</a>
+            <a class="nav-item nav-link {{if $area}}{{if eq $area "portfolio"}}active{{end}}{{end}}" href="/portfolio/">Portfolio</a>
+            <a class="nav-item nav-link {{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}" href="/projects/">Projects</a>
+            <a class="nav-item nav-link {{if $area}}{{if eq $area "tags"}}active{{end}}{{end}}" href="/tags/">Tags</a>
+        </div>
     </div>
 </nav>
 {{end}}
