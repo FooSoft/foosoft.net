@@ -22,7 +22,7 @@ These projects are ready to be used, but are still under active development.
 *   [ArgWrap](/projects/vim-argwrap/): wrap and unwrap function arguments, lists, and dictionaries in Vim.
 *   [Goldsmith](/projects/goldsmith/): static pipeline-based website generator written in Go.
 *   [Homemaker](/projects/homemaker/): efficiently manage your dot-file configuration settings.
-*   [Yomichan](/projects/yomichan/): japanese pop-up dictionary extension for Chrome and Firefox.
+*   [Yomichan](/projects/yomichan/): Japanese pop-up dictionary extension for Chrome and Firefox.
 *   [Yomichan Import](/projects/yomichan-import/): external dictionary importer for the Yomichan browser extension.
 *   [Zero-EPWING](/projects/zero-epwing/): sane data exporter for an insane dictionary format.
 
