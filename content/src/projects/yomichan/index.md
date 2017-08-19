@@ -46,7 +46,7 @@ different languages. You must download and import the dictionaries you wish to u
 definition lookups. If you have proprietary EPWING dictionaries that you would like to use, please see the [Yomichan
 Import](../yomichan-import) page to learn how to convert and import them into Yomichan.
 
-*   **JMdict** (Japanese vocabulary)
+*   **[JMdict](http://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese vocabulary)
     *   [jmdict_dutch.zip](dl/dict/jmdict_dutch.zip)
     *   [jmdict_english.zip](dl/dict/jmdict_english.zip)
     *   [jmdict_french.zip](dl/dict/jmdict_french.zip)
@@ -57,13 +57,15 @@ Import](../yomichan-import) page to learn how to convert and import them into Yo
     *   [jmdict_slovenian.zip](dl/dict/jmdict_slovenian.zip)
     *   [jmdict_spanish.zip](dl/dict/jmdict_spanish.zip)
     *   [jmdict_swedish.zip](dl/dict/jmdict_swedish.zip)
-*   **JMnedict** (Japanese names)
+*   **[JMnedict](http://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese names)
     *   [jmnedict.zip](dl/dict/jmnedict.zip)
-*   **KANJIDIC** (Japanese Kanji)
+*   **[KANJIDIC](http://nihongo.monash.edu/kanjidic2/index.html)** (Japanese Kanji)
     *   [kanjidic_english.zip](dl/dict/kanjidic_english.zip)
     *   [kanjidic_french.zip](dl/dict/kanjidic_french.zip)
     *   [kanjidic_portuguese.zip](dl/dict/kanjidic_portuguese.zip)
     *   [kanjidic_spanish.zip](dl/dict/kanjidic_spanish.zip)
+*   **[KireiCake](https://kireicake.com/rikaicakes/)** (Japanese slang)
+    *   [kireicake.zip](dl/dict/kireicake.zip)
 
 ## Basic Usage ##
 
