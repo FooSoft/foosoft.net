@@ -22,7 +22,7 @@ The installation process is similar to that of other Anki plugins and can be acc
 
 Anki must be kept running in the background in order for other applications to be able to use AnkiConnect. You can
 verify that AnkiConnect is running at any time by accessing [localhost:8765](http://localhost:8765) in your browser. If
-the server is running, you should see the message *AnkiConnect v.3* displayed in your browser window.
+the server is running, you should see the message *AnkiConnect v.5* displayed in your browser window.
 
 ### Notes for Windows Users ###
 
@@ -52,13 +52,18 @@ AnkiConnect exposes Anki features to external applications via an easy to use
 initialize a minimal HTTP sever running on port 8765 every time Anki executes. Other applications (including browser
 extensions) can then communicate with it via HTTP POST requests.
 
+By default, AnkiConnect will only bind the HTTP server to the `127.0.0.1` IP address, so that you will only be able to
+access it from the same host on which it is running. If you need to access it over a network, you can set the
+environment variable `ANKICONNECT_BIND_ADDRESS` to change the binding address. For example, you can set it to `0.0.0.0`
+in order to bind it to all network interfaces on your host.
+
 ### Sample Invocation ###
 
-Every request consists of a JSON-encoded object containing an *action*, and a set of contextual *parameters*. A simple
-example of a JavaScript application communicating with the extension is illustrated below:
+Every request consists of a JSON-encoded object containing an `action`, a `version`, and a set of contextual `params`. A
+simple example of a modern JavaScript application communicating with the extension is illustrated below:
 
 ```JavaScript
-function ankiInvoke(action, params={}) {
+function ankiInvoke(action, version, params={}) {
     return new Promise((resolve, reject) => {
         const xhr = new XMLHttpRequest();
         xhr.addEventListener('loadend', () => {
@@ -70,33 +75,59 @@ function ankiInvoke(action, params={}) {
         });
 
         xhr.open('POST', 'http://127.0.0.1:8765');
-        xhr.send(JSON.stringify({action, params}));
+        xhr.send(JSON.stringify({action, version, params}));
     });
 }
 
-ankiInvoke('version').then(response => {
-    window.alert(`detected API version: ${response}`);
-}).catch(error => {
-    window.alert(`could not get API version: ${error}`);
-});
+try {
+    const response = await ankiInvoke('deckNames', 5);
+    window.alert(`detected decks: ${response.result}`);
+} catch (e) {
+    window.alert(`error getting decks: ${response.error}`);
+}
 ```
 
-Or using [`curl`](https://curl.haxx.se):
+Or using [`curl`](https://curl.haxx.se) from the command line:
 
 ```
-curl localhost:8765 -X POST -d '{"action": "version"}'
+curl localhost:8765 -X POST -d '{"action": "deckNames", "version": 5}'
 ```
+
+AnkiConnect will respond with an object containing two fields: `result` and `error`. The `result` field contains the
+return value of the executed API, and the `error` field is a description of any exception thrown during API execution
+(the value `null` is used if execution completed successfully).
+
+*Sample successful response*:
+```
+{"result": ["Default", "Filtered Deck 1"], "error": null}
+```
+
+*Samples of failed responses*:
+```
+{"result": null, "error": "unsupported action"}
+```
+```
+{"result": null, "error": "guiBrowse() got an unexpected keyword argument 'foobar'"}
+```
+
+For compatibility with clients designed to work with older versions of AnkiConnect, failing to provide a `version` field
+in the request will make the version default to 4. Furthermore, when the provided version is level 4 or below, the API
+response will only contain the value of the `result`; no `error` field is available for error handling.
 
 ### Supported Actions ###
 
-Below is a list of currently supported actions. Requests with invalid actions or parameters will a return `null` result.
+Below is a comprehensive list of currently supported actions. Note that deprecated APIs will continue to function
+despite not being listed on this page as long as your request is labeled with a version number corresponding to when the
+API was available for use.
+
+#### Miscellaneous ####
 
 *   **version**
 
     Gets the version of the API exposed by this plugin. Currently versions `1` through `4` are defined.
 
     This should be the first call you make to make sure that your application and AnkiConnect are able to communicate
-    properly with each other. New versions of AnkiConnect will backwards compatible; as long as you are using actions
+    properly with each other. New versions of AnkiConnect are backwards compatible; as long as you are using actions
     which are available in the reported AnkiConnect version or earlier, everything should work fine.
 
     *Sample request*:
@@ -106,9 +137,27 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     4
+    ```
+
+*   **upgrade**
+
+    Displays a confirmation dialog box in Anki asking the user if they wish to upgrade AnkiConnect to the latest version
+    from the project's [master branch](https://raw.githubusercontent.com/FooSoft/anki-connect/master/AnkiConnect.py) on
+    GitHub. Returns a boolean value indicating if the plugin was upgraded or not.
+
+    *Sample request*:
+    ```
+    {
+        "action": "upgrade"
+    }
+    ```
+
+    *Sample result*:
+    ```
+    true
     ```
 
 *   **multi**
@@ -131,13 +180,15 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         ["Default"],
         [1494723142483, 1494703460437, 1494703479525]
     ]
     ```
+
+#### Decks ####
 
 *   **deckNames**
 
@@ -150,53 +201,96 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         "Default"
     ]
     ```
 
-*   **modelNames**
+*   **deckNamesAndIds**
 
-    Gets the complete list of model names for the current user.
+    Gets the complete list of deck names and their respective IDs for the current user.
 
     *Sample request*:
     ```
     {
-        "action": "modelNames"
+        "action": "deckNamesAndIds"
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
-    [
-        "Basic",
-        "Basic (and reversed card)"
-    ]
+    {
+        "Default": 1
+    }
     ```
 
-*   **modelFieldNames**
+*   **getDecks**
 
-    Gets the complete list of field names for the provided model name.
+    Accepts an array of card IDs and returns an object with each deck name as a key, and its value an array of the given
+    cards which belong to it.
 
     *Sample request*:
     ```
     {
-        "action": "modelFieldNames",
+        "action": "getDecks",
         "params": {
-            "modelName": "Basic"
+            "cards": [1502298036657, 1502298033753, 1502032366472]
         }
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
-    [
-        "Front",
-        "Back"
-    ]
+    {
+        "Default": [1502032366472],
+        "Japanese::JLPT N3": [1502298036657, 1502298033753]
+    }
     ```
+
+*   **changeDeck**
+
+    Moves cards with the given IDs to a different deck, creating the deck if it doesn't exist yet.
+
+    *Sample request*:
+    ```
+    {
+        "action": "changeDeck",
+        "params": {
+            "cards": [1502098034045, 1502098034048, 1502298033753],
+            "deck": "Japanese::JLPT N3"
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    null
+    ```
+
+*   **deleteDecks**
+
+    Deletes decks with the given names. If `cardsToo` is `true` (defaults to `false` if unspecified), the cards within
+    the deleted decks will also be deleted; otherwise they will be moved to the default deck.
+
+    *Sample request*:
+    ```
+    {
+        "action": "deleteDecks",
+        "params": {
+            "decks": ["Japanese::JLPT N5", "Easy Spanish"],
+            "cardsToo": true
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    null
+    ```
+
+#### Deck Configurations ####
 
 *   **getDeckConfig**
 
@@ -212,7 +306,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     {
         "lapse": {
@@ -267,7 +361,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
@@ -288,7 +382,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
@@ -310,7 +404,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     1502972374573
     ```
@@ -330,10 +424,105 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
+
+#### Models ####
+
+*   **modelNames**
+
+    Gets the complete list of model names for the current user.
+
+    *Sample request*:
+    ```
+    {
+        "action": "modelNames"
+    }
+    ```
+
+    *Sample result*:
+    ```
+    [
+        "Basic",
+        "Basic (and reversed card)"
+    ]
+    ```
+
+*   **modelNamesAndIds**
+
+    Gets the complete list of model names and their corresponding IDs for the current user.
+
+    *Sample request*:
+    ```
+    {
+        "action": "modelNamesAndIds"
+    }
+    ```
+
+    *Sample result*:
+    ```
+    {
+        "Basic": 1483883011648
+        "Basic (and reversed card)": 1483883011644
+        "Basic (optional reversed card)": 1483883011631
+        "Cloze": 1483883011630
+    }
+    ```
+
+*   **modelFieldNames**
+
+    Gets the complete list of field names for the provided model name.
+
+    *Sample request*:
+    ```
+    {
+        "action": "modelFieldNames",
+        "params": {
+            "modelName": "Basic"
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    [
+        "Front",
+        "Back"
+    ]
+    ```
+
+*   **modelFieldsOnTemplates**
+
+    Returns an object indicating the fields on the question and answer side of each card template for the given model
+    name. The question side is given first in each array.
+
+    *Sample request*:
+    ```
+    {
+        "action": "modelFieldsOnTemplates",
+        "params": {
+            "modelName": "Basic (and reversed card)"
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    {
+        "Card 1": [
+            ["Front"],
+            ["Back"]
+        ],
+        "Card 2": [
+            ["Back"],
+            ["Front"]
+        ]
+    }
+    ```
+
+#### Note Creation ####
 
 *   **addNote**
 
@@ -370,7 +559,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     1496198395707
     ```
@@ -408,7 +597,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         1496198395707,
@@ -443,12 +632,14 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         true
     ]
     ```
+
+#### Note Tags ####
 
 *   **addTags**
 
@@ -465,7 +656,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     null
     ```
@@ -485,14 +676,17 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     null
     ```
 
+#### Card Suspension ####
+
 *   **suspend**
 
-    Suspend cards by card ID.
+    Suspend cards by card ID; returns `true` if successful (at least one card wasn't already suspended) or `false`
+    otherwise.
 
     *Sample request*:
     ```
@@ -504,14 +698,15 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
-    null
+    true
     ```
 
 *   **unsuspend**
 
-    Unsuspend cards by card ID.
+    Unsuspend cards by card ID; returns `true` if successful (at least one card was previously suspended) or `false`
+    otherwise.
 
     *Sample request*:
     ```
@@ -523,10 +718,93 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
-    null
+    true
     ```
+
+*   **areSuspended**
+
+    Returns an array indicating whether each of the given cards is suspended (in the same order).
+
+    *Sample request*:
+    ```
+    {
+        "action": "areSuspended",
+        "params": {
+            "cards": [1483959291685, 1483959293217]
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    [false, true]
+    ```
+
+#### Card Intervals ####
+
+*   **areDue**
+
+    Returns an array indicating whether each of the given cards is due (in the same order). Note: cards in the learning
+    queue with a large interval (over 20 minutes) are treated as not due until the time of their interval has passed, to
+    match the way Anki treats them when reviewing.
+
+    *Sample request*:
+    ```
+    {
+        "action": "areDue",
+        "params": {
+            "cards": [1483959291685, 1483959293217]
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    [false, true]
+    ```
+
+*   **getIntervals**
+
+    Returns an array of the most recent intervals for each given card ID, or a 2-dimensional array of all the intervals
+    for each given card ID when `complete` is `true`. (Negative intervals are in seconds and positive intervals in days.)
+
+    *Sample request 1*:
+    ```
+    {
+        "action": "getIntervals",
+        "params": {
+            "cards": [1502298033753, 1502298036657]
+        }
+    }
+    ```
+
+    *Sample result 1*:
+    ```
+    [-14400, 3]
+    ```
+
+    *Sample request 2*:
+    ```
+    {
+        "action": "getIntervals",
+        "params": {
+            "cards": [1502298033753, 1502298036657],
+            "complete": true
+        }
+    }
+    ```
+
+    *Sample result 2*:
+    ```
+    [
+        [-120, -180, -240, -300, -360, -14400],
+        [-120, -180, -240, -300, -360, -14400, 1, 3]
+    ]
+    ```
+
+#### Finding Notes and Cards ####
 
 *   **findNotes**
 
@@ -535,14 +813,14 @@ Below is a list of currently supported actions. Requests with invalid actions or
     *Sample request*:
     ```
     {
-        "action": "findCards",
+        "action": "findNotes",
         "params": {
             "query": "deck:current"
         }
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         1483959289817,
@@ -565,7 +843,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         1494723142483,
@@ -573,6 +851,99 @@ Below is a list of currently supported actions. Requests with invalid actions or
         1494703479525
     ]
     ```
+
+*   **cardsToNotes**
+
+    Returns an (unordered) array of note IDs for the given card IDs. For cards with the same note, the ID is only
+    given once in the array.
+
+    *Sample request*:
+    ```
+    {
+        "action": "cardsToNotes",
+        "params": {
+            "cards": [1502098034045, 1502098034048, 1502298033753]
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    [
+        1502098029797,
+        1502298025183
+    ]
+    ```
+
+#### Media File Storage ####
+
+*   **storeMediaFile**
+
+    Stores a file with the specified base64-encoded contents inside the media folder.
+
+    Note: to prevent Anki from removing files not used by any cards (e.g. for configuration files), prefix the filename
+    with an underscore. These files are still synchronized to AnkiWeb.
+
+    *Sample request*:
+    ```
+    {
+        "action": "storeMediaFile",
+        "params": {
+            "filename": "_hello.txt",
+            "data": "SGVsbG8sIHdvcmxkIQ=="
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    null
+    ```
+
+    *Content of `_hello.txt`*:
+    ```
+    Hello world!
+    ```
+
+*   **retrieveMediaFile**
+
+    Retrieves the base64-encoded contents of the specified file, returning `false` if the file does not exist.
+
+    *Sample request*:
+    ```
+    {
+        "action": "retrieveMediaFile",
+        "params": {
+            "filename": "_hello.txt"
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    "SGVsbG8sIHdvcmxkIQ=="
+    ```
+
+*   **deleteMediaFile**
+
+    Deletes the specified file inside the media folder.
+
+    *Sample request*:
+    ```
+    {
+        "action": "deleteMediaFile",
+        "params": {
+            "filename": "_hello.txt"
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```
+    null
+    ```
+
+#### Graphical ####
 
 *   **guiBrowse**
 
@@ -588,7 +959,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     [
         1494723142483,
@@ -608,7 +979,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     null
     ```
@@ -624,7 +995,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     {
         "answer": "back content",
@@ -647,6 +1018,22 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
+*   **guiStartCardTimer**
+
+    Starts or resets the 'timerStarted' value for the current card. This is useful for deferring the start time to when it is displayed via the API, allowing the recorded time taken to answer the card to be more accurate when calling guiAnswerCard.
+
+    *Sample request*:
+    ```
+    {
+        "action": "guiStartCardTimer"
+    }
+    ```
+
+    *Sample result*:
+    ```
+    true
+    ```
+
 *   **guiShowQuestion**
 
     Shows question text for the current card; returns `true` if in review mode or `false` otherwise.
@@ -658,7 +1045,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
@@ -674,7 +1061,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
@@ -694,7 +1081,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
@@ -713,7 +1100,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
@@ -729,7 +1116,7 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     null
     ```
@@ -748,27 +1135,25 @@ Below is a list of currently supported actions. Requests with invalid actions or
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
     true
     ```
 
-*   **upgrade**
+*   **guiExitAnki**
 
-    Displays a confirmation dialog box in Anki asking the user if they wish to upgrade AnkiConnect to the latest version
-    from the project's [master branch](https://raw.githubusercontent.com/FooSoft/anki-connect/master/AnkiConnect.py) on
-    GitHub. Returns a boolean value indicating if the plugin was upgraded or not.
+    Schedules a request to close Anki after 1s. This operation is asynchronous, so it will return immediately and won't wait until Anki actually exits.
 
     *Sample request*:
     ```
     {
-        "action": "upgrade"
+        "action": "guiExitAnki"
     }
     ```
 
-    *Sample response*:
+    *Sample result*:
     ```
-    true
+    null
     ```
 
 ## License ##
