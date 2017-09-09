@@ -33,10 +33,11 @@ These projects have either met or exceeded the goals I had envisioned for them.
 *   [AnkiJoy](/projects/ankijoy/): gamepad input plugin for Anki on Linux-based systems.
 *   [BTAC](/projects/btac/): colored ASCII art generator that I wrote a really long time ago.
 *   [HLM2 Wad Extract](/projects/hlm2-wad-extract/): asset extractor for Hotline Miami 2 WAD files.
+*   [JMDict](/projects/jmdict/): library for processing JMDict, JMnedict, and KANJDIC Japanese dictionaries.
 *   [Kanji Frequency](/projects/kanji-frequency/): a frequency analysis of Kanji in the Japanese Wikipedia and various novels.
 *   [Mangle](/projects/mangle/): manga processor for the Kindle e-book reader.
-*   [Metacall](/projects/metacall/): cross platform C++ template-based IPC library.
 *   [Md2Vim](/projects/md2vim/): tool for automatically converting markdown to vimdoc format.
+*   [Metacall](/projects/metacall/): cross platform C++ template-based IPC library.
 *   [Restaurant Search](/projects/restaurant-search/): kansei-based semantic restaurant search engine prototype.
 *   [Scrawl](/projects/scrawl/): command line CSS selector-based web scraper and downloader.
 *   [Tetrys](/projects/tetrys/): simple Tetris clone written in Python.
