@@ -3,7 +3,7 @@ Area = "projects"
 CrumbParent = "projects"
 GitHub = "jmdict"
 Layout = "page"
-Tags = ["golang", "japanese", "tetris", "mit license"]
+Tags = ["golang", "japanese", "mit license"]
 Title = "JMDict"
 +++
 
