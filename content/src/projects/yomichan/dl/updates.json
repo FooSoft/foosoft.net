@@ -3,6 +3,10 @@
         "yomichan-live@foosoft.net": {
             "updates": [
                 {
+                    "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan-1.3.5-an+fx-windows.xpi",
+                    "version": "1.3.5"
+                },
+                {
                     "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan-1.3.4-an+fx-windows.xpi",
                     "version": "1.3.4"
                 },
