@@ -18,7 +18,7 @@ code contributions and suggestions.
 
 These projects are ready to be used, but are still under active development.
 
-*   [AnkiConnect](/projects/anki-connect/): anki plugin to expose a remote API for creating flash cards.
+*   [AnkiConnect](/projects/anki-connect/): Anki plugin to expose a remote API for creating flash cards.
 *   [ArgWrap](/projects/vim-argwrap/): wrap and unwrap function arguments, lists, and dictionaries in Vim.
 *   [Goldsmith](/projects/goldsmith/): static pipeline-based website generator written in Go.
 *   [Homemaker](/projects/homemaker/): efficiently manage your dot-file configuration settings.
