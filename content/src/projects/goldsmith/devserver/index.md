@@ -24,7 +24,7 @@ modified. It is also possible to pass in additional directories to watch immedia
 
 Below is a code sample Goldsmith-DevServer usage:
 
-```
+```go
 package main
 
 import (

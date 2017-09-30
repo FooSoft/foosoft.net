@@ -32,7 +32,7 @@ Title = "Projects"
 Goldsmith-Breadcrumbs will define a `Crumbs` metadata value for each file. This information can be used to render
 breadcrumbs with [Bootstrap](http://getbootstrap.com/components/#breadcrumbs) as demonstrated below:
 
-```
+```html
 <ol class="breadcrumb">
     {{range .Meta.Crumbs.Ancestors}}
     <li><a href="/{{.File.Path}}">{{.File.Meta.Title}}</a></li>

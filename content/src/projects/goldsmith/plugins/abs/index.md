@@ -20,7 +20,7 @@ When processing HTML documents, the Goldsmith-Abs plugin assumes that all relati
 server root. For example, a relative reference to `img/food.jpg` from the file `/blog/index.html` will be resolved to
 the absolute path `/blog/img/food.jpg`. This is the default plugin behavior and no configuration is needed:
 
-```
+```go
 errs := goldsmith.Begin(srcDir).
     // ...
     Chain(abs.New()).
@@ -32,7 +32,7 @@ If your website is not hosted at the server root, it is possible to specify a cu
 in this manner, the relative image URL featured in the example above will be resolved to `/~account/blog/img/food.jpg`.
 The root sever path can be set via the `BaseUrl` method:
 
-```
+```go
 errs := goldsmith.Begin(srcDir).
     // ...
     Chain(abs.New().BaseUrl("/~account")).
