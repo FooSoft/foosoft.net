@@ -23,7 +23,26 @@ Yomichan provides advanced features not available in other browser-based diction
 *   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](../anki-connect) plugin.
 *   Clean, modern code makes it easy for developers to [contribute](https://github.com/FooSoft/yomichan) new features.
 
-## Downloads ##
+## Table of Contents ##
+
+*   [Installation](#installation)
+*   [Dictionaries](#dictionaries)
+*   [Basic Usage](#basic-usage)
+*   [Custom Dictionaries](#custom-dictionaries)
+*   [Anki Integration](#anki-integration)
+    *   [Flashcard Configuration](#flashcard-configuration)
+    *   [Flashcard Creation](#flashcard-creation)
+*   [Keyboard Shortcuts](#keyboard-shortcuts)
+*   [Development](#development)
+    *   [Templates](#templates)
+    *   [Dependencies](#dependencies)
+*   [Frequently Asked Questions](#frequently-asked-questions)
+*   [Screenshots](#screenshots)
+*   [License](#license)
+
+## Installation ##
+
+Download and install Yomichan from your browser's web store:
 
 *   **Google Chrome** (versions 45+)
 

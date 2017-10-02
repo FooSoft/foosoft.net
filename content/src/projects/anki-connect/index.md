@@ -12,6 +12,27 @@ The AnkiConnect plugin enables external applications such as [Yomichan](/project
 the user's card deck, automatically create new vocabulary and Kanji flash cards, and more. AnkiConnect is compatible
 with the latest stable (2.0.x) and alpha (2.1.x) releases of Anki and works on Linux, Windows, and Mac OS X.
 
+## Table of Contents ##
+
+* [Installation](#installation)
+    *   [Notes for Windows Users](#notes-for-windows-users)
+    *   [Notes for Mac OS X Users](#notes-for-mac-os-x-users)
+* [Application Interface for Developers](#application-interface-for-developers)
+    *   [Sample Invocation](#sample-invocation)
+    *   [Supported Actions](#supported-actions)
+        *   [Miscellaneous](#miscellaneous)
+        *   [Decks](#decks)
+        *   [Deck Configurations](#deck-configurations)
+        *   [Models](#models)
+        *   [Note Creation](#note-creation)
+        *   [Note Tags](#note-tags)
+        *   [Card Suspension](#card-suspension)
+        *   [Card Intervals](#card-intervals)
+        *   [Finding Notes and Cards](#finding-notes-and-cards)
+        *   [Media File Storage](#media-file-storage)
+        *   [Graphical](#graphical)
+* [License](#license)
+
 ## Installation ##
 
 The installation process is similar to that of other Anki plugins and can be accomplished in three steps:
