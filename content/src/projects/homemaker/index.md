@@ -21,6 +21,18 @@ data.
 
 ![](img/demo.gif)
 
+## Table of Contents ##
+
+*   [Motivation](#motivation)
+*   [Installation](#installation)
+*   [Configuration](#configuration)
+    *   [Environment Variables](#environment-variables)
+    *   [Command Macros](#command-macros)
+    *   [Task and Macro Variants](#task-and-macro-variants)
+    *   [Conditional Execution](#conditional-execution)
+*   [Usage](#usage)
+*   [License](#license)
+
 ## Motivation ##
 
 Ever since switching to using Linux as my daily driver operating system, I have been searching for a way to effectively

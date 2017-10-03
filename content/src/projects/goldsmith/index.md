@@ -21,6 +21,13 @@ chain](https://github.com/FooSoft/webtools/blob/master/webbuild/main.go) that ma
 
 ![](img/gold.png)
 
+## Table of Contents
+
+*   [Motivation](#motivation)
+*   [Plugins](#plugins)
+*   [Usage](#usage)
+*   [License](#license)
+
 ## Motivation ##
 
 Why in the world would one create yet another static site generator? At first, I didn't think I needed to; after all,
