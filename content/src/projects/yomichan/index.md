@@ -68,7 +68,6 @@ primary language is not English, you may consider also importing the English ver
     *   [jmdict_french.zip](dl/dict/jmdict_french.zip)
     *   [jmdict_german.zip](dl/dict/jmdict_german.zip)
     *   [jmdict_hungarian.zip](dl/dict/jmdict_hungarian.zip)
-    *   [jmdict_italian.zip](dl/dict/jmdict_italian.zip)
     *   [jmdict_russian.zip](dl/dict/jmdict_russian.zip)
     *   [jmdict_slovenian.zip](dl/dict/jmdict_slovenian.zip)
     *   [jmdict_spanish.zip](dl/dict/jmdict_spanish.zip)
