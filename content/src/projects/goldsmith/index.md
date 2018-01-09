@@ -24,7 +24,7 @@ chain](https://github.com/FooSoft/webtools/blob/master/webbuild/main.go) that ma
 ## Table of Contents
 
 *   [Motivation](#motivation)
-*   [Plugins](#plugins)
+*   [Components](#components)
 *   [Usage](#usage)
 *   [License](#license)
 
@@ -75,17 +75,15 @@ I originally built this tool to generate my personal homepage, but I believe it 
 enjoy the freedom of building a static site from ground up, especially users of Metalsmith. Why craft metal when you can
 be crafting gold?
 
-## Plugins ##
+## Components ##
 
 A growing set of core plugins is provided to make it easier to get started with this tool to generate static websites.
 
 *   **[Goldsmith-Abs](/projects/goldsmith/plugins/abs/)**: Convert HTML relative file references to absolute paths.
 *   **[Goldsmith-Breadcrumbs](/projects/goldsmith/plugins/breadcrumbs/)**: Manage metadata required to build navigation breadcrumbs.
 *   **[Goldsmith-Collection](/projects/goldsmith/plugins/collection/)**: Group related pages into named collections.
-*   **[Goldsmith-Condition](/projects/goldsmith/plugins/condition/)**: Conditionally chain plugins based on various criteria.
 *   **[Goldsmith-Dom](/projects/goldsmith/plugins/dom/)**: Easily make changes to your site's DOM structure.
 *   **[Goldsmith-FrontMatter](/projects/goldsmith/plugins/frontmatter/)**: Extract front matter from files and store it in file metadata.
-*   **[Goldsmith-Include](/projects/goldsmith/plugins/include/)**: Include additional paths for processing.
 *   **[Goldsmith-Index](/projects/goldsmith/plugins/index/)**: Create index pages for displaying directory listings.
 *   **[Goldsmith-Layout](/projects/goldsmith/plugins/layout/)**: Process partial HTML into complete pages with Go templates.
 *   **[Goldsmith-LiveJs](/projects/goldsmith/plugins/livejs/)**: Automatically refresh your web browser page on content change.
@@ -162,11 +160,11 @@ I will show some code samples which show how this tool can be used in practice.
 
         "github.com/FooSoft/goldsmith"
         "github.com/FooSoft/goldsmith-devserver"
-        "github.com/FooSoft/goldsmith-plugins/frontmatter"
-        "github.com/FooSoft/goldsmith-plugins/layout"
-        "github.com/FooSoft/goldsmith-plugins/livejs"
-        "github.com/FooSoft/goldsmith-plugins/markdown"
-        "github.com/FooSoft/goldsmith-plugins/minify"
+        "github.com/FooSoft/goldsmith-components/frontmatter"
+        "github.com/FooSoft/goldsmith-components/layout"
+        "github.com/FooSoft/goldsmith-components/livejs"
+        "github.com/FooSoft/goldsmith-components/markdown"
+        "github.com/FooSoft/goldsmith-components/minify"
     )
 
     type builder struct{}

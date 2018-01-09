@@ -32,9 +32,9 @@ import (
 
 	"github.com/FooSoft/goldsmith"
 	"github.com/FooSoft/goldsmith-devserver"
-	"github.com/FooSoft/goldsmith-plugins/frontmatter"
-	"github.com/FooSoft/goldsmith-plugins/layout"
-	"github.com/FooSoft/goldsmith-plugins/markdown"
+	"github.com/FooSoft/goldsmith-components/frontmatter"
+	"github.com/FooSoft/goldsmith-components/layout"
+	"github.com/FooSoft/goldsmith-components/markdown"
 )
 
 type builder struct{}

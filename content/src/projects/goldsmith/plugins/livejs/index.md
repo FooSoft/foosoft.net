@@ -1,10 +1,10 @@
 +++
 Area = "projects"
 CrumbParent = "goldsmith"
-GitHub = "goldsmith-plugins"
+GitHub = "goldsmith-components"
 Layout = "page"
 SubTitle = "Goldsmith"
-Tags = ["golang", "goldsmith", "goldsmith-plugins", "goldsmith-livejs", "mit license", "web"]
+Tags = ["golang", "goldsmith", "goldsmith-components", "goldsmith-livejs", "mit license", "web"]
 Title = "Goldsmith-LiveJs"
 +++
 
