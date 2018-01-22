@@ -79,6 +79,8 @@ be crafting gold?
 
 A growing set of core plugins is provided to make it easier to get started with this tool to generate static websites.
 
+### Plugins ###
+
 *   **[Goldsmith-Abs](/projects/goldsmith/plugins/abs/)**: Convert HTML relative file references to absolute paths.
 *   **[Goldsmith-Breadcrumbs](/projects/goldsmith/plugins/breadcrumbs/)**: Manage metadata required to build navigation breadcrumbs.
 *   **[Goldsmith-Collection](/projects/goldsmith/plugins/collection/)**: Group related pages into named collections.
@@ -93,6 +95,19 @@ A growing set of core plugins is provided to make it easier to get started with 
 *   **[Goldsmith-Syntax](/projects/goldsmith/plugins/syntax/)**: Enable syntax highlighting inside code blocks.
 *   **[Goldsmith-Tags](/projects/goldsmith/plugins/tags/)**: Generate metadata and index pages for tags.
 *   **[Goldsmith-Thumbnail](/projects/goldsmith/plugins/thumbnail/)**: Generate thumbnails for a variety of image formats.
+
+### Filters ###
+
+*   **[Goldsmith-And](/projects/goldsmith/filters/and/)**: 
+*   **[Goldsmith-Condition](/projects/goldsmith/filters/condition/)**: 
+*   **[Goldsmith-Extension](/projects/goldsmith/filters/extension/)**: 
+*   **[Goldsmith-Not](/projects/goldsmith/filters/not/)**: 
+*   **[Goldsmith-Or](/projects/goldsmith/filters/or/)**: 
+*   **[Goldsmith-Wildcard](/projects/goldsmith/filters/wildcard/)**: 
+
+### Other ###
+
+*   **[Goldsmith-DevServer](/projects/goldsmith/devserver/)**: 
 
 ## Usage ##
 
