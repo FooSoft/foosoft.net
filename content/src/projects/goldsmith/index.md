@@ -92,6 +92,7 @@ A growing set of core plugins is provided to make it easier to get started with 
 *   **[Goldsmith-Markdown](/projects/goldsmith/plugins/markdown/)**: Process Markdown files to generate partial HTML documents.
 *   **[Goldsmith-Minify](/projects/goldsmith/plugins/minify/)**: Reduce the data size of various web file formats.
 *   **[Goldsmith-Paginate](/projects/goldsmith/plugins/paginate/)**: Split large collections of data into multiple pages.
+*   **[Goldsmith-Summary](/projects/goldsmith/plugins/summary/)**:
 *   **[Goldsmith-Syntax](/projects/goldsmith/plugins/syntax/)**: Enable syntax highlighting inside code blocks.
 *   **[Goldsmith-Tags](/projects/goldsmith/plugins/tags/)**: Generate metadata and index pages for tags.
 *   **[Goldsmith-Thumbnail](/projects/goldsmith/plugins/thumbnail/)**: Generate thumbnails for a variety of image formats.
