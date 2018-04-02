@@ -20,6 +20,6 @@ You can find me on the following networks:
 *   [Steam](https://steamcommunity.com/id/foosoft/): games I play and how much I play them.
 *   [Twitter](https://twitter.com/AlexYatskov/): mostly lurk, but sometimes post tidbits as well.
 
-If you wish to contact me, please do so by emailing me at <a href="http://www.google.com/recaptcha/mailhide/d?k=0121tlwMFQpKJIFS-FaIkKQg==&amp;c=51cXGyPyEc5ldXvVRpmj119awYvKjhT1qhrdRV2wAC4=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\0750121tlwMFQpKJIFS-FaIkKQg\75\75\46c\07551cXGyPyEc5ldXvVRpmj119awYvKjhT1qhrdRV2wAC4\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Reveal this e-mail address">a...</a>@foosoft.net.
+If you wish to contact me, please do so by emailing me at <a href='&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#97;&#108;&#101;&#120;&#64;&#102;&#111;&#111;&#115;&#111;&#102;&#116;&#46;&#110;&#101;&#116;'>&#97;&#108;&#101;&#120;&#64;&#102;&#111;&#111;&#115;&#111;&#102;&#116;&#46;&#110;&#101;&#116;</a>.
 
 よろしくお願いします
