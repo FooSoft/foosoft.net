@@ -1,7 +1,6 @@
 +++
 Area = "portfolio"
 CrumbName = "portfolio"
-CrumbParent = "home"
 Layout = "page"
 Title = "Portfolio"
 +++

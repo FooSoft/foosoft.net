@@ -27,6 +27,7 @@
         <div class="navbar-nav">
             {{$area := .Meta.Area}}
             <a class="nav-item nav-link {{if $area}}{{if eq $area "home"}}active{{end}}{{end}}" href="/">Home</a>
+            <a class="nav-item nav-link {{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}" href="/posts/">Posts</a>
             <a class="nav-item nav-link {{if $area}}{{if eq $area "portfolio"}}active{{end}}{{end}}" href="/portfolio/">Portfolio</a>
             <a class="nav-item nav-link {{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}" href="/projects/">Projects</a>
             <a class="nav-item nav-link {{if $area}}{{if eq $area "tags"}}active{{end}}{{end}}" href="/tags/">Tags</a>

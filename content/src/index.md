@@ -1,13 +1,14 @@
 +++
 Area = "home"
-CrumbName = "home"
 Layout = "page"
 Title = "Home"
 +++
 
-I am Alex Yatskov, a Russian-born American computer programmer living in sunny Washington State. My interests include
-learning about new technology, contributing to [open source](/projects), studying the [Japanese](/tags/japanese)
-language, and spending time outside.
+My name is Alex Yatskov, welcome to my homepage.
+
+I am a Russian-born American computer programmer living in sunny Washington State. My interests include learning about
+new technology, contributing to [open source](/projects), studying the [Japanese](/tags/japanese) language, and spending
+time outside.
 
 I have over a decade of experience writing performance critical game engine code in [C++](/tags/cpp). I am also highly
 proficient in using [Python](/tags/python) and [Go](/tags/golang) for tool development and automation. More recently, I
