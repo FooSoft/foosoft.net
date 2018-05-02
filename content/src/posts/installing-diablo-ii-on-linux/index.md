@@ -12,7 +12,6 @@ process is even more involved if you wish to make the game look its best via the
 [GLIDE3-to-OpenGL-Wrapper](http://www.svenswrapper.de/english/), while enabling online-only features with
 [PlugY](http://plugy.free.fr/en/index.html) in single player... all on Linux, using images of the original disks!
 
-
 ## Install Base Game and Expansion ##
 
 1.  Install Wine:
@@ -47,14 +46,14 @@ process is even more involved if you wish to make the game look its best via the
 ## Install PlugY ##
 
 1.  Download and install the latest version of the mod from the [official homepage](http://plugy.free.fr/en/index.html)
-    or [my local mirror](./dl/PlugY_The_Survival_Kit_v11.02.exe).
+    or [my local mirror](./dl/PlugY_The_Survival_Kit_v11.02.exe). \
+    ![](./img/plugy.png)
 2.  Edit the `PlugY.ini` file in the `Mod PlugY` directory:
     *   In the **LAUNCHING** section:
         *       Set `Param=--3dfx`
     *   In the **WINDOWED** section:
         *   Set `ActiveWindowed=1`
         *   Set `Maximized=1`
-        *   Set `LockMouseOnStartup=1`
 3.  Run `PlugY.exe` from the `Mod PlugY` directory to start the game (don't use `Game.exe` directly).
 4.  Use `/LockMouse` and `/UnlockMouse` to lock and unlock the mouse to the game window.
 5.  Don't forget to change the resolution from 640x480 to 800x600 in the settings menu! \
