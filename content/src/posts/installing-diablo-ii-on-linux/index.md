@@ -52,8 +52,8 @@ process is even more involved if you wish to make the game look its best via the
     *   In the **LAUNCHING** section:
         *       Set `Param=--3dfx`
     *   In the **WINDOWED** section:
-        *   Set `ActiveWindowed=1`
         *   Set `Maximized=1`
+        *   Set `WindowOnTop=1`
 3.  Run `PlugY.exe` from the `Mod PlugY` directory to start the game (don't use `Game.exe` directly).
 4.  Use `/LockMouse` and `/UnlockMouse` to lock and unlock the mouse to the game window.
 5.  Don't forget to change the resolution from 640x480 to 800x600 in the settings menu! \
