@@ -20,7 +20,6 @@ the `Groups` key by plugins further down the chain. These metadata keys can be m
 `GroupsKey` methods respectively. The files within each group are sorted by filename as the default; it is possible to
 provide a custom comparison function via the `Comparer` method.
 
-
 ## License ##
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
