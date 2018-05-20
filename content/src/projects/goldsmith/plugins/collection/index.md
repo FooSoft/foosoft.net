@@ -10,9 +10,15 @@ Title = "Goldsmith-Collection"
 
 The Goldsmith-Collection plugin allows you to group related content together, making it possible to present it from
 other contexts. This can be useful for presenting blog posts on your front page, and displaying summary information
-about other types of content on your website.
+about other types of content on your website. It can be used in conjunction with the
+[Goldsmith-Paginate](../goldsmith-paginate) to create large collections which are split across several pages.
 
 ## Usage ##
+
+This plugin looks for the `Collection` metadata value on files and aggregates items into a map which is accessible via
+the `Groups` key by plugins further down the chain. These metadata keys can be modified via the `CollectionKey` and
+`GroupsKey` methods respectively. The files within each group are sorted by filename as the default; it is possible to
+provide a custom comparison function via the `Comparer` method.
 
 
 ## License ##
