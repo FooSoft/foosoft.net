@@ -8,11 +8,11 @@ Tags = ["golang", "goldsmith", "goldsmith-abs", "goldsmith-components", "mit lic
 Title = "Goldsmith-Abs"
 +++
 
-The Goldsmith-Abs plugin converts all relative URLs to absolute paths on your website. This is useful when working with
-plugins like [Goldsmith-Layout](../layout/) and [Goldsmith-Collection](../collection/), which can render a page's
-content from the context of a different directory (imagine an index page showing inline previews of blog posts). This
-plugin makes it easy to fix incorrect relative file references by making sure all paths are absolute before content is
-featured on other sections of your site.
+Goldsmith-Abs converts all relative URLs to absolute paths on your website. This is useful when working with plugins
+like [Goldsmith-Layout](../layout/) and [Goldsmith-Collection](../collection/), which can render a page's content from
+the context of a different directory (imagine an index page showing inline previews of blog posts). This plugin makes it
+easy to fix incorrect relative file references by making sure all paths are absolute before content is featured on other
+sections of your site.
 
 ## Usage ##
 
@@ -39,6 +39,9 @@ errs := goldsmith.Begin(srcDir).
     // ...
 End(dstDir)
 ```
+
+It should be noted that this plugin will not modify absolute URLs in any way. If the image path from the previous
+example were `/img/food.jpg` instead of `img/food.jpg`, it would be left as such regardless of the value of `BaseUrl`.
 
 It is also possible to specify custom HTML attributes to search for relative paths (`src` and `href` are the default),
 by using the `Attrs` method.
