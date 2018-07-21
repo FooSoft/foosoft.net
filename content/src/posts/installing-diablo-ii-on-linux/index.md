@@ -38,7 +38,7 @@ process is even more involved if you wish to make the game look its best via the
 2.  Extract the glide wrapper to your game install directory and run `glide-init.exe`.
 3.  Change the language to English if necessary by clicking the second to last button on the left. \
     ![](./img/glide-wrapper.png).
-4.  Under the **Extensions** section, make sure the **WGL_ARB_render_texture** checkbox is ticked.
+4.  Under the **Extensions** section, make sure the **WGL\_ARB\_render\_texture** checkbox is ticked.
 5.  Under the **settings** section, tick the **desktopresolution** checkbox.
 6.  Under the **renderer** section, tick the **no gamma** and **supersampling** checkboxes.
 7.  Run `D2VidTst.exe` from the game directory and select **3dfx Glide**: \
