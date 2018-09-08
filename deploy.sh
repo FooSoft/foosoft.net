@@ -1,3 +1,6 @@
 #!/bin/sh
+echo building...
 ./rebuild.sh
-rsync -P -rvzl --delete build/ alex@foosoft.net:/home/alex/www
+echo password:
+read -s password
+lftp -u alex#yatskov.com,$password -e 'mirror -R -p ./build /alex.yatskov.com/files/www ; quit' ftp.fastmail.com
