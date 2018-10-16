@@ -20,6 +20,8 @@ var Lightbox = (function ($) {
 	var Default = {
 		title: '',
 		footer: '',
+		maxWidth: 9999,
+		maxHeight: 9999,
 		showArrows: true, //display the left / right arrows or not
 		wrapping: true, //if true, gallery loops infinitely
 		type: null, //force the lightbox into image / youtube mode. if null, or not image|youtube|vimeo; detect it
@@ -46,10 +48,8 @@ var Lightbox = (function ($) {
 			key: 'Default',
 
 			/**
-    
-      Class properties:
-    
-    _$element: null -> the <a> element currently being displayed
+       Class properties:
+   	 _$element: null -> the <a> element currently being displayed
     _$modal: The bootstrap modal generated
        _$modalDialog: The .modal-dialog
        _$modalContent: The .modal-content
@@ -256,15 +256,31 @@ var Lightbox = (function ($) {
 				if (!type && this._getYoutubeId(src)) type = 'youtube';
 				if (!type && this._getVimeoId(src)) type = 'vimeo';
 				if (!type && this._getInstagramId(src)) type = 'instagram';
-
-				if (!type || ['image', 'youtube', 'vimeo', 'instagram', 'video', 'url'].indexOf(type) < 0) type = 'url';
+				if (type == 'audio' || type == 'video' || !type && this._isMedia(src)) type = 'media';
+				if (!type || ['image', 'youtube', 'vimeo', 'instagram', 'media', 'url'].indexOf(type) < 0) type = 'url';
 
 				return type;
+			}
+		}, {
+			key: '_getRemoteContentType',
+			value: function _getRemoteContentType(src) {
+				var response = $.ajax({
+					type: 'HEAD',
+					url: src,
+					async: false
+				});
+				var contentType = response.getResponseHeader('Content-Type');
+				return contentType;
 			}
 		}, {
 			key: '_isImage',
 			value: function _isImage(string) {
 				return string && string.match(/(^data:image\/.*,)|(\.(jp(e|g|eg)|gif|png|bmp|webp|svg)((\?|#).*)?$)/i);
+			}
+		}, {
+			key: '_isMedia',
+			value: function _isMedia(string) {
+				return string && string.match(/(\.(mp3|mp4|ogg|webm|wav)((\?|#).*)?$)/i);
 			}
 		}, {
 			key: '_containerToUse',
@@ -299,7 +315,7 @@ var Lightbox = (function ($) {
 				var currentRemote = this._$element.attr('data-remote') || this._$element.attr('href');
 				var currentType = this._detectRemoteType(currentRemote, this._$element.attr('data-type') || false);
 
-				if (['image', 'youtube', 'vimeo', 'instagram', 'video', 'url'].indexOf(currentType) < 0) return this._error(this._config.strings.type);
+				if (['image', 'youtube', 'vimeo', 'instagram', 'media', 'url'].indexOf(currentType) < 0) return this._error(this._config.strings.type);
 
 				switch (currentType) {
 					case 'image':
@@ -315,8 +331,8 @@ var Lightbox = (function ($) {
 					case 'instagram':
 						this._showInstagramVideo(this._getInstagramId(currentRemote), $toUse);
 						break;
-					case 'video':
-						this._showHtml5Video(currentRemote, $toUse);
+					case 'media':
+						this._showHtml5Media(currentRemote, $toUse);
 						break;
 					default:
 						// url
@@ -449,12 +465,22 @@ var Lightbox = (function ($) {
 				return this;
 			}
 		}, {
-			key: '_showHtml5Video',
-			value: function _showHtml5Video(url, $containerForElement) {
+			key: '_showHtml5Media',
+			value: function _showHtml5Media(url, $containerForElement) {
 				// should be used for videos only. for remote content use loadRemoteContent (data-type=url)
+				var contentType = this._getRemoteContentType(url);
+				if (!contentType) {
+					return this._error(this._config.strings.type);
+				}
+				var mediaType = '';
+				if (contentType.indexOf('audio') > 0) {
+					mediaType = 'audio';
+				} else {
+					mediaType = 'video';
+				}
 				var width = this._$element.data('width') || 560;
 				var height = this._$element.data('height') || width / (560 / 315);
-				$containerForElement.html('<div class="embed-responsive embed-responsive-16by9"><video width="' + width + '" height="' + height + '" src="' + url + '" preload="auto" autoplay controls class="embed-responsive-item"></video></div>');
+				$containerForElement.html('<div class="embed-responsive embed-responsive-16by9"><' + mediaType + ' width="' + width + '" height="' + height + '" preload="auto" autoplay controls class="embed-responsive-item"><source src="' + url + '" type="' + contentType + '">' + this._config.strings.type + '</' + mediaType + '></div>');
 				this._resize(width, height);
 				this._config.onContentLoaded.call(this);
 				if (this._$modalArrows) this._$modalArrows.css('display', 'none'); //hide the arrows when showing video
@@ -585,11 +611,19 @@ var Lightbox = (function ($) {
 				this._wantedWidth = width;
 				this._wantedHeight = height;
 
+				var imageAspecRatio = width / height;
+
 				// if width > the available space, scale down the expected width and height
 				var widthBorderAndPadding = this._padding.left + this._padding.right + this._border.left + this._border.right;
-				var maxWidth = Math.min(width + widthBorderAndPadding, this._config.doc.body.clientWidth);
+
+				// force 10px margin if window size > 575px
+				var addMargin = this._config.doc.body.clientWidth > 575 ? 20 : 0;
+				var discountMargin = this._config.doc.body.clientWidth > 575 ? 0 : 20;
+
+				var maxWidth = Math.min(width + widthBorderAndPadding, this._config.doc.body.clientWidth - addMargin, this._config.maxWidth);
+
 				if (width + widthBorderAndPadding > maxWidth) {
-					height = (maxWidth - widthBorderAndPadding) / width * height;
+					height = (maxWidth - widthBorderAndPadding - discountMargin) / imageAspecRatio;
 					width = maxWidth;
 				} else width = width + widthBorderAndPadding;
 
@@ -607,15 +641,15 @@ var Lightbox = (function ($) {
 				//calculated each time as resizing the window can cause them to change due to Bootstraps fluid margins
 				var margins = parseFloat(this._$modalDialog.css('margin-top')) + parseFloat(this._$modalDialog.css('margin-bottom'));
 
-				var maxHeight = Math.min(height, $(window).height() - borderPadding - margins - headerHeight - footerHeight);
+				var maxHeight = Math.min(height, $(window).height() - borderPadding - margins - headerHeight - footerHeight, this._config.maxHeight - borderPadding - headerHeight - footerHeight);
+
 				if (height > maxHeight) {
 					// if height > the available height, scale down the width
-					var factor = Math.min(maxHeight / height, 1);
-					width = Math.ceil(factor * width);
+					width = Math.ceil(maxHeight * imageAspecRatio) + widthBorderAndPadding;
 				}
 
 				this._$lightboxContainer.css('height', maxHeight);
-				this._$modalDialog.css('width', 'auto').css('maxWidth', width);
+				this._$modalDialog.css('flex', 1).css('maxWidth', width);
 
 				var modal = this._$modal.data('bs.modal');
 				if (modal) {
