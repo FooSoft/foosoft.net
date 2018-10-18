@@ -29,9 +29,9 @@ take this intermediate data and store it in a reasonable, industry standard repr
 
 Pre-built binaries are available for Linux, Mac OS X, and Windows:
 
-*   [zero-epwing_linux.tar.gz](dl/zero-epwing_linux.tar.gz)
-*   [zero-epwing_darwin.tar.gz](dl/zero-epwing_darwin.tar.gz)
-*   [zero-epwing_windows.zip](dl/zero-epwing_windows.zip)
+*   [zero-epwing\_linux.tar.gz](dl/zero-epwing_linux.tar.gz)
+*   [zero-epwing\_darwin.tar.gz](dl/zero-epwing_darwin.tar.gz)
+*   [zero-epwing\_windows.zip](dl/zero-epwing_windows.zip)
 
 ## Building ##
 
