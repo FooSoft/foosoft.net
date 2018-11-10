@@ -710,7 +710,7 @@ guarantee that your application continues to function properly in the future.
                     "Back": "back content"
                 },
                 "options": {
-                  "allowDuplicate": false
+                    "allowDuplicate": false
                 },
                 "tags": [
                     "yomichan"
