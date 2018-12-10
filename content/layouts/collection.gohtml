@@ -1,0 +1,14 @@
+{{define "item"}}
+<li>
+    <a href="/{{.Path}}">{{.Meta.Title}}</a>
+    {{if .Meta.Description}}: {{.Meta.Description}}{{end}}
+</li>
+{{end}}
+
+{{define "collection"}}
+<ul>
+    {{range .}}
+        {{template "item" .}}
+    {{end}}
+</ul>
+{{end}}

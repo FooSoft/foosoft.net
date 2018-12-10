@@ -9,27 +9,15 @@
 
     <h2>Active</h2>
     <p>These projects are ready to be used, but are still under active development.</p>
-    <ul>
-    {{range .Meta.Groups.ProjectsActive}}
-        <li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
-    {{end}}
-    </ul>
+    {{template "collection" .Meta.Groups.ProjectsActive}}
 
     <h2>Complete</h2>
     <p>These projects have either met or exceeded the goals I had envisioned for them.</p>
-    <ul>
-    {{range .Meta.Groups.ProjectsComplete}}
-        <li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
-    {{end}}
-    </ul>
+    {{template "collection" .Meta.Groups.ProjectsComplete}}
 
     <h2>Abandoned</h2>
     <p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
-    <ul>
-    {{range .Meta.Groups.ProjectsAbandoned}}
-        <li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
-    {{end}}
-    </ul>
+    {{template "collection" .Meta.Groups.ProjectsAbandoned}}
 </div>
 {{template "footer" .}}
 {{end}}

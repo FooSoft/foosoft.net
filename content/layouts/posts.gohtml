@@ -7,12 +7,7 @@
 
     {{.Meta.Content}}
 
-    <p>Posts I've written on various topics I was interested in at the time.</p>
-    <ul>
-    {{range .Meta.Groups.Posts}}
-        <li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
-    {{end}}
-    </ul>
+    {{template "collection" .Meta.Groups.Posts}}
 </div>
 {{template "footer" .}}
 {{end}}
