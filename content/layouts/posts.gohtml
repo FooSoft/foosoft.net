@@ -1,0 +1,18 @@
+{{define "posts"}}
+{{template "header" .}}
+{{template "navbar" .}}
+<div class="container">
+    <h1>{{.Meta.Title}}</h1>
+    <hr>
+
+    {{.Meta.Content}}
+
+    <p>Posts I've written on various topics I was interested in at the time.</p>
+    <ul>
+    {{range .Meta.Groups.Posts}}
+        <li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
+    {{end}}
+    </ul>
+</div>
+{{template "footer" .}}
+{{end}}

@@ -1,7 +1,7 @@
 +++
 Area = "posts"
 CrumbName = "posts"
-Layout = "collection"
+Layout = "posts"
 Title = "Posts"
 Paginate = true
 +++

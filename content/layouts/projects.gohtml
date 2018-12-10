@@ -3,6 +3,7 @@
 {{template "navbar" .}}
 <div class="container">
     <h1>{{.Meta.Title}}</h1>
+    <hr>
 
     {{.Meta.Content}}
 
@@ -29,7 +30,6 @@
         <li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
     {{end}}
     </ul>
-
 </div>
 {{template "footer" .}}
 {{end}}
