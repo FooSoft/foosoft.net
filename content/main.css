@@ -14,6 +14,11 @@ h1 small, h2 small {
     display: inline-block;
 }
 
+.social-icon {
+    width: 3rem;
+    height: 3rem;
+}
+
 :target:before {
     content: "";
     display: block;
