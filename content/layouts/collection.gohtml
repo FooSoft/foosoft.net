@@ -1,7 +1,6 @@
 {{define "item"}}
 <li>
-    <a href="/{{.Path}}">{{.Meta.Title}}</a>
-    {{if .Meta.Description}}: {{.Meta.Description}}{{end}}
+    <a href="/{{.Path}}">{{.Meta.Title}}</a>{{if .Meta.Description}}: {{.Meta.Description}}{{end}}
 </li>
 {{end}}
 
