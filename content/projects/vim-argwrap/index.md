@@ -4,7 +4,9 @@ CrumbParent = "projects"
 GitHub = "vim-argwrap"
 Layout = "page"
 Tags = ["argwrap", "vim", "mit license", "vimscript"]
-Title = "ArgWrap"
+Title = "Vim-ArgWrap"
+Description = "Wrap and unwrap function arguments, lists, and dictionaries in Vim."
+Collection = "ProjectsActive"
 +++
 
 ArgWrap is an industrial strength argument wrapping and unwrapping extension for the Vim text editor. It can be used for

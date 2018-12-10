@@ -5,6 +5,8 @@ GitHub = "tetrys"
 Layout = "page"
 Tags = ["tetrys", "python", "games", "pygame", "tetris", "mit license", "sdl"]
 Title = "Tetrys"
+Description = "Simple Tetris clone written in Python."
+Collection = "ProjectsComplete"
 +++
 
 Tetrys is a minimalist Tetris clone written in Python. It is cross-platform compatible and has basic gamepad support.

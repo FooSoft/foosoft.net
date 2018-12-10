@@ -5,6 +5,8 @@ GitHub = "mangle"
 Layout = "page"
 Tags = ["kindle", "manga", "mangle", "pil", "pyqt", "python", "gpl license"]
 Title = "Mangle"
+Description = "Manga processor for the Kindle e-book reader."
+Collection = "ProjectsComplete"
 +++
 
 Mangle is a cross-platform image converter and optimizer built for reading Manga on the Amazon Kindle and other E-ink

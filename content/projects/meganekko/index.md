@@ -5,6 +5,8 @@ GitHub = "meganekko"
 Layout = "page"
 Tags = ["cpp", "japanese", "meganekko", "wxwidgets", "tinyxml", "gpl license"]
 Title = "Meganekko"
+Description = " flash card program I created and used prior to switching to Anki."
+Collection = "ProjectsAbandoned"
 +++
 
 Meganekko was a flash card program that I developed to make it easier to remember Japanese vocabulary and Kanji. It was

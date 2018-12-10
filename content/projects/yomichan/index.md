@@ -5,6 +5,8 @@ GitHub = "yomichan"
 Layout = "page"
 Tags = ["anki", "chrome", "firefox", "gpl license", "japanese", "web", "yomichan", "anki-connect"]
 Title = "Yomichan"
+Description = "Japanese pop-up dictionary extension for Chrome and Firefox."
+Collection = "ProjectsActive"
 +++
 
 Yomichan turns your web browser into a tool for building Japanese language literacy by helping you to decipher texts

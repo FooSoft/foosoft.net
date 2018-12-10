@@ -5,6 +5,8 @@ GitHub = "search"
 Layout = "page"
 Tags = ["golang", "kansei", "keio university", "mit license", "search", "sql", "web", "research"]
 Title = "Restaurant Search"
+Description = "Kansei-based semantic restaurant search engine prototype."
+Collection = "ProjectsComplete"
 +++
 
 This project is a prototype semantic search web application that I developed as part of my master's thesis at [Keio

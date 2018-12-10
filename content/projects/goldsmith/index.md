@@ -6,6 +6,8 @@ GitHub = "goldsmith"
 Layout = "page"
 Tags = ["generator", "golang", "goldsmith", "mit license", "web"]
 Title = "Goldsmith"
+Description = "Static pipeline-based website generator written in Go."
+Collection = "ProjectsActive"
 +++
 
 Goldsmith is a static website generator developed in Go with flexibility, extensibility, and performance as primary

@@ -5,6 +5,8 @@ GitHub = "metacall"
 Layout = "page"
 Tags = ["cpp", "metacall", "rpc", "mit license"]
 Title = "Metacall"
+Description = "Cross platform C++ template-based IPC library."
+Collection = "ProjectsComplete"
 +++
 
 Many winters while ago I needed to find a simple cross-platform IPC library to use for one of my projects. After a good
