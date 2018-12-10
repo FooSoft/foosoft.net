@@ -6,4 +6,4 @@ Title = "Posts"
 Paginate = true
 +++
 
-Posts I've written on various topics I was interested in at the time.
+This page contains articles I've written on various topics I was interested in at the time.

@@ -3,9 +3,8 @@ Area = "projects"
 CrumbParent = "projects"
 Layout = "page"
 Tags = ["japanese", "kanji", "perl", "remembering the kanji", "wikipedia", "mit license", "research"]
-Title = "Kanji Frequency"
-Description = "Frequency analysis of Kanji in the Japanese Wikipedia and various novels."
-Collection = "ProjectsComplete"
+Title = "Kanji Frequency in Wikipedia and Novels"
+Collection = "Posts"
 +++
 
 I love learning new Kanji, probably too much in fact. Once I finished [Remembering The

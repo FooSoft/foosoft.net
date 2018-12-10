@@ -54,6 +54,7 @@
 {{template "navbar" .}}
 <div class="container">
     <h1>Index of /{{.Dir}}</h1>
+    <hr>
     <ul class="list-unstyled">
         {{range .Meta.Files}}
         {{if .IsDir}}<strong>{{end}}
