@@ -15,8 +15,8 @@ h1 small, h2 small {
 }
 
 .social-icon {
-    width: 3rem;
-    height: 3rem;
+    width: 2rem;
+    height: 2rem;
 }
 
 :target:before {
