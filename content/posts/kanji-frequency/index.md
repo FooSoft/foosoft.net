@@ -1,6 +1,6 @@
 +++
-Area = "projects"
-CrumbParent = "projects"
+Area = "posts"
+CrumbParent = "posts"
 Layout = "page"
 Tags = ["japanese", "kanji", "perl", "remembering the kanji", "wikipedia", "research"]
 Title = "Kanji Frequency in Wikipedia and Novels"
