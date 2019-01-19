@@ -19,7 +19,7 @@ You can find me on the following networks:
 [<img src="img/icon-twitter.svg" class="social-icon" alt="Twitter">](https://twitter.com/AlexYatskov/)
 [<img src="img/icon-steam.svg" class="social-icon" alt>](https://steamcommunity.com/id/foosoft/)
 
-If you have any questions about the projects on this site, please create a post on this site's [dedicated
+If you have any questions about the projects on this site, please create a post on the [dedicated
 subreddit](https://www.reddit.com/r/FooSoft/) and I will get back to you.
 
 よろしくお願いします
