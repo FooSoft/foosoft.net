@@ -19,6 +19,7 @@ You can find me on the following networks:
 [<img src="img/icon-twitter.svg" class="social-icon" alt="Twitter">](https://twitter.com/AlexYatskov/)
 [<img src="img/icon-steam.svg" class="social-icon" alt>](https://steamcommunity.com/id/foosoft/)
 
-If you wish to contact me, please do so by emailing me at <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#97;&#108;&#101;&#120;&#64;&#102;&#111;&#111;&#115;&#111;&#102;&#116;&#46;&#110;&#101;&#116;">&#97;&#108;&#101;&#120;&#64;&#102;&#111;&#111;&#115;&#111;&#102;&#116;&#46;&#110;&#101;&#116;</a>.
+If you have any questions about the projects on this site, please create a post on this site's [dedicated
+subreddit](https://www.reddit.com/r/FooSoft/) and I will get back to you.
 
 よろしくお願いします
