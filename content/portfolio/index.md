@@ -13,9 +13,19 @@ I enrolled in the [Cyber Informatics](http://www.sfc.keio.ac.jp/en/gsmg/educatio
 States to continue my career as a game programmer.
 
 You can select a link from the list below to read more about my experience or view my
-[resume](https://github.com/FooSoft/landing/raw/gh-pages/resume.pdf) in PDF format.
+[resume](dl/alexei_yatskov_resume.pdf).
 
-## ArenaNet <small>2007 -- 2014 &bull; 2016 -- present</small> ##
+## ArenaNet <small>2016 -- 2019</small> ##
+
+I returned to ArenaNet after completing my studies to contribute to a new and exciting technology initiative. Given the
+title of *Programmer at Large*, I had the latitude and trust of my employer to work on engine features that I identified
+as being important to the project. One of my overarching responsibilities became rearchitecting an existing codebase to
+support very large streaming worlds, which have never been seen in the Guild Wars franchise. This complex and
+far-reaching task gave me the opportunity to engineer multiple systems of which I am very proud.
+
+*   [New Technology Initiative](/portfolio/anet-2016/)
+
+## ArenaNet <small>2007 -- 2014</small> ##
 
 I joined the team just in time for the development kickoff of the award-winning [Guild Wars
 2](http://www.guildwars2.com/) MMORPG. Although my official role was that of an engine programmer, I made significant
@@ -23,7 +33,7 @@ contributions across the entire code base, designing, implementing, and optimizi
 of my improvements to the game patching system, which saved the company millions of dollars on net café data transaction
 fees in China.
 
-*   [Guild Wars 2 Engine and Tools](/portfolio/arenanet/)
+*   [Guild Wars 2 Engine](/portfolio/anet-2007/)
 
 ## Amaze Entertainment <small>2005 -- 2007</small> ##
 

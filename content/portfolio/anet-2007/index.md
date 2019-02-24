@@ -3,8 +3,8 @@ Area = "portfolio"
 CrumbParent = "portfolio"
 Layout = "page"
 SubTitle = "ArenaNet"
-Tags = ["arenanet", "cpp", "csharp", "directx", "games", "guild wars", "ncsoft", "python"]
-Title = "Guild Wars 2 Engine and Tools"
+Tags = ["arenanet", "cpp", "csharp", "directx", "games", "guild wars", "ncsoft", "python", "lua", "html", "javascript"]
+Title = "Guild Wars 2 Engine"
 +++
 
 Upon leaving my job at [Amaze Entertainment](https://en.wikipedia.org/wiki/Amaze_Entertainment), I joined the team at
@@ -31,17 +31,15 @@ my career as a software engineer.
 
 ## Accomplishments ##
 
-+   Writing tools to support the art and content pipeline (*MapEdit2*, *ContentEdit*, *Duo*, *PackMan*, etc.).
-+   Improving the game build process and developing a web-based build browser and launcher tool.
-+   Enabling designers to rapidly iterate on content by enabling live-preview from within the game.
-+   Implementing numerous core game engine features (decals, cube maps, audio, etc.).
-+   Building the in-game Google Maps interactive map system and supporting tools.
-+   Writing and improving low-level file I/O, archive manipulation, and game patching routines.
-+   Switching various game modules to load files asynchronously to improve performance.
-+   Overhauling the in-game limited cinematics engine, adding new features and improving code quality.
-+   Created a Python module for reading the game's custom data format, expanding the capabilities of tech artists.
+*   Core map systems including decals, audio zones, and environment maps.
+*   Rapid content iteration for designers via live-preview from within the game.
+*   Tools for environment art and designer content pipelines.
+*   In-game "Google Maps" style interactive map system and supporting tools.
+*   Asynchronous file I/O retrofit for core engine systems and new game patching features.
+*   In-game web browser integration for auction house and gem shop.
+*   Python module for inspecting game assets, which extended capabilities of tech artists.
+*   Web-based build monitoring and management tool.
 
 ## Related Images ##
 
 [![Packaging](img/gw2-thumb.png)](img/gw2.png)
-
