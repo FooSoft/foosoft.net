@@ -12,6 +12,7 @@
     {{template "cloud" .}}
     <hr>
     {{.Meta.Content}}
+    {{template "breadcrumbs" .}}
 </div>
 {{template "footer" .}}
 {{end}}
@@ -27,6 +28,7 @@
         <li><a href="/{{.Path}}">{{.Meta.Title}}</a></li>
         {{end}}
     </ul>
+    {{template "breadcrumbs" .}}
 </div>
 {{template "footer" .}}
 {{end}}
@@ -42,6 +44,7 @@
         <li><a href="/{{(index $.Meta.TagState.Info $key).Path}}">{{$key}}</a> ({{len $value.Files}})</li>
         {{end}}
     </ul>
+    {{template "breadcrumbs" .}}
 </div>
 {{template "footer" .}}
 {{end}}
@@ -59,6 +62,7 @@
         {{if .IsDir}}</strong>{{end}}
         {{end}}
     </ul>
+    {{template "breadcrumbs" .}}
 </div>
 {{template "footer" .}}
 {{end}}
