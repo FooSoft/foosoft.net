@@ -58,11 +58,43 @@
     <ul class="list-unstyled">
         {{range .Meta.Files}}
         {{if .IsDir}}<strong>{{end}}
-        <li><a href="/{{.Path}}">{{.Name}}</a></li>
-        {{if .IsDir}}</strong>{{end}}
+            <li><a href="/{{.Path}}">{{.Name}}</a></li>
+            {{if .IsDir}}</strong>{{end}}
         {{end}}
     </ul>
     {{template "breadcrumbs" .}}
+</div>
+{{template "footer" .}}
+{{end}}
+
+{{define "posts"}}
+{{template "header" .}}
+{{template "navbar" .}}
+<div class="container">
+    <h1>{{.Meta.Title}}</h1>
+    <hr>
+    {{.Meta.Content}}
+    {{template "collection" .Meta.Groups.Posts}}
+</div>
+{{template "footer" .}}
+{{end}}
+
+{{define "projects"}}
+{{template "header" .}}
+{{template "navbar" .}}
+<div class="container">
+    <h1>{{.Meta.Title}}</h1>
+    <hr>
+    {{.Meta.Content}}
+    <h2>Active</h2>
+    <p>These projects are ready to be used, but are still under active development.</p>
+    {{template "collection" .Meta.Groups.ProjectsActive}}
+    <h2>Complete</h2>
+    <p>These projects have either met or exceeded the goals I had envisioned for them.</p>
+    {{template "collection" .Meta.Groups.ProjectsComplete}}
+    <h2>Abandoned</h2>
+    <p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
+    {{template "collection" .Meta.Groups.ProjectsAbandoned}}
 </div>
 {{template "footer" .}}
 {{end}}
