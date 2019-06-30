@@ -16,6 +16,9 @@ repeatedly for my [Vim-ArgWrap](/projects/vim-argwrap/) extension and finally fo
 purpose-built tool. Maintainability, ease of use, and beautiful vimdoc output were primary considerations in Md2Vim's
 design.
 
+[![Markdown source file](img/markdown-thumb.png)](img/markdown.png)
+[![VimDoc target file](img/vimdoc-thumb.png)](img/vimdoc.png)
+
 ## Installation ##
 
 If you already have the Go environment and toolchain set up, you can get the latest version by running:
@@ -90,27 +93,3 @@ provides a more detailed description of what the parameters do.
 *   **tabs**
 
     If you don't like four space tabs for some reason you can change it to something else with this parameter.
-
-## Screenshots ##
-
-[![Markdown source file](img/markdown-thumb.png)](img/markdown.png)
-[![VimDoc destination file](img/vimdoc-thumb.png)](img/vimdoc.png)
-
-## License ##
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of
-this software and associated documentation files (the "Software"), to deal in
-the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software is furnished to do so,
-subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
-COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

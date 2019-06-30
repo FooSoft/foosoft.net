@@ -15,20 +15,6 @@ focus on enjoying your reading.
 
 *Note: This project is no longer maintained and has been superseded by the [Yomichan](../yomichan/) browser extension*.
 
-## Requirements ##
-
-For running:
-
-*   [Anki](http://ankisrs.net/) (versions 2.0.x)
-
-For building:
-
-*   [7-Zip](http://www.7-zip.org/)
-*   [Git LFS](https://git-lfs.github.com/)
-*   [Python 2.7](http://www.python.org/download/releases/2.7/)
-*   [Qt Designer](https://www.qt.io/ide/)
-
-
 ## Installation ##
 
 Yomichan can be downloaded from the [Anki shared addon page](https://ankiweb.net/shared/info/934748696). This plugin
@@ -90,18 +76,3 @@ Kindle automatically generates when you look up words in the built-in dictionary
 `/system/vocabulary/vocab.db`). Note that importing does not create flash cards automatically, but rather outputs the
 contents of the file to the Vocabulary and Kanji panes so that you can add facts the same way as when reading within
 Yomichan.
-
-## License ##
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.

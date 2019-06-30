@@ -21,6 +21,12 @@ friendly bunch, but something about them does not seem right. Everyone is appear
 player, who must uncover the truth to survive. In short, this is (as I have described it to my friends), "Harvest Moon
 with Murder."
 
+[![Gameplay window](img/gameplay-thumb.png)](img/gameplay.png)
+[![Sprite editor](img/sprite-editor-thumb.png)](img/sprite-editor.png)
+[![Console window](img/console-thumb.png)](img/console.png)
+[![Asset editor](img/asset-editor-thumb.png)](img/asset-editor.png)
+[![Map editor](img/map-editor-thumb.png)](img/map-editor.png)
+
 ## Technology ##
 
 From a technical point of view, the game engine was an exercise in creating a completely data driven game. In
@@ -101,26 +107,3 @@ end
 
 I eventually stopped work on Moonfall due to a lack of time, combined with the fact that I am not an artist and could
 not author the assets required to develop this into a complete game.
-
-## Screenshots ##
-
-[![Gameplay window](img/gameplay-thumb.png)](img/gameplay.png)
-[![Sprite editor](img/sprite-editor-thumb.png)](img/sprite-editor.png)
-[![Console window](img/console-thumb.png)](img/console.png)
-[![Asset editor](img/asset-editor-thumb.png)](img/asset-editor.png)
-[![Map editor](img/map-editor-thumb.png)](img/map-editor.png)
-
-## License ##
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.

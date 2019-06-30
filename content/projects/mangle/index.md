@@ -17,6 +17,18 @@ devices written in Python. With this application you can easily:
 *   Downsample and rotate images for optimal viewing on Kindle, convert to grayscale to save space and improve contrast.
 *   Automatically generate book meta-data so that your Manga is always properly detected and viewable in-order.
 
+### Screenshots ###
+
+[![Main window](img/main-thumb.png)](img/main.png)
+[![Options dialog](img/options-thumb.png)](img/options.png)
+
+### On the Kindle... ###
+
+[![](img/kindle1-thumb.png)](img/kindle1.png)
+[![](img/kindle2-thumb.png)](img/kindle2.png)
+[![](img/kindle3-thumb.png)](img/kindle3.png)
+[![](img/kindle4-thumb.png)](img/kindle4.png)
+
 ## Motivation ##
 
 Many years ago I received an Amazon Kindle as a gift. I immediately began playing around with it and reading about
@@ -60,9 +72,7 @@ thought it was pretty clever at the time.
 5.  Export your images, selecting the `pictures` directory you just created.
 6.  Enjoy your Manga (if it doesn't show up, press <kbd>Alt</kbd> + <kbd>Z</kbd> while on the home menu).
 
-## Requirements ##
-
-For running from source:
+## Dependencies ##
 
 *   [PyQt4](https://riverbankcomputing.com/software/pyqt/download)
 *   [Python 2.7](http://www.python.org/download/releases/2.7/)
@@ -77,30 +87,3 @@ from source.
 
 *  [mangle\_win.zip](/projects/mangle/dl/mangle_win.zip)
 *  [mangle\_osx.zip](/projects/mangle/dl/mangle_osx.zip) (quite old)
-
-## Screenshots ##
-
-[![Main window](img/main-thumb.png)](img/main.png)
-[![Options dialog](img/options-thumb.png)](img/options.png)
-
-## On the Kindle... ##
-
-[![](img/kindle1-thumb.png)](img/kindle1.png)
-[![](img/kindle2-thumb.png)](img/kindle2.png)
-[![](img/kindle3-thumb.png)](img/kindle3.png)
-[![](img/kindle4-thumb.png)](img/kindle4.png)
-
-## License ##
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.

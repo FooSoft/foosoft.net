@@ -44,13 +44,19 @@ Yomichan provides advanced features not available in other browser-based diction
 
 ## Installation ##
 
-Download and install Yomichan from your browser's web store:
+Yomichan comes in two flavors: *stable* and *testing*. Over the years, this extension has evolved to contain many
+complex features, which have become increasingly difficult for me to test across different browsers, versions, and
+environments. All new changes are initially introduced into the *testing* version, and when I am reasonably confident
+that they are bug free, they will get promoted to the *stable* version. If you are technically savvy and don't mind
+submitting issues on GitHub, try the *testing* version, otherwise the *stable* version will be your best bet.
 
-*   **Google Chrome** (versions 45+)
+*   **Google Chrome**
+    ([stable](https://chrome.google.com/webstore/detail/yomichan/ogmnaimimemjmbakcfefmnahgdfhfami) or [testing](https://chrome.google.com/webstore/detail/yomichan-testing/bcknnfebhefllbjhagijobjklocakpdm))
 
     [![](img/chrome-web-store.png)](https://chrome.google.com/webstore/detail/yomichan/ogmnaimimemjmbakcfefmnahgdfhfami)
 
-*   **Mozilla Firefox** (versions 52+)
+*   **Mozilla Firefox**
+    ([stable](https://addons.mozilla.org/en-US/firefox/addon/yomichan/) or [testing](dl/yomichan_testing.xpi))
 
     [![](img/firefox-marketplace.png)](https://addons.mozilla.org/en-US/firefox/addon/yomichan/)
 
@@ -339,18 +345,3 @@ pull request containing this functionality, as I will ultimately be the one main
 [![Kanji information](img/ss-kanji-thumb.png)](img/ss-kanji.png)
 [![Dictionary options](img/ss-dictionaries-thumb.png)](img/ss-dictionaries.png)
 [![Anki options](img/ss-anki-thumb.png)](img/ss-anki.png)
-
-## License ##
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.

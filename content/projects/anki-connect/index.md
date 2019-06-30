@@ -29,19 +29,18 @@ with the latest stable (2.0.x) and alpha (2.1.x) releases of Anki and works on L
         *   [Cards](#cards)
         *   [Media](#media)
         *   [Graphical](#graphical)
-* [License](#license)
 
 ## Installation ##
 
 The installation process is similar to that of other Anki plugins and can be accomplished in three steps:
 
-1.  Open the *Install Add-on* dialog by selecting *Tools* &gt; *Add-ons* &gt; *Browse &amp; Install* in Anki.
-2.  Input *[2055492159](https://ankiweb.net/shared/info/2055492159)* into the text box labeled *Code* and press the *OK* button to proceed.
+1.  Open the `Install Add-on` dialog by selecting `Tools` | `Add-ons` | `Browse & Install` in Anki.
+2.  Input [2055492159](https://ankiweb.net/shared/info/2055492159) into the text box labeled `Code` and press the `OK` button to proceed.
 3.  Restart Anki when prompted to do so in order to complete the installation of AnkiConnect.
 
 Anki must be kept running in the background in order for other applications to be able to use AnkiConnect. You can
 verify that AnkiConnect is running at any time by accessing [localhost:8765](http://localhost:8765) in your browser. If
-the server is running, you should see the message *AnkiConnect v.6* displayed in your browser window.
+the server is running, you should see the message `AnkiConnect v.6` displayed in your browser window.
 
 ### Notes for Windows Users ###
 
@@ -737,7 +736,7 @@ guarantee that your application continues to function properly in the future.
     ```
 
 
-*   **createNewModel**
+*   **createModel**
 
     Creates a new model to be used in Anki. User must provide the `modelName`, `inOrderFields` and `cardTemplates` to be
     used in the model.
@@ -745,7 +744,7 @@ guarantee that your application continues to function properly in the future.
     *Sample request*
     ```json
     {
-        "action": "createNewModel",
+        "action": "createModel",
         "version": 6,
         "params": {
             "modelName": "newModelName",
@@ -1500,13 +1499,33 @@ guarantee that your application continues to function properly in the future.
 
 *   **guiAddCards**
 
-    Invokes the *Add Cards* dialog.
+    Invokes the *Add Cards* dialog, presets the note using the given deck and model, with the provided field values and tags.
+    Invoking it multiple times closes the old window and _reopen the window_ with the new provided values.
+
+    The `closeAfterAdding` member inside `options` group can be set to true to create a dialog that closes upon adding the note.
+    Invoking the action mutliple times with this option will create _multiple windows_.
 
     *Sample request*:
     ```json
     {
         "action": "guiAddCards",
-        "version": 6
+        "version": 6,
+        "params": {
+            "note": {
+                "deckName": "Default",
+                "modelName": "Cloze",
+                "fields": {
+                    "Text": "The capital of Romania is {{c1::Bucharest}}",
+                    "Extra": "Romania is a country in Europe"
+                },
+                "options": {
+                    "closeAfterAdding": true
+                },
+                "tags": [
+                  "countries"
+                ]
+            }
+        }
     }
     ```
 
@@ -1723,18 +1742,3 @@ guarantee that your application continues to function properly in the future.
         "error": null
     }
     ```
-
-## License ##
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.
