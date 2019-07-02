@@ -17,8 +17,6 @@ files for Visual Studio are also available). Flashcard data was serialized to XM
 Although Meganekko eventually matured to a usable state, I stopped development after I discovered Anki, a more mature
 and feature-rich application.
 
-## Screenshots ##
-
 [![Main window](img/main-thumb.png)](img/main.png)
 [![Card editor](img/editor-thumb.png)](img/editor.png)
 [![Options dialog](img/options-thumb.png)](img/options.png)
