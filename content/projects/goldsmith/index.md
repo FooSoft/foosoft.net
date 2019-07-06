@@ -172,6 +172,8 @@ A growing set of plugins, filters, and other tools are provided to make it easie
     modification via an API similar to jQuery.
 *   [FrontMatter](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/frontmatter): Extract the
     JSON, YAML, or TOML metadata stored in your files.
+*   [GeoTag](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/geotag): Extract the geolocation data
+    stored in image files, optionally performing location lookups.
 *   [Index](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/index): Create metadata for directory file
     listings and generate directory index pages.
 *   [Layout](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/layout): Transform your HTML files with
