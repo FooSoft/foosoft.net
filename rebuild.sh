@@ -1,3 +1,4 @@
 #!/bin/sh
 
-go run *.go .
+rm -rf cache
+go run github.com/FooSoft/foosoft.net .

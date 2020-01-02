@@ -1,3 +1,3 @@
 #!/bin/sh
 
-go run *.go -watch .
+go run github.com/FooSoft/foosoft.net -watch .
