@@ -23,7 +23,7 @@ import (
 	"github.com/FooSoft/goldsmith-components/plugins/tags"
 	"github.com/FooSoft/goldsmith-components/plugins/thumbnail"
 	"github.com/PuerkitoBio/goquery"
-	"github.com/russross/blackfriday"
+	"github.com/russross/blackfriday/v2"
 )
 
 func fixup(doc *goquery.Document) error {
@@ -56,16 +56,16 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		"Layout": "index",
 	}
 
-	markdownFlags := blackfriday.EXTENSION_TABLES |
-		blackfriday.EXTENSION_FENCED_CODE |
-		blackfriday.EXTENSION_AUTOLINK |
-		blackfriday.EXTENSION_STRIKETHROUGH |
-		blackfriday.EXTENSION_SPACE_HEADERS |
-		blackfriday.EXTENSION_HEADER_IDS |
-		blackfriday.EXTENSION_BACKSLASH_LINE_BREAK |
-		blackfriday.EXTENSION_DEFINITION_LISTS |
-		blackfriday.EXTENSION_NO_EMPTY_LINE_BEFORE_BLOCK |
-		blackfriday.EXTENSION_AUTO_HEADER_IDS
+	markdownFlags := blackfriday.Tables |
+		blackfriday.FencedCode |
+		blackfriday.Autolink |
+		blackfriday.Strikethrough |
+		blackfriday.SpaceHeadings |
+		blackfriday.HeadingIDs |
+		blackfriday.BackslashLineBreak |
+		blackfriday.DefinitionLists |
+		blackfriday.NoEmptyLineBeforeBlock |
+		blackfriday.AutoHeadingIDs
 
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
