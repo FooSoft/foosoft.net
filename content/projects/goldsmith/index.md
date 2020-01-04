@@ -170,8 +170,6 @@ A growing set of plugins, filters, and other tools are provided to make it easie
     into named collections.
 *   [Document](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/document): Enable simple DOM
     modification via an API similar to jQuery.
-*   [Exif](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/exif): Extract the EXIF metadata
-    stored in image files, optionally performing location lookups.
 *   [FrontMatter](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/frontmatter): Extract the
     JSON, YAML, or TOML metadata stored in your files.
 *   [Index](https://godoc.org/github.com/FooSoft/goldsmith-components/plugins/index): Create metadata for directory file
