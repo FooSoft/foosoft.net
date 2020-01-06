@@ -12,7 +12,7 @@ Collection = "ProjectsActive"
 The AnkiConnect plugin enables external applications such as [Yomichan](/projects/yomichan/) to communicate with
 [Anki](https://apps.ankiweb.net/) over a network interface. This software makes it possible to execute queries against
 the user's card deck, automatically create new vocabulary and Kanji flash cards, and more. AnkiConnect is compatible
-with the latest stable (2.0.x) and alpha (2.1.x) releases of Anki and works on Linux, Windows, and Mac OS X.
+with the latest stable (2.1.x) releases of Anki; older versions (2.0.x and below) are no longer supported.
 
 ## Table of Contents ##
 
@@ -78,11 +78,11 @@ in order to bind it to all network interfaces on your host.
 
 ### Sample Invocation ###
 
-Every request consists of a JSON-encoded object containing an `action`, a `version`, a set of contextual `params`, and
-an API `key` value (which is optional and can be omitted by default). AnkiConnect will respond with an object containing
-two fields: `result` and `error`. The `result` field contains the return value of the executed API, and the `error`
-field is a description of any exception thrown during API execution (the value `null` is used if execution completed
-successfully).
+Every request consists of a JSON-encoded object containing an `action`, a `version`, contextual `params`, and a `key`
+value used for authentication (which is optional and can be omitted by default). AnkiConnect will respond with an object
+containing two fields: `result` and `error`. The `result` field contains the return value of the executed API, and the
+`error` field is a description of any exception thrown during API execution (the value `null` is used if execution
+completed successfully).
 
 *Sample successful response*:
 ```json
