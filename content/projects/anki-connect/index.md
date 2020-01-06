@@ -212,7 +212,7 @@ guarantee that your application continues to function properly in the future.
 
 *   **sync**
 
-    Synchronizes the local anki collections with ankiweb.
+    Synchronizes the local Anki collections with AnkiWeb.
 
     *Sample request*:
     ```json
