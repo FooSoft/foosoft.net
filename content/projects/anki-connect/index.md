@@ -78,10 +78,11 @@ in order to bind it to all network interfaces on your host.
 
 ### Sample Invocation ###
 
-Every request consists of a JSON-encoded object containing an `action`, a `version`, and a set of contextual `params`.
-AnkiConnect will respond with an object containing two fields: `result` and `error`. The `result` field contains the
-return value of the executed API, and the `error` field is a description of any exception thrown during API execution
-(the value `null` is used if execution completed successfully).
+Every request consists of a JSON-encoded object containing an `action`, a `version`, a set of contextual `params`, and
+an API `key` value (which is optional and can be omitted by default). AnkiConnect will respond with an object containing
+two fields: `result` and `error`. The `result` field contains the return value of the executed API, and the `error`
+field is a description of any exception thrown during API execution (the value `null` is used if execution completed
+successfully).
 
 *Sample successful response*:
 ```json
@@ -205,28 +206,6 @@ guarantee that your application continues to function properly in the future.
     ```json
     {
         "result": 6,
-        "error": null
-    }
-    ```
-
-*   **upgrade**
-
-    Displays a confirmation dialog box in Anki asking the user if they wish to upgrade AnkiConnect to the latest version
-    from the project's [master branch](https://raw.githubusercontent.com/FooSoft/anki-connect/master/AnkiConnect.py) on
-    GitHub. Returns a boolean value indicating if the plugin was upgraded or not.
-
-    *Sample request*:
-    ```json
-    {
-        "action": "upgrade",
-        "version": 6
-    }
-    ```
-
-    *Sample result*:
-    ```json
-    {
-        "result": true,
         "error": null
     }
     ```
