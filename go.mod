@@ -9,5 +9,6 @@ require (
 	github.com/andybalholm/cascadia v1.1.0 // indirect
 	github.com/dlclark/regexp2 v1.2.0 // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
+	github.com/tdewolff/test v1.0.6 // indirect
 	golang.org/x/sys v0.0.0-20200103143344-a1369afcdac7 // indirect
 )
