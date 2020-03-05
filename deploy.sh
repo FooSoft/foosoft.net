@@ -1,4 +1,10 @@
 #!/bin/sh
 
 ./rebuild.sh
-rsync -P -rvzl --delete build/ alex@foosoft.net:/home/alex/www
+rm -rf foosoft.github.io/*
+cp -r build/* foosoft.github.io
+pushd foosoft.github.io
+git add -A
+git commit -m "Update content"
+git push
+popd

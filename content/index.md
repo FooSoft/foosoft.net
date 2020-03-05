@@ -4,9 +4,9 @@ Layout = "page"
 Title = "Home"
 +++
 
-Greetings, my name is Alexei Yatskov, welcome to my homepage. I am a computer game programmer living in
-Washington State, USA. My interests include learning about new technology, contributing to [open source](/projects),
-studying the [Japanese](/tags/japanese) language, and enjoying nature.
+Greetings, my name is Alexei Yatskov, welcome to my homepage. I am a software engineer living in Washington State, USA.
+My interests include learning about new technology, contributing to [open source](/projects), studying the
+[Japanese](/tags/japanese) language, and enjoying nature.
 
 I have over a decade of experience writing performance critical game engine code in [C++](/tags/cpp), having worked on
 many games from start to finish. I am highly proficient in [Python](/tags/python) and [Go](/tags/golang) for tool
