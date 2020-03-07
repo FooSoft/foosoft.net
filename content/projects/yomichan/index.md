@@ -21,8 +21,8 @@ Yomichan provides advanced features not available in other browser-based diction
 *   On-demand audio playback for select dictionary definitions.
 *   Kanji stroke order diagrams are just a click away for most characters.
 *   Custom search page for easily executing custom search queries.
-*   Support for multiple dictionary formats including [EPWING](https://ja.wikipedia.org/wiki/EPWING) via the [Yomichan Import](../yomichan-import) tool.
-*   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](../anki-connect) plugin.
+*   Support for multiple dictionary formats including [EPWING](https://ja.wikipedia.org/wiki/EPWING) via the [Yomichan Import](/projects/yomichan-import) tool.
+*   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](/projects/anki-connect) plugin.
 *   Clean, modern code makes it easy for developers to [contribute](https://github.com/FooSoft/yomichan) new features.
 
 ## Table of Contents ##
@@ -36,7 +36,6 @@ Yomichan provides advanced features not available in other browser-based diction
     *   [Flashcard Creation](#flashcard-creation)
 *   [Keyboard Shortcuts](#keyboard-shortcuts)
 *   [Development](#development)
-    *   [Templates](#templates)
     *   [Dependencies](#dependencies)
 *   [Frequently Asked Questions](#frequently-asked-questions)
 *   [Screenshots](#screenshots)
@@ -65,12 +64,12 @@ submitting issues on GitHub, try the *testing* version, otherwise the *stable* v
 There are several free Japanese dictionaries available for Yomichan, with two of them having glossaries available in
 different languages. You must download and import the dictionaries you wish to use in order to enable Yomichan
 definition lookups. If you have proprietary EPWING dictionaries that you would like to use, please see the [Yomichan
-Import](../yomichan-import) page to learn how to convert and import them into Yomichan.
+Import](/projects/yomichan-import) page to learn how to convert and import them into Yomichan.
 
 Please be aware that the non-English dictionaries contain fewer entries than their English counterparts. Even if your
 primary language is not English, you may consider also importing the English version for better coverage.
 
-*   **[JMdict](http://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese vocabulary)
+*   **[JMdict](https://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese vocabulary)
     *   [jmdict\_dutch.zip](dl/dict/jmdict_dutch.zip)
     *   [jmdict\_english.zip](dl/dict/jmdict_english.zip)
     *   [jmdict\_french.zip](dl/dict/jmdict_french.zip)
@@ -80,7 +79,7 @@ primary language is not English, you may consider also importing the English ver
     *   [jmdict\_slovenian.zip](dl/dict/jmdict_slovenian.zip)
     *   [jmdict\_spanish.zip](dl/dict/jmdict_spanish.zip)
     *   [jmdict\_swedish.zip](dl/dict/jmdict_swedish.zip)
-*   **[JMnedict](http://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese names)
+*   **[JMnedict](https://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese names)
     *   [jmnedict.zip](dl/dict/jmnedict.zip)
 *   **[KireiCake](https://kireicake.com/rikaicakes/)** (Japanese slang)
     *   [kireicake.zip](dl/dict/kireicake.zip)
@@ -126,35 +125,35 @@ primary language is not English, you may consider also importing the English ver
 Yomichan supports the use of custom dictionaries including the esoteric but popular
 [EPWING](https://ja.wikipedia.org/wiki/EPWING) format. They were often utilized in portable electronic dictionaries
 similar to the ones pictured below. These dictionaries are often sought after by language learners for their correctness
-and excellent coverage of the Japanese language. 
+and excellent coverage of the Japanese language.
 
 Unfortunately, as most of the dictionaries released in this format are proprietary I am unable to bundle them with
 Yomichan. You will need to procure these dictionaries yourself and import them with [Yomichan
-Import](../yomichan-import). Please see the project page for additional details.
+Import](/projects/yomichan-import). Please see the project page for additional details.
 
 [![Pocket EPWING dictionaries](img/epwing-devices-thumb.png)](img/epwing-devices.jpg)
 
 ## Anki Integration ##
 
-Yomichan features automatic flashcard creation for [Anki](http://ankisrs.net/), a free application designed to help you
-retain knowledge. This feature requires the prior installation of an Anki plugin called [AnkiConnect](../anki-connect).
+Yomichan features automatic flashcard creation for [Anki](https://apps.ankiweb.net/), a free application designed to help you
+retain knowledge. This feature requires the prior installation of an Anki plugin called [AnkiConnect](/projects/anki-connect).
 Please see the respective project page for more information about how to set up this software.
 
 ### Flashcard Configuration ###
 
 Before flashcards can be automatically created, you must configure the templates used to create term and/or Kanji notes.
 If you are unfamiliar with Anki deck and model management, this would be a good time to reference the [Anki
-Manual](http://ankisrs.net/docs/manual.html). In short, you must specify what information should be included in the
+Manual](https://apps.ankiweb.net/docs/manual.html). In short, you must specify what information should be included in the
 flashcards that Yomichan creates through AnkiConnect.
 
 Flashcard fields can be configured with the following steps:
 
 1.  Open the Yomichan options page and scroll down to the section labeled *Anki Options*.
-2.  Tick the checkbox labeled *Enable Anki integration* (Anki must be running with [AnkiConnect](../anki-connect) installed).
+2.  Tick the checkbox labeled *Enable Anki integration* (Anki must be running with [AnkiConnect](/projects/anki-connect) installed).
 3.  Select the type of template to configure by clicking on either the *Terms* or *Kanji* tabs.
 4.  Select the Anki deck and model to use for new creating new flashcards of this type.
 5.  Fill the model fields with markers corresponding to the information you wish to include (several can be used at
-    once). Advanced users can also configure the actual [Handlebars](http://handlebarsjs.com/) templates used to create
+    once). Advanced users can also configure the actual [Handlebars](https://handlebarsjs.com/) templates used to create
     the flashcard contents (this is strictly optional).
 
     #### Markers for Term Cards ####
@@ -171,10 +170,10 @@ Flashcard fields can be configured with the following steps:
     `{furigana-plain}` | Term expressed as Kanji with Furigana displayed next to it in brackets (e.g. 日本語[にほんご]).
     `{glossary}` | List of definitions for the term (output format depends on whether running in *grouped* mode).
     `{reading}` | Kana reading for the term (empty for terms where the expression is the reading).
+    `{screenshot}` | Screenshot of the web page taken at the time the term was added.
     `{sentence}` | Sentence, quote, or phrase in which the term appears in the source content.
     `{tags}` | Grammar and usage tags providing information about the term (unavailable in *grouped* mode).
     `{url}` | Address of the web page in which the term appeared in.
-    `{screenshot}` | Screenshot of the web page taken at the time the term was added.
 
     #### Markers for Kanji Cards ####
 
@@ -188,9 +187,9 @@ Flashcard fields can be configured with the following steps:
     `{glossary}` | List of definitions for the Kanji.
     `{kunyomi}` | Kunyomi (Japanese reading) for the Kanji expressed as Katakana.
     `{onyomi}` | Onyomi (Chinese reading) for the Kanji expressed as Hiragana.
+    `{screenshot}` | Screenshot of the web page taken at the time the Kanji was added.
     `{sentence}` | Sentence, quote, or phrase in which the character appears in the source content.
     `{url}` | Address of the web page in which the Kanji appeared in.
-    `{screenshot}` | Screenshot of the web page taken at the time the Kanji was added.
 
 When creating your model for Yomichan, *please make sure that you pick a unique field to be first*; fields that will
 contain `{expression}` or `{character}` are ideal candidates for this. Anki does not require duplicate flashcards to be
@@ -210,7 +209,7 @@ Below are some troubleshooting tips you can try if you are unable to create new 
 
 *   Individual icons will appear grayed out if a flashcard cannot be created for the current definition (e.g. it already exists in the deck).
 *   If all of the buttons appear grayed out then you should double-check your deck and model configuration settings.
-*   If no icons appear at all, please make sure that Anki is running in the background and that [AnkiConnect](../anki-connect) has been installed.
+*   If no icons appear at all, please make sure that Anki is running in the background and that [AnkiConnect](/projects/anki-connect) has been installed.
 
 ## Keyboard Shortcuts ##
 
@@ -245,32 +244,21 @@ other developers who want to help out. I take pride in the high quality of the c
 following basic guidelines when creating pull requests:
 
 *   Please discuss large features before writing code.
-*   Follow the [conventions and style](https://raw.githubusercontent.com/FooSoft/dotfiles/master/.eslintrc.json) of the existing code.
+*   Follow the [conventions and style](https://raw.githubusercontent.com/FooSoft/yomichan/master/.eslintrc.json) of the existing code.
 *   Write clean, modern ES6 code (`const`/`let`, `await`, arrow functions, etc.)
 *   Large pull requests without a clear scope will not be merged.
 *   Incomplete or non-standalone features will not be merged.
 
-### Templates ###
-
-Yomichan uses [Handlebars](http://handlebarsjs.com/) templates for user interface generation. The source templates are
-found in the `tmpl` directory and the compiled version is stored in the `ext/bg/js/templates.js` file. If you modify the
-source templates, you will need to also recompile them. If you are developing on Linux or Mac OS X, you can use the
-included `build_tmpl.sh` and `build_tmpl_auto.sh` shell scripts to do this for you
-([inotify-tools](https://github.com/rvoicilas/inotify-tools/wiki) required). Otherwise, simply execute `handlebars
-tmpl/*.html -f ext/bg/js/templates.js` from the project's base directory to compile all the templates.
-
 ### Dependencies ###
 
-Yomichan uses several third-party libraries to function. Below are links to homepages and snapshots of the exact
-versions packaged.
+Yomichan uses several third-party libraries to function. Below are links to homepages, snapshots, and licenses of the
+exact versions packaged.
 
-*   Bootstrap Toggle: [homepage](http://www.bootstraptoggle.com/) - [snapshot](https://github.com/minhur/bootstrap-toggle/archive/b76c094.zip)
-*   Bootstrap: [homepage](http://getbootstrap.com/) - [snapshot](https://github.com/twbs/bootstrap/releases/download/v3.3.7/bootstrap-3.3.7-dist.zip)
-*   Dexie: [homepage](http://dexie.org/) - [snapshot](https://github.com/dfahlander/Dexie.js/archive/v2.0.0-beta.10.zip)
-*   Handlebars: [homepage](http://handlebarsjs.com/) - [snapshot](http://builds.handlebarsjs.com.s3.amazonaws.com/handlebars.min-714a4c4.js)
-*   JQuery: [homepage](https://blog.jquery.com/) - [snapshot](https://code.jquery.com/jquery-3.2.1.min.js)
-*   JSZip: [homepage](http://stuk.github.io/jszip/) - [snapshot](https://raw.githubusercontent.com/Stuk/jszip/de7f52fbcba485737bef7923a83f0fad92d9f5bc/dist/jszip.min.js)
-*   WanaKana: [homepage](http://wanakana.com/) - [snapshot](https://raw.githubusercontent.com/WaniKani/WanaKana/7c4a052/gh-pages/assets/js/wanakana.min.js)
+*   Bootstrap: [homepage](https://getbootstrap.com/) - [snapshot](https://github.com/twbs/bootstrap/releases/download/v3.3.7/bootstrap-3.3.7-dist.zip) - [license](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
+*   Handlebars: [homepage](https://handlebarsjs.com/) - [snapshot](http://builds.handlebarsjs.com.s3.amazonaws.com/handlebars.min-714a4c4.js) - [license](https://github.com/wycats/handlebars.js/blob/v4.0.6/LICENSE)
+*   jQuery: [homepage](https://blog.jquery.com/) - [snapshot](https://code.jquery.com/jquery-3.2.1.min.js) - [license](https://github.com/jquery/jquery/blob/3.2.1/LICENSE.txt)
+*   JSZip: [homepage](https://stuk.github.io/jszip/) - [snapshot](https://raw.githubusercontent.com/Stuk/jszip/de7f52fbcba485737bef7923a83f0fad92d9f5bc/dist/jszip.min.js) - [license](https://github.com/Stuk/jszip/blob/v3.1.3/LICENSE.markdown)
+*   WanaKana: [homepage](https://wanakana.com/) - [snapshot](https://unpkg.com/wanakana@4.0.2/umd/wanakana.min.js) - [license](https://github.com/WaniKani/WanaKana/blob/4.0.2/LICENSE)
 
 ## Frequently Asked Questions ##
 
