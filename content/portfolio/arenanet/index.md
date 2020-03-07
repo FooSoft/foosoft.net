@@ -13,7 +13,7 @@ Title = "ArenaNet"
 
 ---
 
-## Guild Wars 2 Engine <small>2007 -- 2014</small>
+## Guild Wars 2 Engine
 
 Upon leaving my job at [Amaze Entertainment](https://en.wikipedia.org/wiki/Amaze_Entertainment), I joined the team at
 [ArenaNet](https://en.wikipedia.org/wiki/ArenaNet) in autumn of 2007, just in time for the kickoff for the unannounced
@@ -52,7 +52,7 @@ my career as a software engineer.
 
 ---
 
-## New Technology Initiative <small>2016 -- 2019</small>
+## New Technology Initiative
 
 I returned to [ArenaNet](https://www.arena.net) after completing my studies to contribute to a new and exciting
 technology initiative. Given the title of *Programmer at Large*, I had the latitude and trust of my employer to work on
