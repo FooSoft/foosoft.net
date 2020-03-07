@@ -2,6 +2,10 @@ body {
     padding-top: 5rem;
 }
 
+small {
+    color: #6c757d;
+}
+
 img {
     max-width: 100%;
 }

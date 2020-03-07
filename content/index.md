@@ -22,7 +22,6 @@ development and automation. More recently, I have been extending my skills to in
 technology.
 
 </div>
-
 <div class="col-md-auto">
 
 ![](img/alex.jpg)
