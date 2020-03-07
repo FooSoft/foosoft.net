@@ -24,7 +24,7 @@ technology.
 </div>
 <div class="col-md-auto">
 
-![](img/alex.jpg)
+![](img/alex.png)
 
 </div>
 </div>
