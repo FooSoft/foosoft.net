@@ -48,6 +48,9 @@ my career as a software engineer.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
 
+[![Screenshot 1](img/gw2-ss1-thumb.png)](img/gw2-ss1.jpg)
+[![Screenshot 2](img/gw2-ss2-thumb.png)](img/gw2-ss2.jpg)
+[![Screenshot 3](img/gw2-ss3-thumb.png)](img/gw2-ss3.jpg)
 [![Packaging](img/gw2-thumb.png)](img/gw2.png)
 
 ---
