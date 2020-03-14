@@ -718,7 +718,8 @@ guarantee that your application continues to function properly in the future.
 *   **createModel**
 
     Creates a new model to be used in Anki. User must provide the `modelName`, `inOrderFields` and `cardTemplates` to be
-    used in the model.
+    used in the model. Optionally the `Name` field can be provided for each entry of `cardTemplates`. By default the
+    card names will be `Card 1`, `Card 2`, and so on.
 
     *Sample request*
     ```json
@@ -731,6 +732,7 @@ guarantee that your application continues to function properly in the future.
             "css": "Optional CSS with default to builtin css",
             "cardTemplates": [
                 {
+                    "Name": "My Card 1",
                     "Front": "Front html {{Field1}}",
                     "Back": "Back html  {{Field2}}"
                 }
@@ -781,7 +783,7 @@ guarantee that your application continues to function properly in the future.
             ],
             "tmpls":[
                 {
-                    "name":"Card 1",
+                    "name":"My Card 1",
                     "ord":0,
                     "qfmt":"",
                     "afmt":"This is the back of the card {{Field2}}",
@@ -1503,9 +1505,10 @@ guarantee that your application continues to function properly in the future.
 
 *   **storeMediaFile**
 
-    Stores a file with the specified base64-encoded contents inside the media folder. To prevent Anki from removing
-    files not used by any cards (e.g. for configuration files), prefix the filename with an underscore. These files are
-    still synchronized to AnkiWeb.
+    Stores a file with the specified base64-encoded contents inside the media folder. alternatively you can specify a
+    url from where the file shell be downloaded. If both field `data` and `url` are provided, the `data` field will be
+    used. To prevent Anki from removing files not used by any cards (e.g. for configuration files), prefix the filename
+    with an underscore. These files are still synchronized to AnkiWeb.
 
     *Sample request*:
     ```json
@@ -1530,6 +1533,26 @@ guarantee that your application continues to function properly in the future.
     *Content of `_hello.txt`*:
     ```
     Hello world!
+    ```
+
+    *Sample request*:
+    ```json
+    {
+        "action": "storeMediaFile",
+        "version": 6,
+        "params": {
+            "filename": "_hello.txt",
+            "url": "https://url.to.file"
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```json
+    {
+        "result": null,
+        "error": null
+    }
     ```
 
 *   **retrieveMediaFile**
