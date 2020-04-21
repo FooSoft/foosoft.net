@@ -285,6 +285,26 @@ guarantee that your application continues to function properly in the future.
     }
     ```
 
+*   **getNumCardsReviewedToday**
+
+    Gets the count of cards that have been reviewed in the current day (with day start time as configured by user in anki)
+
+    *Sample request*:
+    ```json
+    {
+        "action": "getNumCardsReviewedToday",
+        "version": 6
+    }
+    ```
+
+    *Sample result*:
+    ```json
+    {
+        "result": 0,
+        "error": null
+    }
+    ```
+
 #### Decks ####
 
 *   **deckNames**
@@ -1872,6 +1892,35 @@ guarantee that your application continues to function properly in the future.
     ```json
     {
         "result": null,
+        "error": null
+    }
+    ```
+
+### Export ###
+
+*   **exportPackage**
+
+    Exports a given deck in .apkg format. Returns `true` if successful or `false` otherwise.
+    The optional property `includeSched` (default is `false`) can be specified to include the
+    cards' scheduling data.
+
+    *Sample request*:
+    ```json
+    {
+        "action": "exportPackage",
+        "version": 6,
+        "params": {
+            "deck": "Default",
+            "path": "/data/Deck.apkg",
+            "includeSched": true
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```json
+    {
+        "result": true,
         "error": null
     }
     ```
