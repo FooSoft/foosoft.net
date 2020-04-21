@@ -27,7 +27,7 @@
         <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-        <div class="navbar-nav">
+        <div class="navbar-nav ml-auto">
             {{$area := .Meta.Area}}
             <a class="nav-item nav-link {{if $area}}{{if eq $area "overview"}}active{{end}}{{end}}" href="/">Overview</a>
             <a class="nav-item nav-link {{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}" href="/posts/">Posts</a>
