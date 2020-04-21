@@ -25,7 +25,7 @@ Yomichan provides advanced features not available in other browser-based diction
 *   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](/projects/anki-connect) plugin.
 *   Clean, modern code makes it easy for developers to [contribute](https://github.com/FooSoft/yomichan) new features.
 
-## Table of Contents ##
+## Table of Contents
 
 *   [Installation](#installation)
 *   [Dictionaries](#dictionaries)
@@ -41,7 +41,7 @@ Yomichan provides advanced features not available in other browser-based diction
 *   [Screenshots](#screenshots)
 *   [License](#license)
 
-## Installation ##
+## Installation
 
 Yomichan comes in two flavors: *stable* and *testing*. Over the years, this extension has evolved to contain many
 complex features, which have become increasingly difficult for me to test across different browsers, versions, and
@@ -59,7 +59,7 @@ submitting issues on GitHub, try the *testing* version, otherwise the *stable* v
 
     [![](img/firefox-marketplace.png)](https://addons.mozilla.org/en-US/firefox/addon/yomichan/)
 
-## Dictionaries ##
+## Dictionaries
 
 There are several free Japanese dictionaries available for Yomichan, with two of them having glossaries available in
 different languages. You must download and import the dictionaries you wish to use in order to enable Yomichan
@@ -91,9 +91,9 @@ primary language is not English, you may consider also importing the English ver
 *   **[Innocent Corpus](https://forum.koohii.com/post-168613.html#pid168613)** (Term and Kanji frequencies across 5000+ novels)
     *   [innocent\_corpus.zip](dl/dict/innocent_corpus.zip)
 *   **[Kanjium](https://github.com/mifunetoshiro/kanjium)** (Pitch dictionary, see [related project page](https://github.com/toasted-nutbread/yomichan-pitch-accent-dictionary) for details)
-    *   [kanjium_pitch_accents.zip](dl/dict/kanjium_pitch_accents.zip) (currently available for **testing version only**)
+    *   [kanjium_pitch_accents.zip](dl/dict/kanjium_pitch_accents.zip)
 
-## Basic Usage ##
+## Basic Usage
 
 1.  Click on the ![](img/yomichan-icon.png) icon in the browser toolbar to open the Yomichan actions dialog.
 
@@ -122,7 +122,7 @@ primary language is not English, you may consider also importing the English ver
 
     [![](img/ui-kanji-thumb.png)](img/ui-kanji.png)
 
-## Custom Dictionaries ##
+## Custom Dictionaries
 
 Yomichan supports the use of custom dictionaries including the esoteric but popular
 [EPWING](https://ja.wikipedia.org/wiki/EPWING) format. They were often utilized in portable electronic dictionaries
@@ -135,13 +135,13 @@ Import](/projects/yomichan-import). Please see the project page for additional d
 
 [![Pocket EPWING dictionaries](img/epwing-devices-thumb.png)](img/epwing-devices.jpg)
 
-## Anki Integration ##
+## Anki Integration
 
 Yomichan features automatic flashcard creation for [Anki](https://apps.ankiweb.net/), a free application designed to help you
 retain knowledge. This feature requires the prior installation of an Anki plugin called [AnkiConnect](/projects/anki-connect).
 Please see the respective project page for more information about how to set up this software.
 
-### Flashcard Configuration ###
+### Flashcard Configuration
 
 Before flashcards can be automatically created, you must configure the templates used to create term and/or Kanji notes.
 If you are unfamiliar with Anki deck and model management, this would be a good time to reference the [Anki
@@ -158,7 +158,7 @@ Flashcard fields can be configured with the following steps:
     once). Advanced users can also configure the actual [Handlebars](https://handlebarsjs.com/) templates used to create
     the flashcard contents (this is strictly optional).
 
-    #### Markers for Term Cards ####
+    #### Markers for Term Cards
 
     Marker | Description
     -------|------------
@@ -177,7 +177,7 @@ Flashcard fields can be configured with the following steps:
     `{tags}` | Grammar and usage tags providing information about the term (unavailable in *grouped* mode).
     `{url}` | Address of the web page in which the term appeared in.
 
-    #### Markers for Kanji Cards ####
+    #### Markers for Kanji Cards
 
     Marker | Description
     -------|------------
@@ -199,7 +199,7 @@ added to a deck and uses the first field in the model to check for duplicates. I
 configured to be the first field in your model and already have <ruby>橋<rt>はし</rt></ruby> in your deck, you will not
 be able to create a flashcard for <ruby>箸<rt>はし</rt></ruby>, because they share the same reading.
 
-### Flashcard Creation ###
+### Flashcard Creation
 
 Once Yomichan is configured, it becomes trivial to create new flashcards with a single click. You will see the following
 icons next to term definitions.
@@ -213,7 +213,7 @@ Below are some troubleshooting tips you can try if you are unable to create new 
 *   If all of the buttons appear grayed out then you should double-check your deck and model configuration settings.
 *   If no icons appear at all, please make sure that Anki is running in the background and that [AnkiConnect](/projects/anki-connect) has been installed.
 
-## Keyboard Shortcuts ##
+## Keyboard Shortcuts
 
 The following shortcuts are globally available:
 
@@ -239,7 +239,7 @@ Shortcut | Action
 <kbd>Alt</kbd> + <kbd>p</kbd> | Play audio for current term.
 <kbd>Alt</kbd> + <kbd>k</kbd> | Add current Kanji to Anki.
 
-## Development ##
+## Development
 
 Working on Yomichan and related tools is very time consuming and I am always on the lookout for code contributions from
 other developers who want to help out. I take pride in the high quality of the codebase and ask you to follow the
@@ -251,7 +251,7 @@ following basic guidelines when creating pull requests:
 *   Large pull requests without a clear scope will not be merged.
 *   Incomplete or non-standalone features will not be merged.
 
-### Dependencies ###
+### Dependencies
 
 Yomichan uses several third-party libraries to function. Below are links to homepages, snapshots, and licenses of the
 exact versions packaged.
@@ -262,7 +262,7 @@ exact versions packaged.
 *   JSZip: [homepage](https://stuk.github.io/jszip/) - [snapshot](https://raw.githubusercontent.com/Stuk/jszip/de7f52fbcba485737bef7923a83f0fad92d9f5bc/dist/jszip.min.js) - [license](https://github.com/Stuk/jszip/blob/v3.1.3/LICENSE.markdown)
 *   WanaKana: [homepage](https://wanakana.com/) - [snapshot](https://unpkg.com/wanakana@4.0.2/umd/wanakana.min.js) - [license](https://github.com/WaniKani/WanaKana/blob/4.0.2/LICENSE)
 
-## Frequently Asked Questions ##
+## Frequently Asked Questions
 
 **I'm having problems importing dictionaries in Firefox, what do I do?**
 
@@ -331,7 +331,7 @@ Developing Yomichan requires a significant understanding of Japanese sentence st
 to invest in learning yet another language; therefore other languages will not be supported. I will also not accept
 pull request containing this functionality, as I will ultimately be the one maintaining your code.
 
-## Legal ##
+## Legal
 
 Required licensing notices for this project follow below:
 
@@ -347,7 +347,7 @@ Required licensing notices for this project follow below:
     The pitch accent notation, verb particle data, phonetics, homonyms and other additions or modifications to EDICT,
     KANJIDIC or KRADFILE were provided by Uros Ozvatic through his free database.
 
-## Screenshots ##
+## Screenshots
 
 [![Term definitions](img/ss-terms-thumb.png)](img/ss-terms.png)
 [![Kanji information](img/ss-kanji-thumb.png)](img/ss-kanji.png)
