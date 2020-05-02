@@ -230,6 +230,26 @@ guarantee that your application continues to function properly in the future.
     }
     ```
 
+*   **getProfiles**
+
+    Retrieve the list of profiles.
+
+    *Sample request*:
+    ```json
+    {
+        "action": "getProfiles",
+        "version": 6
+    }
+    ```
+
+    *Sample result*:
+    ```json
+    {
+        "result": ["User 1"],
+        "error": null
+    }
+    ```
+
 *   **loadProfile**
 
     Selects the profile specified in request.
@@ -319,6 +339,30 @@ guarantee that your application continues to function properly in the future.
             "deck": "Default",
             "path": "/data/Deck.apkg",
             "includeSched": true
+        }
+    }
+    ```
+
+    *Sample result*:
+    ```json
+    {
+        "result": true,
+        "error": null
+    }
+    ```
+
+*   **importPackage**
+
+    Imports a file in `.apkg` format into the collection. Returns `true` if successful or `false` otherwise.
+    Note that the file path is relative to Anki's collection.media folder, not to the client.
+
+    *Sample request*:
+    ```json
+    {
+        "action": "importPackage",
+        "version": 6,
+        "params": {
+            "path": "/data/Deck.apkg",
         }
     }
     ```
