@@ -1,5 +1,5 @@
 body {
-    padding-top: 5.5rem;
+    padding-top: 5.45rem;
 }
 
 small {
@@ -43,7 +43,7 @@ h1 small, h2 small {
     fill: #6c757d;
     position: absolute;
     right: 0;
-    top: 3.9rem;
+    top: 3.85rem;
 }
 
 .github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}
