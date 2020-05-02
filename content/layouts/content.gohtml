@@ -21,10 +21,10 @@
 {{template "header" .}}
 {{template "navbar" .}}
 <div class="container">
-    <h1>Tagged &ldquo;{{.Meta.TagState.CurrentIndex.RawName}}&rdquo;</h1>
+    <h1>Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</h1>
     <hr>
     <ul>
-        {{range .Meta.TagState.CurrentIndex.TaggedFiles}}
+        {{range .Meta.TagState.CurrentTag.TaggedFiles}}
         <li><a href="/{{.Path}}">{{.Meta.Title}}</a></li>
         {{end}}
     </ul>

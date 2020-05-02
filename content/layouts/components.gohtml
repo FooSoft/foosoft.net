@@ -12,7 +12,7 @@
         {{if .Meta.Title}}
         <title>FooSoft Productions - {{.Meta.Title}}</title>
         {{else if eq .Meta.Layout "tag"}}
-        <title>FooSoft Productions - Tagged "{{.Meta.TagState.CurrentIndex.RawName}}"</title>
+        <title>FooSoft Productions - Tagged "{{.Meta.TagState.CurrentTag.RawName}}"</title>
         {{else if eq .Meta.Layout "index"}}
         <title>FooSoft Productions - Index of /{{.Dir}}</title>
         {{end}}
@@ -76,7 +76,7 @@
         {{if .Meta.Title}}
         <span class="breadcrumb-item active">{{.Meta.Title}}</span>
         {{else if eq .Meta.Layout "tag"}}
-        <span class="breadcrumb-item active">Tagged &ldquo;{{.Meta.TagState.CurrentIndex.RawName}}&rdquo;</span>
+        <span class="breadcrumb-item active">Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</span>
         {{end}}
     </nav>
 </div>
