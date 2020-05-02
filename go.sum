@@ -1,7 +1,7 @@
 github.com/FooSoft/goldsmith v0.0.0-20200102021543-f410ad444d75 h1:haqe6jzeO6sxSPmXLMNUDJcoFLs47PPS7F9tjWCMdOM=
 github.com/FooSoft/goldsmith v0.0.0-20200102021543-f410ad444d75/go.mod h1:4Xvg5yaavuqsFYPiQgc2bB3R3O+qZrWxgvfIQTZxt34=
-github.com/FooSoft/goldsmith-components v0.0.0-20200501044319-79aa6fb5786c h1:pt/falfar32HwhNGYVlxQeYrUG2qpzAKEJWeakh92xo=
-github.com/FooSoft/goldsmith-components v0.0.0-20200501044319-79aa6fb5786c/go.mod h1:04Lu/hpGPnuBJdOvFN9hq6sy2bw4u1+jKvDRkqLK3UU=
+github.com/FooSoft/goldsmith-components v0.0.0-20200502034425-f5cbb20e724c h1:RLOUTnuTESUEeB3qP/UYIDMj7R5k5D3FEqHE1BTqvC8=
+github.com/FooSoft/goldsmith-components v0.0.0-20200502034425-f5cbb20e724c/go.mod h1:04Lu/hpGPnuBJdOvFN9hq6sy2bw4u1+jKvDRkqLK3UU=
 github.com/PuerkitoBio/goquery v1.5.1 h1:PSPBGne8NIUWw+/7vFBV+kG2J/5MOjbzc7154OaKCSE=
 github.com/PuerkitoBio/goquery v1.5.1/go.mod h1:GsLWisAFVj4WgDibEWF4pvYnkVQBpKBKeU+7zCJoLcc=
 github.com/alecthomas/assert v0.0.0-20170929043011-405dbfeb8e38/go.mod h1:r7bzyVFMNntcxPZXK3/+KdruV1H5KSlyVY0gc+NgInI=

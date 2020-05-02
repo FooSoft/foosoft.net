@@ -12,7 +12,7 @@
         {{if .Meta.Title}}
         <title>FooSoft Productions - {{.Meta.Title}}</title>
         {{else if eq .Meta.Layout "tag"}}
-        <title>FooSoft Productions - Tagged "{{.Meta.TagState.Index.RawName}}"</title>
+        <title>FooSoft Productions - Tagged "{{.Meta.TagState.CurrentIndex.RawName}}"</title>
         {{else if eq .Meta.Layout "index"}}
         <title>FooSoft Productions - Index of /{{.Dir}}</title>
         {{end}}
@@ -57,10 +57,10 @@
 {{end}}
 
 {{define "cloud"}}
-{{if .Meta.TagState.Tags}}
+{{if .Meta.TagState.CurrentTags}}
 <div>
-    {{range .Meta.TagState.Tags}}
-    <a class="badge badge-secondary" href="/{{.Path}}">{{.RawName}}</a>
+    {{range .Meta.TagState.CurrentTags}}
+    <a class="badge badge-secondary" href="/{{.IndexFile.Path}}">{{.RawName}}</a>
     {{end}}
 </div>
 {{end}}
@@ -76,7 +76,7 @@
         {{if .Meta.Title}}
         <span class="breadcrumb-item active">{{.Meta.Title}}</span>
         {{else if eq .Meta.Layout "tag"}}
-        <span class="breadcrumb-item active">Tagged &ldquo;{{.Meta.TagState.Index.RawName}}&rdquo;</span>
+        <span class="breadcrumb-item active">Tagged &ldquo;{{.Meta.TagState.CurrentIndex.RawName}}&rdquo;</span>
         {{end}}
     </nav>
 </div>

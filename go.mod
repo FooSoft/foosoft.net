@@ -4,6 +4,6 @@ go 1.13
 
 require (
 	github.com/FooSoft/goldsmith v0.0.0-20200102021543-f410ad444d75
-	github.com/FooSoft/goldsmith-components v0.0.0-20200501044319-79aa6fb5786c
+	github.com/FooSoft/goldsmith-components v0.0.0-20200502034425-f5cbb20e724c
 	github.com/PuerkitoBio/goquery v1.5.1
 )

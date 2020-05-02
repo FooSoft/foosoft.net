@@ -21,10 +21,10 @@
 {{template "header" .}}
 {{template "navbar" .}}
 <div class="container">
-    <h1>Tagged &ldquo;{{.Meta.TagState.Index.RawName}}&rdquo;</h1>
+    <h1>Tagged &ldquo;{{.Meta.TagState.CurrentIndex.RawName}}&rdquo;</h1>
     <hr>
     <ul>
-        {{range .Meta.TagState.Index.Files}}
+        {{range .Meta.TagState.CurrentIndex.TaggedFiles}}
         <li><a href="/{{.Path}}">{{.Meta.Title}}</a></li>
         {{end}}
     </ul>
@@ -40,8 +40,8 @@
     <h1>Tags</h1>
     <hr>
     <ul>
-        {{range .Meta.TagState.InfoByCount}}
-        <li><a href="/{{.Path}}">{{.RawName}}</a> ({{len .Files}})</li>
+        {{range .Meta.TagState.TagsByCount}}
+        <li><a href="/{{.IndexFile.Path}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
         {{end}}
     </ul>
     {{template "breadcrumbs" .}}
@@ -56,7 +56,7 @@
     <h1>Index of /{{.Dir}}</h1>
     <hr>
     <ul class="list-unstyled">
-        {{range .Meta.Files}}
+        {{range .Meta.TaggedFiles}}
         {{if .IsDir}}<strong>{{end}}
             <li><a href="/{{.Path}}">{{.Name}}</a></li>
             {{if .IsDir}}</strong>{{end}}
