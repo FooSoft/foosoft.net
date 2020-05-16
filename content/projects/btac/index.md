@@ -20,8 +20,6 @@ basis.
 
 I lost the source code for this application long ago, but that is probably for the best.
 
-## Screenshots ##
-
 [![Butterfly in ASCII](img/btac1-thumb.png)](img/btac1.gif)
 [![Woman in ASCII](img/btac2-thumb.png)](img/btac2.gif)
 [![Flower in ASCII](img/btac3-thumb.png)](img/btac3.gif)
