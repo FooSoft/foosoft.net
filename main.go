@@ -28,7 +28,7 @@ import (
 func fixup(doc *goquery.Document) error {
 	doc.Find("table").AddClass("table").Find("thead").AddClass("thead-light")
 	doc.Find(":not(a) > img ").Each(func(i int, s *goquery.Selection) {
-		s.AddClass("no-shadow", "p-3", "mb-5", "bg-light", "rounded")
+		s.AddClass("no-shadow", "p-3", "bg-light", "rounded")
 	})
 	doc.Find("img[src*='thumb']").Each(func(i int, s *goquery.Selection) {
 		thumbLink := s.ParentFiltered("a")
