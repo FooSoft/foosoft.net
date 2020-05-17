@@ -15,6 +15,12 @@ States to continue my career as a game programmer.
 You can select a link from the list below to read more about my experience or view my
 [resume](dl/alexei_yatskov_resume.pdf).
 
+## Microsoft <small>2019 -- ...</small>
+
+In the role of Senior Engineer at Microsoft, I am responsible for developing game platform software for current and next
+generation console hardware.
+
+
 ## [ArenaNet](/portfolio/arenanet) <small>2007 -- 2014 ... 2016 -- 2019</small>
 
 I joined the team just in time for the development kickoff of the award-winning [Guild Wars
