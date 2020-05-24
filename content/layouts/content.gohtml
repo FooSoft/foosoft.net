@@ -55,13 +55,27 @@
 <div class="container">
     <h1>Index of /{{.Dir}}</h1>
     <hr>
-    <ul class="list-unstyled">
-        {{range .Meta.TaggedFiles}}
-        {{if .IsDir}}<strong>{{end}}
-            <li><a href="/{{.Path}}">{{.Name}}</a></li>
-            {{if .IsDir}}</strong>{{end}}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Size</th>
+            </tr>
+        </thead>
+        <tbody>
+        {{range .Meta.Files}}
+            <tr>
+                {{if .IsDir}}
+                <td><strong><a href="/{{.Path}}">{{.Name}}</a></strong></td>
+                <td></td>
+                {{else}}
+                <td><a href="/{{.Path}}">{{.Name}}</a></td>
+                <td>{{.File.Size}}</td>
+                {{end}}
+            </tr>
         {{end}}
-    </ul>
+        </tbody>
+    </table>
     {{template "breadcrumbs" .}}
 </div>
 {{template "footer" .}}
