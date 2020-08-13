@@ -83,12 +83,27 @@
 {{end}}
 {{end}}
 
-{{define "item"}}
-<li><a href="/{{.Path}}">{{.Meta.Title}}</a>{{if .Meta.Description}}: {{.Meta.Description}}{{end}}</li>
+{{define "description-list-item"}}
+<li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
 {{end}}
 
-{{define "collection"}}
-<ul>{{range .}}{{template "item" .}}{{end}}</ul>
+{{define "description-list"}}
+<ul>{{range .}}{{template "description-list-item" .}}{{end}}</ul>
+{{end}}
+
+{{define "summary-list-item"}}
+<p>
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title"><a href="/{{.Path}}">{{.Meta.Title}}</a></h5>
+            <p class="card-text">{{.Meta.Summary}}</p>
+        </div>
+    </div>
+</p>
+{{end}}
+
+{{define "summary-list"}}
+{{range .}}{{template "summary-list-item" .}}{{end}}
 {{end}}
 
 {{define "footer"}}
