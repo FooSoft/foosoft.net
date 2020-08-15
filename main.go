@@ -19,10 +19,14 @@ import (
 	"github.com/FooSoft/goldsmith-components/plugins/markdown"
 	"github.com/FooSoft/goldsmith-components/plugins/minify"
 	"github.com/FooSoft/goldsmith-components/plugins/summary"
-	"github.com/FooSoft/goldsmith-components/plugins/syntax"
 	"github.com/FooSoft/goldsmith-components/plugins/tags"
 	"github.com/FooSoft/goldsmith-components/plugins/thumbnail"
 	"github.com/PuerkitoBio/goquery"
+	"github.com/yuin/goldmark"
+	highlighting "github.com/yuin/goldmark-highlighting"
+	"github.com/yuin/goldmark/extension"
+	"github.com/yuin/goldmark/parser"
+	"github.com/yuin/goldmark/renderer/html"
 )
 
 func fixup(doc *goquery.Document) error {
@@ -48,6 +52,13 @@ type builder struct {
 func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 	log.Print("building...")
 
+	gm := goldmark.New(
+		goldmark.WithExtensions(extension.GFM, extension.Typographer),
+		goldmark.WithParserOptions(parser.WithAutoHeadingID()),
+		goldmark.WithRendererOptions(html.WithUnsafe()),
+		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("github"))),
+	)
+
 	tagMeta := map[string]interface{}{
 		"Area":        "tags",
 		"CrumbParent": "tags",
@@ -62,7 +73,7 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Cache(cacheDir).
 		Clean(true).
 		Chain(frontmatter.New()).
-		Chain(markdown.New()).
+		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(summary.New()).
 		Chain(collection.New()).
 		Chain(index.New(indexMeta)).
@@ -70,7 +81,6 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(breadcrumbs.New()).
 		Chain(layout.New()).
 		Chain(absolute.New()).
-		Chain(syntax.New().Placement(syntax.PlaceInline)).
 		Chain(document.New(fixup)).
 		Chain(thumbnail.New()).
 		FilterPush(condition.New(b.dev)).
