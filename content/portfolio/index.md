@@ -15,13 +15,13 @@ States to continue my career as a game programmer.
 You can select a link from the list below to read more about my experience or view my
 [resume](dl/alexei_yatskov_resume.pdf).
 
-## Microsoft <small>2019 -- ...</small>
+## Microsoft
 
 In the role of Senior Engineer at Microsoft, I am responsible for developing game platform software for current and next
 generation console hardware.
 
 
-## [ArenaNet](/portfolio/arenanet) <small>2007 -- 2014 ... 2016 -- 2019</small>
+## [ArenaNet](/portfolio/arenanet)
 
 I joined the team just in time for the development kickoff of the award-winning [Guild Wars
 2](http://www.guildwars2.com/) MMORPG. Although my official role was that of an engine programmer, I made significant
@@ -36,7 +36,7 @@ rearchitecting an existing codebase to support very large streaming worlds, whic
 franchise. This complex and far-reaching task gave me the opportunity to engineer multiple systems of which I am very
 proud.
 
-## [Amaze Entertainment](/portfolio/amaze) <small>2005 -- 2007</small>
+## [Amaze Entertainment](/portfolio/amaze)
 
 While at [Amaze](http://en.wikipedia.org/wiki/Amaze_Entertainment), I worked on small teams of two to three programmers
 to develop six [Nintendo DS](https://en.wikipedia.org/wiki/Nintendo_DS) titles including several well-known Disney

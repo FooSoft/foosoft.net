@@ -28,11 +28,6 @@ my career as a software engineer.
 <div class="row">
 <div class="col-md-auto">
 
-[![Packaging](img/gw2-thumb.png)](img/gw2.png)
-
-</div>
-<div class="col">
-
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
 *   Tools for environment art and designer content pipelines.
@@ -41,6 +36,11 @@ my career as a software engineer.
 *   In-game web browser integration for auction house and gem shop.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
+
+</div>
+<div class="col">
+
+[![Packaging](img/gw2-thumb.png)](img/gw2.png)
 
 </div>
 </div>

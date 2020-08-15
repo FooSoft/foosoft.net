@@ -16,17 +16,17 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 <div class="row">
 <div class="col-md-auto">
 
-[![Packaging](img/potc-dmc-thumb.png)](img/potc-dmc.png)
-
-</div>
-<div class="col">
-
 *   Implementing all of the game's world objects: pickups, breakables, obstacles, and puzzle elements.
 *   Adding bone-based paper-dolling support (e.g. having Jack Sparrow wear a hat and wield a sword).
 *   Programming the three of the mini-games included in the title (single and multi-player modes).
 *   Designing and implementing the AI for several unconventional enemies and bosses.
 *   Defining and implementing the studio's first fixed rail camera system (which included various effects).
 *   Implementing scripting support for most of the game's features (triggers, object placement, event hooks).
+
+</div>
+<div class="col">
+
+[![Packaging](img/potc-dmc-thumb.png)](img/potc-dmc.png)
 
 </div>
 </div>
@@ -42,17 +42,17 @@ mode, both of the minigames had multiplayer capability for local wireless play.
 <div class="row">
 <div class="col-md-auto">
 
-[![Packaging](img/potc-awe-thumb.png)](img/potc-awe.png)
-
-</div>
-<div class="col">
-
 *   Implementing the majority of world objects used in the game - pickups, breakables, obstacles and puzzle elements.
 *   Programming platforming mechanics such as ledge grab, sidle and climbing with respect to BSP and scripting constraints.
 *   Implementing the *Touch Screen Dueling* mechanic, including custom boss AI behavior and multiplayer functionality.
 *   Developing the enemy AI (behaviors and actions) for the game's adventure mode, including waypointless pathfinding.
 *   Implementation of the game's multiplayer lobbies, player matching, and *download and play* functionality.
 *   Design and programming of a versatile damage system for combat in the adventure mode.
+
+</div>
+<div class="col">
+
+[![Packaging](img/potc-awe-thumb.png)](img/potc-awe.png)
 
 </div>
 </div>
