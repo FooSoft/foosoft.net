@@ -2,23 +2,15 @@ body {
     padding-top: 5.45rem;
 }
 
-small {
-    color: #6c757d;
-}
-
 img {
     max-width: 100%;
 }
 
-img#brand {
+#brand {
     border-radius: 50%;
     border: 2px #6c757d solid;
     height: 1.8em;
     width: 1.8em;
-}
-
-h1 small, h2 small {
-    white-space: nowrap;
 }
 
 .img-thumbnail-inline {

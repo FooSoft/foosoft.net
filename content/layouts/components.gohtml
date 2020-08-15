@@ -92,14 +92,8 @@
 {{end}}
 
 {{define "summary-list-item"}}
-<p>
-    <div class="card">
-        <div class="card-body">
-            <h2 class="card-title"><a href="/{{.Path}}">{{.Meta.Title}}</a></h2>
-            <p class="card-text">{{.Meta.Summary}}</p>
-        </div>
-    </div>
-</p>
+<h2><a href="/{{.Path}}">{{.Meta.Title}}</a></h2>
+<p>{{.Meta.Summary}}</p>
 {{end}}
 
 {{define "summary-list"}}
