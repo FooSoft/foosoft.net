@@ -60,7 +60,7 @@
 {{if .Meta.TagState.CurrentTags}}
 <div>
     {{range .Meta.TagState.CurrentTags}}
-    <a class="badge badge-secondary" href="/{{.IndexFile.Path}}">{{.RawName}}</a>
+    <a class="badge badge-secondary" href="/{{.IndexFile.Dir}}">{{.RawName}}</a>
     {{end}}
 </div>
 {{end}}
@@ -71,7 +71,7 @@
 <div>
     <nav class="breadcrumb">
         {{range .Meta.Crumbs.Ancestors}}
-        <a href="/{{.File.Path}}" class="breadcrumb-item">{{.File.Meta.Title}}</a>
+        <a href="/{{.File.Dir}}" class="breadcrumb-item">{{.File.Meta.Title}}</a>
         {{end}}
         {{if .Meta.Title}}
         <span class="breadcrumb-item active">{{.Meta.Title}}</span>
@@ -84,7 +84,7 @@
 {{end}}
 
 {{define "description-list-item"}}
-<li><a href="/{{.Path}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
+<li><a href="/{{.Dir}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
 {{end}}
 
 {{define "description-list"}}
@@ -92,7 +92,7 @@
 {{end}}
 
 {{define "summary-list-item"}}
-<h2><a href="/{{.Path}}">{{.Meta.Title}}</a></h2>
+<h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
 <p>{{.Meta.Summary}}</p>
 {{end}}
 
