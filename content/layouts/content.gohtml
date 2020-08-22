@@ -25,7 +25,7 @@
     <hr>
     <ul>
         {{range .Meta.TagState.CurrentTag.TaggedFiles}}
-        <li><a href="/{{.Path}}">{{.Meta.Title}}</a></li>
+        <li><a href="/{{.Dir}}">{{.Meta.Title}}</a></li>
         {{end}}
     </ul>
     {{template "breadcrumbs" .}}
@@ -41,7 +41,7 @@
     <hr>
     <ul>
         {{range .Meta.TagState.TagsByCount}}
-        <li><a href="/{{.IndexFile.Path}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
+        <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
         {{end}}
     </ul>
     {{template "breadcrumbs" .}}

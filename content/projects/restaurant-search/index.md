@@ -16,12 +16,12 @@ Predictive Multispace Queries](dl/article.pdf) was published in the in the [ACM 
 Series](https://dl.acm.org/citation.cfm?id=2837185&picked=prox&cfid=817523401&cftoken=92411506).
 
 You can get a better understanding of the goals of this experimental search system by referring to the [overview
-presentation](./slides.zip); it provides a brief overview of the points covered in my article. Although I no longer make
+presentation](./dl/slides.zip); it provides a brief overview of the points covered in my article. Although I no longer make
 the prototype accessible on the web, it is easy to get it up and running locally by following the instructions below.
 
 <iframe width="800" height="500" src="https://www.youtube.com/embed/Ic7Sq-oQ2DI" allowfullscreen></iframe>
 
-## Installation ##
+## Installation
 
 1.  Install the dependencies: [Bower](https://bower.io/), [Go](https://golang.org/), and [Node.js](https://nodejs.org/).
 2.  Install the search application:
