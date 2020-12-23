@@ -56,7 +56,7 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		goldmark.WithExtensions(extension.GFM, extension.Typographer),
 		goldmark.WithParserOptions(parser.WithAutoHeadingID()),
 		goldmark.WithRendererOptions(html.WithUnsafe()),
-		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("github"))),
+		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("solarized-dark"))),
 	)
 
 	tagMeta := map[string]interface{}{

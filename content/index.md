@@ -29,11 +29,4 @@ technology.
 </div>
 </div>
 
-You can find me on the following networks:
-
-<a href="https://github.com/FooSoft/"><img src="img/icon-github.svg" class="social-icon" alt="GitHub"></a>
-<a href="https://twitter.com/AlexYatskov/"><img src="img/icon-twitter.svg" class="social-icon" alt="Twitter"></a>
-<a href="https://www.reddit.com/user/FooSoft"><img src="img/icon-reddit.svg" class="social-icon" alt="Reddit"></a>
-<a href="https://steamcommunity.com/id/foosoft/"><img src="img/icon-steam.svg" class="social-icon" alt="Steam"></a>
-
 よろしくお願いします
