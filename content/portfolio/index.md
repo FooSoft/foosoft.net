@@ -12,14 +12,10 @@ I enrolled in the [Cyber Informatics](http://www.sfc.keio.ac.jp/en/gsmg/educatio
 [Keio University](http://www.sfc.keio.ac.jp/en/gsmg/), in Japan. Upon graduating in 2016, I returned to the United
 States to continue my career as a game programmer.
 
-You can select a link from the list below to read more about my experience or view my
-[resume](dl/alexei_yatskov_resume.pdf).
-
 ## Microsoft
 
 In the role of Senior Engineer at Microsoft, I am responsible for developing game platform software for current and next
 generation console hardware.
-
 
 ## [ArenaNet](/portfolio/arenanet)
 
