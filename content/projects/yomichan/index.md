@@ -23,7 +23,7 @@ Yomichan provides advanced features not available in other browser-based diction
 *   Custom search page for easily executing custom search queries.
 *   Support for multiple dictionary formats including [EPWING](https://ja.wikipedia.org/wiki/EPWING) via the [Yomichan Import](https://foosoft.net/projects/yomichan-import) tool.
 *   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](https://foosoft.net/projects/anki-connect) plugin.
-*   Clean, modern code makes it easy for developers to [contribute](https://github.com/FooSoft/yomichan) new features.
+*   Clean, modern code makes it easy for developers to [contribute](https://github.com/FooSoft/yomichan/blob/master/CONTRIBUTING.md) new features.
 
 ## Table of Contents ##
 
@@ -35,11 +35,9 @@ Yomichan provides advanced features not available in other browser-based diction
     *   [Flashcard Configuration](#flashcard-configuration)
     *   [Flashcard Creation](#flashcard-creation)
 *   [Keyboard Shortcuts](#keyboard-shortcuts)
-*   [Development](#development)
-    *   [Dependencies](#dependencies)
 *   [Frequently Asked Questions](#frequently-asked-questions)
+*   [Licenses](#licenses)
 *   [Screenshots](#screenshots)
-*   [License](#license)
 
 ## Installation ##
 
@@ -95,32 +93,35 @@ primary language is not English, you may consider also importing the English ver
 
 ## Basic Usage ##
 
-1.  Click on the ![](https://foosoft.net/projects/yomichan/img/yomichan-icon.png) icon in the browser toolbar to open the Yomichan actions dialog.
+1.  Click the <img src="img/yomichan-icon.svg" alt="" width="16" height="16"> _Yomichan_ button in the browser bar to open the quick-actions popup.
 
-    [![](https://foosoft.net/projects/yomichan/img/ui-actions-thumb.png)](https://foosoft.net/projects/yomichan/img/ui-actions.png)
+    <a href="img/browser-action-popup1.png"><img src="img/browser-action-popup1.png" width="103" height="100"></a>
 
-2.  Click on the *spanner/cog* icon in the middle to open the options page.
+    *   The <img src="img/cog.svg" alt="" width="16" height="16"> _cog_ button will open the settings page.
+    *   The <img src="img/magnifying-glass.svg" alt="" width="16" height="16"> _magnifying glass_ button will open the search page.
+    *   The <img src="img/question-mark-circle.svg" alt="" width="16" height="16"> _question mark_ button will open a page with some general information about Yomichan.
+    *   The <img src="img/profile.svg" alt="" width="16" height="16"> _profile_ button will appear when multiple profiles exist, allowing the current profile to be quickly changed.
 
-3.  Import the dictionaries you wish to use for term and kanji searches. If you do not have any dictionaries installed
-    (or enabled), Yomichan will warn you that it is not ready for use by displaying an orange exclamation mark over its
+2.  Import the dictionaries you wish to use for term and kanji searches. If you do not have any dictionaries installed
+    or enabled, Yomichan will warn you that it is not ready for use by displaying an orange exclamation mark over its
     icon. This exclamation mark will disappear once you have installed and enabled at least one dictionary.
 
-    [![](https://foosoft.net/projects/yomichan/img/ui-import-thumb.png)](https://foosoft.net/projects/yomichan/img/ui-import.png)
+    <a href="img/settings-dictionaries-popup.png"><img src="img/settings-dictionaries-popup-thumb.png" width="128" height="86"></a>
 
-4.  Hold down the <kbd>Shift</kbd> key or the middle mouse button as you move your mouse over text to display a popup
-    window containing term definitions. This window will only be shown if definitions were found and it can be dismissed
-    by clicking anywhere outside of it.
+3.  Webpage text can be scanned by moving the cursor while holding the scanning modifier key, which is <kbd>Shift</kbd>
+    by default. If definitions are found for the text at the cursor position, a popup window containing term definitions
+    will open. This window can be dismissed by clicking anywhere outside of it.
 
-    [![](https://foosoft.net/projects/yomichan/img/ui-terms-thumb.png)](https://foosoft.net/projects/yomichan/img/ui-terms.png)
+    <a href="img/search-popup-terms.png"><img src="img/search-popup-terms-thumb.png" width="128" height="95"></a>
 
-5.  Click on the ![](https://foosoft.net/projects/yomichan/img/btn-play-audio.png) icon to hear the term pronounced by a native speaker. If an audio sample is
+4.  Click on the <img src="img/play-audio.svg" alt="" width="16" height="16"> _speaker_ button to hear the term pronounced by a native speaker. If an audio sample is
     not available, you will hear a short click instead. You can configure the sources used to retrieve audio samples in
     the options page.
 
-6.  Click on individual kanji in the term definition results to view additional information about those characters,
+5.  Click on individual kanji in the term definition results to view additional information about those characters,
     including stroke order diagrams, readings, meanings, as well as other useful data.
 
-    [![](https://foosoft.net/projects/yomichan/img/ui-kanji-thumb.png)](https://foosoft.net/projects/yomichan/img/ui-kanji.png)
+    <a href="img/search-popup-kanji.png"><img src="img/search-popup-kanji-thumb.png" width="103" height="128"></a>
 
 ## Custom Dictionaries ##
 
@@ -163,15 +164,23 @@ Flashcard fields can be configured with the following steps:
     Marker | Description
     -------|------------
     `{audio}` | Audio sample of a native speaker's pronunciation in MP3 format (if available).
+    `{clipboard-image}` | An image which is stored in the system clipboard, if present.
+    `{clipboard-text}` | Text which is stored in the system clipboard, if present.
     `{cloze-body}` | Raw, inflected term as it appeared before being reduced to dictionary form by Yomichan.
     `{cloze-prefix}` | Fragment of the containing `{sentence}` starting at the beginning of `{sentence}` until the beginning of `{cloze-body}`.
     `{cloze-suffix}` | Fragment of the containing `{sentence}` starting at the end of `{cloze-body}` until the end of `{sentence}`.
+    `{conjugation}` | Conjugation path from the raw inflected term to the source term.
     `{dictionary}` | Name of the dictionary from which the card is being created (unavailable in *grouped* mode).
     `{document-title}` | Title of the web page that the term appeared in.
     `{expression}` | Term expressed as kanji (will be displayed in kana if kanji is not available).
+    `{frequencies}` | Frequency information for the term.
     `{furigana}` | Term expressed as kanji with furigana displayed above it (e.g. <ruby>日本語<rt>にほんご</rt></ruby>).
     `{furigana-plain}` | Term expressed as kanji with furigana displayed next to it in brackets (e.g. 日本語[にほんご]).
     `{glossary}` | List of definitions for the term (output format depends on whether running in *grouped* mode).
+    `{glossary-brief}` | List of definitions for the term in a more compact format.
+    `{pitch-accents}` | List of pitch accent downstep notations for the term.
+    `{pitch-accent-graphs}` | List of pitch accent graphs for the term.
+    `{pitch-accent-positions}` | List of accent downstep positions for the term as a number.
     `{reading}` | Kana reading for the term (empty for terms where the expression is the reading).
     `{screenshot}` | Screenshot of the web page taken at the time the term was added.
     `{sentence}` | Sentence, quote, or phrase that the term appears in from the source content.
@@ -183,16 +192,20 @@ Flashcard fields can be configured with the following steps:
     Marker | Description
     -------|------------
     `{character}` | Unicode glyph representing the current kanji.
+    `{clipboard-image}` | An image which is stored in the system clipboard, if present.
+    `{clipboard-text}` | Text which is stored in the system clipboard, if present.
     `{cloze-body}` | Raw, inflected parent term as it appeared before being reduced to dictionary form by Yomichan.
     `{cloze-prefix}` | Fragment of the containing `{sentence}` starting at the beginning of `{sentence}` until the beginning of `{cloze-body}`.
     `{cloze-suffix}` | Fragment of the containing `{sentence}` starting at the end of `{cloze-body}` until the end of `{sentence}`.
     `{dictionary}` | Name of the dictionary from which the card is being created.
     `{document-title}` | Title of the web page that the kanji appeared in.
+    `{frequencies}` | Frequency information for the kanji.
     `{glossary}` | List of definitions for the kanji.
     `{kunyomi}` | Kunyomi (Japanese reading) for the kanji expressed as katakana.
     `{onyomi}` | Onyomi (Chinese reading) for the kanji expressed as hiragana.
     `{screenshot}` | Screenshot of the web page taken at the time the kanji was added.
     `{sentence}` | Sentence, quote, or phrase that the character appears in from the source content.
+    `{stroke-count}` | Number of strokes that the kanji character has.
     `{url}` | Address of the web page in which the kanji appeared in.
 
 When creating your model for Yomichan, *make sure that you pick a unique field to be first*; fields that will
@@ -240,30 +253,6 @@ Shortcut | Action
 <kbd>Alt</kbd> + <kbd>r</kbd> | Add current term as reading to Anki.
 <kbd>Alt</kbd> + <kbd>p</kbd> | Play audio for current term.
 <kbd>Alt</kbd> + <kbd>k</kbd> | Add current kanji to Anki.
-
-## Development ##
-
-As feature development and improvements to Yomichan can be time consuming, contributions are welcome from
-any developers who want to help out. Below are a few guidelines to ensure contributions have a good level
-of quality and consistency:
-
-*   Open GitHub issues to discuss large features before writing code.
-*   Follow the [conventions and style](.eslintrc.json) of the existing code.
-*   Test changes using the continuous integration tests included in the repository (`npm ci; npm test`).
-*   Write clean, modern ES6 code (`const`/`let`, `async`/`await`, arrow functions, etc.)
-*   Large pull requests without a clear scope will not be merged.
-*   Incomplete or non-standalone features will not be merged.
-
-### Dependencies ###
-
-Yomichan uses several third-party libraries to function. Below are links to homepages, snapshots, and licenses of the exact
-versions packaged.
-
-*   Bootstrap: [homepage](https://getbootstrap.com/) - [snapshot](https://github.com/twbs/bootstrap/releases/download/v3.3.7/bootstrap-3.3.7-dist.zip) - [license](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
-*   Handlebars: [homepage](https://handlebarsjs.com/) - [snapshot](http://builds.handlebarsjs.com.s3.amazonaws.com/handlebars.min-714a4c4.js) - [license](https://github.com/wycats/handlebars.js/blob/v4.0.6/LICENSE)
-*   jQuery: [homepage](https://blog.jquery.com/) - [snapshot](https://code.jquery.com/jquery-3.2.1.min.js) - [license](https://github.com/jquery/jquery/blob/3.2.1/LICENSE.txt)
-*   JSZip: [homepage](https://stuk.github.io/jszip/) - [snapshot](https://raw.githubusercontent.com/Stuk/jszip/de7f52fbcba485737bef7923a83f0fad92d9f5bc/dist/jszip.min.js) - [license](https://github.com/Stuk/jszip/blob/v3.1.3/LICENSE.markdown)
-*   WanaKana: [homepage](https://wanakana.com/) - [snapshot](https://unpkg.com/wanakana@4.0.2/umd/wanakana.min.js) - [license](https://github.com/WaniKani/WanaKana/blob/4.0.2/LICENSE)
 
 ## Frequently Asked Questions ##
 
@@ -335,7 +324,7 @@ languages would not only require many additional changes to the codebase, it wou
 overhead and knowledge demands for the developers. Therefore, suggestions and contributions for supporting
 new languages will be declined, allowing Yomichan's focus to remain Japanese-centric.
 
-## Legal ##
+## Licenses ##
 
 Required licensing notices for this project follow below:
 
@@ -350,6 +339,18 @@ Required licensing notices for this project follow below:
 
     The pitch accent notation, verb particle data, phonetics, homonyms and other additions or modifications to EDICT,
     KANJIDIC or KRADFILE were provided by Uros Ozvatic through his free database.
+
+### Third-Party Libraries ###
+
+Yomichan uses several third-party libraries to function. Below are links to homepages, snapshots, and licenses of the exact
+versions packaged.
+
+*   Bootstrap: [homepage](https://getbootstrap.com/) - [snapshot](https://github.com/twbs/bootstrap/releases/download/v3.3.7/bootstrap-3.3.7-dist.zip) - [license](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
+*   Handlebars: [homepage](https://handlebarsjs.com/) - [snapshot](http://builds.handlebarsjs.com.s3.amazonaws.com/handlebars.min-714a4c4.js) - [license](https://github.com/wycats/handlebars.js/blob/v4.0.6/LICENSE)
+*   jQuery: [homepage](https://blog.jquery.com/) - [snapshot](https://code.jquery.com/jquery-3.2.1.min.js) - [license](https://github.com/jquery/jquery/blob/3.2.1/LICENSE.txt)
+*   JSZip: [homepage](https://stuk.github.io/jszip/) - [snapshot](https://raw.githubusercontent.com/Stuk/jszip/de7f52fbcba485737bef7923a83f0fad92d9f5bc/dist/jszip.min.js) - [license](https://github.com/Stuk/jszip/blob/v3.1.3/LICENSE.markdown)
+*   WanaKana: [homepage](https://wanakana.com/) - [snapshot](https://unpkg.com/wanakana@4.0.2/umd/wanakana.min.js) - [license](https://github.com/WaniKani/WanaKana/blob/4.0.2/LICENSE)
+*   parse5: [homepage](https://github.com/inikulin/parse5) - [snapshot](https://github.com/inikulin/parse5/tree/v6.0.1/packages/parse5) - [license](https://github.com/inikulin/parse5/blob/v6.0.1/LICENSE) _(Only used in MV3 build)_
 
 ## Screenshots ##
 
