@@ -1,0 +1,12 @@
+{
+    "addons": {
+        "alex.testing@foosoft.net": {
+            "updates": [
+                {
+                    "version": "21.1.31.0",
+                    "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan_testing-21.1.31.0-an+fx.xpi"
+                }
+            ]
+        }
+    }
+}
