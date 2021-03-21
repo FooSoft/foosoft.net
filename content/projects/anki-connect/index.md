@@ -41,9 +41,11 @@ foreground, App Nap should be disabled for Anki:
 
 1.  Start the Terminal application.
 2.  Execute the following commands in the terminal window:
-    *   `defaults write net.ankiweb.dtop NSAppSleepDisabled -bool true`
-    *   `defaults write net.ichi2.anki NSAppSleepDisabled -bool true`
-    *   `defaults write org.qt-project.Qt.QtWebEngineCore NSAppSleepDisabled -bool true`
+    ```bash
+    defaults write net.ankiweb.dtop NSAppSleepDisabled -bool true
+    defaults write net.ichi2.anki NSAppSleepDisabled -bool true
+    defaults write org.qt-project.Qt.QtWebEngineCore NSAppSleepDisabled -bool true
+    ```
 3.  Restart Anki.
 
 ## Application Interface for Developers
@@ -73,8 +75,6 @@ completed successfully).
 *Samples of failed responses*:
 ```json
 {"result": null, "error": "unsupported action"}
-```
-```json
 {"result": null, "error": "guiBrowse() got an unexpected keyword argument 'foobar'"}
 ```
 

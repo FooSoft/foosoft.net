@@ -1,0 +1,276 @@
+/*
+ * Fonts
+ */
+
+@font-face {
+    font-family: roboto;
+    src: url(/fonts/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family: roboto-mono;
+    src: url(/fonts/RobotoMono-Regular.ttf);
+}
+
+@font-face {
+    font-family: roboto-slab;
+    src: url(/fonts/RobotoSlab-Regular.ttf);
+}
+
+@font-face {
+    font-family: noto-sans-jp;
+    src: url(/fonts/NotoSansJP-Regular.otf);
+}
+
+@font-face {
+    font-family: libre-barcode;
+    src: url(/fonts/LibreBarcode128Text-Regular.ttf);
+}
+
+/*
+ * Base
+ */
+
+body {
+    background-color: #002b36;
+    color: #93a1a1;
+    font-family: roboto, noto-sans-jp;
+    margin: 0;
+}
+
+article {
+    margin: 1rem 1.5rem;
+}
+
+article a {
+    color: #2aa198;
+    text-decoration: none;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+article img {
+    border-radius: 0.25rem;
+}
+
+/*
+ * Tables
+ */
+
+table {
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+table, th, td {
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.5rem;
+    text-align: left;
+}
+
+th {
+    background-color: #073642;
+}
+
+td {
+    border-top: 1px #073642 solid;
+}
+
+hr {
+    border-top: 1px #073642 solid;
+    border: 0px;
+}
+
+/*
+ * Headings
+ */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: roboto-slab;
+    margin: 1rem, 0;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+h4 {
+    font-size: 1.25rem;
+}
+
+h5, h6 {
+    font-size: 1rem;
+}
+
+/*
+ * Code
+ */
+
+pre, code, kbd {
+    font-family: roboto-mono;
+}
+
+pre {
+    border: 1px #073642 dashed;
+    overflow: hidden;
+    padding: 0.5rem;
+}
+
+code:not(pre > code) {
+    color: #657b83;
+}
+
+kbd {
+    border-radius: 0.25rem;
+    border: 1px #93a1a1 solid;
+    font-size: 0.75rem;
+    padding: 0 0.25rem;
+}
+
+/*
+ * Tag
+ */
+
+#tags {
+    margin: -1.25rem 0 1.75rem 0;
+}
+
+.tag {
+    background-color: #073642;
+    border-radius: 0.25rem;
+    color: #93a1a1;
+    line-height: 1.5rem;
+    padding: 0 0.5rem;
+    white-space: nowrap;
+}
+
+.tag:hover {
+    background-color: #586e75;
+    color: #eee8d5;
+    text-decoration: none;
+}
+
+/*
+ * Navbar
+ */
+
+nav {
+    background-color: #073642;
+    padding: 1rem 1.5rem;
+}
+
+nav a {
+    color: #93a1a1;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #eee8d5;
+}
+
+#navbar {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#navbar-banner {
+    align-items: center;
+    display: flex;
+    flex-grow: 1;
+    white-space: nowrap;
+}
+
+#navbar-banner img {
+    border-radius: 50%;
+    border: 2px #eee8d5 solid;
+    height: 2rem;
+    margin-right: 0.5rem;
+    width: 2rem;
+}
+
+#navbar-banner a {
+    color: #eee8d5;
+    font-family: libre-barcode;
+    font-size: 2.5rem;
+    height: 2.5rem;
+}
+
+#navbar-links a {
+    display: inline-block;
+    line-height: 2.5rem;
+}
+
+#navbar-links a:not(:first-child) {
+    margin-left: 0.5rem;
+}
+
+#navbar-links a.active {
+    color: #eee8d5;
+}
+
+/*
+ * Helpers
+ */
+
+.flex-group-start {
+    align-items: start;
+    display: flex;
+}
+
+/*
+ * GitHub
+ */
+
+.github-corner {
+    border: 0;
+    color: #93a1a1;
+    fill: #073642;
+    position: absolute;
+    right: 0;
+}
+
+.github-corner:hover {
+    color: #eee8d5;
+}
+
+.github-corner:hover .octo-arm {
+	animation: octocat-wave 560ms ease-in-out;
+}
+
+@keyframes octocat-wave {
+	0%,100% {
+		transform: rotate(0);
+	}
+
+	20%,60% {
+		transform: rotate(-25deg);
+	}
+
+	40%,80% {
+		transform: rotate(10deg);
+	}
+}
+
+@media (max-width:500px) {
+	.github-corner:hover .octo-arm {
+		animation: none;
+	}
+
+	.github-corner .octo-arm {
+		animation: octocat-wave 560ms ease-in-out;
+	}
+}

@@ -13,8 +13,9 @@ into the action adventure genre, and follows the storyline of the Disney movie. 
 campaign, this title features a co-op multi-player mode and three mini-games: *Walk the Plank*, *Shoot the Monkey*, and
 *Boom Barge*.
 
-<div class="row">
-<div class="col-md-auto">
+<div class="flex-group-start">
+
+<a href="img/potc-dmc.png"><img src="img/potc-dmc-thumb.png" alt="Packaging"></a>
 
 *   Implementing all of the game's world objects: pickups, breakables, obstacles, and puzzle elements.
 *   Adding bone-based paper-dolling support (e.g. having Jack Sparrow wear a hat and wield a sword).
@@ -23,12 +24,6 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 *   Defining and implementing the studio's first fixed rail camera system (which included various effects).
 *   Implementing scripting support for most of the game's features (triggers, object placement, event hooks).
 
-</div>
-<div class="col">
-
-[![Packaging](img/potc-dmc-thumb.png)](img/potc-dmc.png)
-
-</div>
 </div>
 
 ## Pirates of the Caribbean: At World's End
@@ -39,8 +34,9 @@ platforming than its predecessor (hooking, sidling, rope swinging, climbing, etc
 Dice* and *Dueling* (which made heavy use of the Nintendo DS touch screen). Although this title did not feature a co-op
 mode, both of the minigames had multiplayer capability for local wireless play.
 
-<div class="row">
-<div class="col-md-auto">
+<div class="flex-group-start">
+
+<a href="img/potc-awe.png"><img src="img/potc-awe-thumb.png" alt="Packaging"></a>
 
 *   Implementing the majority of world objects used in the game - pickups, breakables, obstacles and puzzle elements.
 *   Programming platforming mechanics such as ledge grab, sidle and climbing with respect to BSP and scripting constraints.
@@ -49,12 +45,6 @@ mode, both of the minigames had multiplayer capability for local wireless play.
 *   Implementation of the game's multiplayer lobbies, player matching, and *download and play* functionality.
 *   Design and programming of a versatile damage system for combat in the adventure mode.
 
-</div>
-<div class="col">
-
-[![Packaging](img/potc-awe-thumb.png)](img/potc-awe.png)
-
-</div>
 </div>
 
 ## Studio Tools and Support

@@ -2,7 +2,7 @@
 {{template "header" .}}
 {{template "navbar" .}}
 {{template "github" .}}
-<div class="container">
+<article>
     <h1>
         {{.Meta.Title}}
         {{if .Meta.SubTitle}}
@@ -10,52 +10,45 @@
         {{end}}
     </h1>
     {{template "cloud" .}}
-    <hr>
     {{.Meta.Content}}
-    {{template "breadcrumbs" .}}
-</div>
+</article>
 {{template "footer" .}}
 {{end}}
 
 {{define "tag"}}
 {{template "header" .}}
 {{template "navbar" .}}
-<div class="container">
+<article>
     <h1>Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</h1>
-    <hr>
     <ul>
         {{range .Meta.TagState.CurrentTag.TaggedFiles}}
         <li><a href="/{{.Dir}}">{{.Meta.Title}}</a></li>
         {{end}}
     </ul>
-    {{template "breadcrumbs" .}}
-</div>
+</article>
 {{template "footer" .}}
 {{end}}
 
 {{define "tags"}}
 {{template "header" .}}
 {{template "navbar" .}}
-<div class="container">
+<article>
     <h1>Tags</h1>
-    <hr>
     <ul>
         {{range .Meta.TagState.TagsByCount}}
         <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
         {{end}}
     </ul>
-    {{template "breadcrumbs" .}}
-</div>
+</article>
 {{template "footer" .}}
 {{end}}
 
 {{define "index"}}
 {{template "header" .}}
 {{template "navbar" .}}
-<div class="container">
+<article>
     <h1>Index of /{{.Dir}}</h1>
-    <hr>
-    <table class="table">
+    <table>
         <thead>
             <tr>
                 <th>Name</th>
@@ -76,29 +69,26 @@
         {{end}}
         </tbody>
     </table>
-    {{template "breadcrumbs" .}}
-</div>
+</article>
 {{template "footer" .}}
 {{end}}
 
 {{define "posts"}}
 {{template "header" .}}
 {{template "navbar" .}}
-<div class="container">
+<article>
     <h1>{{.Meta.Title}}</h1>
-    <hr>
     {{.Meta.Content}}
     {{template "summary-list" .Meta.Groups.Posts}}
-</div>
+</article>
 {{template "footer" .}}
 {{end}}
 
 {{define "projects"}}
 {{template "header" .}}
 {{template "navbar" .}}
-<div class="container">
+<article>
     <h1>{{.Meta.Title}}</h1>
-    <hr>
     {{.Meta.Content}}
     <h2>Active</h2>
     <p>These projects are ready to be used, but are still under active development.</p>
@@ -109,6 +99,6 @@
     <h2>Abandoned</h2>
     <p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
     {{template "description-list" .Meta.Groups.ProjectsAbandoned}}
-</div>
+</article>
 {{template "footer" .}}
 {{end}}

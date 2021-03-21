@@ -25,8 +25,9 @@ working with my coworkers to help see it become an award winning, best selling r
 application stack for many years was an incredible learning experience for me; I acquired countless skills that shaped
 my career as a software engineer.
 
-<div class="row">
-<div class="col-md-auto">
+<div class="flex-group-start">
+
+<a href="img/gw2.png"><img src="img/gw2-thumb.png" alt="Packaging"></a>
 
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
@@ -37,12 +38,6 @@ my career as a software engineer.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
 
-</div>
-<div class="col">
-
-[![Packaging](img/gw2-thumb.png)](img/gw2.png)
-
-</div>
 </div>
 
 ## Unreleased Title
