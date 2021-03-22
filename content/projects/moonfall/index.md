@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "moonfall"
 Layout = "page"
 Tags = ["cpp", "games", "lua", "moonfall", "sdl", "wxwidgets", "tinyxml", "gpl license"]

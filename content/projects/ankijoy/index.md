@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "ankijoy"
 Layout = "page"
 Tags = ["anki", "pygame", "pyqt", "python", "gpl license"]

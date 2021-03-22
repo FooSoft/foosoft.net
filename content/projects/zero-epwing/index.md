@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "zero-epwing"
 Layout = "page"
 Tags = ["c", "epwing", "jansson", "japanese", "libeb", "gpl license", "zero-epwing"]

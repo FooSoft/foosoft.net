@@ -1,6 +1,5 @@
 +++
 Area = "portfolio"
-CrumbParent = "portfolio"
 Layout = "page"
 Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
 Title = "Amaze Entertainment"

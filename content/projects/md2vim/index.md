@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "md2vim"
 Layout = "page"
 Tags = ["blackfriday", "golang", "markdown", "md2vim", "vim", "mit license"]

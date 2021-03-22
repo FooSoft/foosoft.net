@@ -3,7 +3,6 @@ Area = "posts"
 Title = "Decrapifying the Twitter Timeline"
 Layout = "page"
 Collection = "Posts"
-CrumbParent = "posts"
 Tags = ["twitter", "guide"]
 +++
 

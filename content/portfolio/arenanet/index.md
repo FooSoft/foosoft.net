@@ -1,6 +1,5 @@
 +++
 Area = "portfolio"
-CrumbParent = "portfolio"
 Layout = "page"
 Tags = ["arenanet", "cpp", "csharp", "directx", "games", "html", "javascript", "lua", "python"]
 Title = "ArenaNet"

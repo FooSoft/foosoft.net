@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "scrawl"
 Layout = "page"
 Tags = ["css", "downloader", "golang", "mit license", "scrawl", "web"]

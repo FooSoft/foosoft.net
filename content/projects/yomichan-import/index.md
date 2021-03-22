@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "yomichan-import"
 Layout = "page"
 Tags = ["epwing", "golang", "japanese", "mit license", "yomichan", "zero-epwing"]

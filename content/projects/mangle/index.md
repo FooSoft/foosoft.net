@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "mangle"
 Layout = "page"
 Tags = ["kindle", "manga", "mangle", "pil", "pyqt", "python", "gpl license"]

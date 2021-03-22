@@ -1,6 +1,5 @@
 +++
 Area = "tags"
-CrumbName = "tags"
 Layout = "tags"
 Title = "Tags"
 +++

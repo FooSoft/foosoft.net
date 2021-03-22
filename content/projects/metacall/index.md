@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "metacall"
 Layout = "page"
 Tags = ["cpp", "metacall", "rpc", "mit license"]

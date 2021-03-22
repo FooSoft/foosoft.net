@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "homemaker"
 Layout = "page"
 Tags = ["dot-files", "golang", "homemaker", "mit license", "yaml", "toml", "json"]

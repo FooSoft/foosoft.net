@@ -1,6 +1,5 @@
 +++
 Area  = "projects"
-CrumbParent = "projects"
 GitHub = "lazarus"
 Layout = "page"
 Tags  = ["lazarus", "golang", "cpp", "games", "msys2", "diablo", "imgui", "stormlib", "mit license"]

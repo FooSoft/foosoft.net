@@ -3,7 +3,6 @@ Area = "posts"
 Title = "Installing Diablo II on Linux"
 Layout = "page"
 Collection = "Posts"
-CrumbParent = "posts"
 Tags = ["diablo", "games", "guide"]
 +++
 

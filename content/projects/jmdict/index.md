@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "jmdict"
 Layout = "page"
 Tags = ["golang", "japanese", "mit license"]

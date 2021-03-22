@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbName = "projects"
 Layout = "projects"
 Title = "Projects"
 +++

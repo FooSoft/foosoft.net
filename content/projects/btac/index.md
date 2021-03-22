@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 Layout = "page"
 Tags = ["ascii art", "btac", "cpp"]
 Title = "Bitmap to ASCII Converter"

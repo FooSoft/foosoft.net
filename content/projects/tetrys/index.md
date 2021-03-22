@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "tetrys"
 Layout = "page"
 Tags = ["tetrys", "python", "games", "pygame", "tetris", "mit license", "sdl"]

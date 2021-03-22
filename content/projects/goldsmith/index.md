@@ -1,7 +1,5 @@
 +++
 Area = "projects"
-CrumbName = "goldsmith"
-CrumbParent = "projects"
 GitHub = "goldsmith"
 Layout = "page"
 Tags = ["generator", "golang", "goldsmith", "mit license", "web"]

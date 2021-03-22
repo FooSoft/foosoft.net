@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "meganekko"
 Layout = "page"
 Tags = ["cpp", "japanese", "meganekko", "wxwidgets", "tinyxml", "gpl license"]

@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "yomichan"
 Layout = "page"
 Tags = ["anki", "gpl license", "japanese", "web", "yomichan", "anki-connect", "extension"]

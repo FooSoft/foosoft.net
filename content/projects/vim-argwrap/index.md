@@ -1,6 +1,5 @@
 +++
 Area = "projects"
-CrumbParent = "projects"
 GitHub = "vim-argwrap"
 Layout = "page"
 Tags = ["argwrap", "vim", "mit license", "vimscript"]

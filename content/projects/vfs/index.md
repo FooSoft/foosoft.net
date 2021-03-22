@@ -1,6 +1,5 @@
 +++
 Area  = "projects"
-CrumbParent = "projects"
 GitHub = "vfs"
 Layout = "page"
 Tags  = ["bazil", "fuse", "golang", "vfs", "mit license", "research"]
