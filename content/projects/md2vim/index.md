@@ -18,7 +18,7 @@ design.
 [![Markdown source file](img/markdown-thumb.png)](img/markdown.png)
 [![VimDoc target file](img/vimdoc-thumb.png)](img/vimdoc.png)
 
-## Installation ##
+## Installation
 
 If you already have the Go environment and toolchain set up, you can get the latest version by running:
 
@@ -36,7 +36,7 @@ Otherwise, you can use the pre-built binaries for the platforms below:
 *   [md2vim\_windows\_386.tar.gz](/projects/md2vim/dl/md2vim_windows_386.tar.gz)
 *   [md2vim\_windows\_amd64.tar.gz](/projects/md2vim/dl/md2vim_windows_amd64.tar.gz)
 
-## Usage ##
+## Usage
 
 Executing Md2Vim with the `-help` command line argument will trigger online help to be displayed. The list below
 provides a more detailed description of what the parameters do.

@@ -26,7 +26,7 @@ with Murder."
 [![Asset editor](img/asset-editor-thumb.png)](img/asset-editor.png)
 [![Map editor](img/map-editor-thumb.png)](img/map-editor.png)
 
-## Technology ##
+## Technology
 
 From a technical point of view, the game engine was an exercise in creating a completely data driven game. In
 retrospect, it was probably over-engineered, but in general it was flexible and I liked what I could do with it. At the

@@ -1,6 +1,5 @@
 +++
 Area = "portfolio"
-CrumbName = "portfolio"
 Layout = "page"
 Title = "Portfolio"
 +++

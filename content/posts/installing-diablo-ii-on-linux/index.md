@@ -11,7 +11,7 @@ process is even more involved if you wish to make the game look its best via the
 [GLIDE3-to-OpenGL-Wrapper](http://www.svenswrapper.de/english/), while enabling online-only features with
 [PlugY](http://plugy.free.fr/en/index.html) in single player... all on Linux, using images of the original disks!
 
-## Install Base Game and Expansion ##
+## Install Base Game and Expansion
 
 1.  Install Wine:
     *   Ubuntu: `sudo apt-get install wine`
@@ -30,7 +30,7 @@ process is even more involved if you wish to make the game look its best via the
 10. Download and install the [1.13d patch](https://www.moddb.com/games/diablo-2-lod/downloads/patch-1-13d) patch or the
     [latest patch](https://us.battle.net/support/en/article/7836) if you will not be using PlugY.
 
-## Install GLIDE3-to-OpenGL-Wrapper ##
+## Install GLIDE3-to-OpenGL-Wrapper
 
 1.  Download and install [GLIDE3-to-OpenGL-Wrapper](http://www.svenswrapper.de/english/).
 2.  Extract the glide wrapper to your game install directory and run `glide-init.exe`.
@@ -42,7 +42,7 @@ process is even more involved if you wish to make the game look its best via the
 7.  Run `D2VidTst.exe` from the game directory and select **3dfx Glide**: \
     ![](./img/video-test-glide.png).
 
-## Install PlugY ##
+## Install PlugY
 
 1.  Download and install [PlugY](http://plugy.free.fr/en/index.html). \
     ![](./img/plugy.png)

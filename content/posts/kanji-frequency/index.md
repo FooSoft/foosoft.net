@@ -1,6 +1,5 @@
 +++
 Area = "posts"
-CrumbParent = "posts"
 Layout = "page"
 Tags = ["japanese", "kanji", "perl", "remembering the kanji", "wikipedia", "research"]
 Title = "Kanji Frequency in Wikipedia and Novels"
@@ -27,9 +26,9 @@ the original Wikipedia analysis.
 These reports span over 500 million characters, (over 20k of which are unique).  This is obviously a tremendous amount
 of data. Let me know if you want to see something else included in the reports about this data that isn't yet!
 
-## Frequency Reports ##
+## Frequency Reports
 
-+ **Wikipedia**
+* **Wikipedia**
     - Reports for characters appearing at least
       [1](dl/report1.tar.gz),
       [10](dl/report10.tar.gz),

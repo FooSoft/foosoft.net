@@ -14,7 +14,7 @@ reversible and correctly preserve the indentation of the surrounding code.
 
 ![](img/demo.gif)
 
-## Installation ##
+## Installation
 
 1.  Clone or otherwise download ArgWrap extension. Users of [pathogen.vim](https://github.com/tpope/vim-pathogen) can
     clone the repository directly to their bundle directory:
@@ -31,7 +31,7 @@ reversible and correctly preserve the indentation of the surrounding code.
     nnoremap <silent> <leader>a :ArgWrap<CR>
     ```
 
-## Configuration ##
+## Configuration
 
 You can customize the behavior of this extension by setting values for any of the following optional *buffer* and
 *global* configuration variables in your `.vimrc` file. Buffer variables (prefixed with `b:`) take precedence over
@@ -226,7 +226,7 @@ file basis using `ftplugin` or `autocmd`. For example, the `argwrap_tail_comma` 
     )
     ```
 
-## Usage ##
+## Usage
 
 1.  Position the cursor *inside* of the scope of the parenthesis, brackets or curly braces you wish to wrap/unwrap (not
     on top, before or after them).

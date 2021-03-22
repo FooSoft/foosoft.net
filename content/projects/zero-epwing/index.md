@@ -26,7 +26,7 @@ take this intermediate data and store it in a reasonable, industry standard repr
 
 ![](img/zero-wing.png)
 
-## Installation ##
+## Installation
 
 Pre-built binaries are available for Linux, Mac OS X, and Windows:
 
@@ -34,7 +34,7 @@ Pre-built binaries are available for Linux, Mac OS X, and Windows:
 *   [zero-epwing\_darwin.tar.gz](dl/zero-epwing_darwin.tar.gz)
 *   [zero-epwing\_windows.zip](dl/zero-epwing_windows.zip)
 
-## Building ##
+## Building
 
 Prepare your development environment by making sure the following tools are set up:
 
@@ -56,7 +56,7 @@ Once your system is configured, follow the steps below to create builds:
     ```
 3.  Find the executable in the `build` directory.
 
-## Usage ##
+## Usage
 
 Zero-EPWING takes a single parameter, the directory of the EPWING dictionary to dump. It also supports the following
 optional flags:

@@ -14,7 +14,7 @@ plugin, you can map buttons on your favorite game controller to preset actions i
 
 ![](img/gamepad.png)
 
-## Installation ##
+## Installation
 
 1.  Make sure [Anki 1.x](http://ankisrs.net/download/mirror/archive/) and [pygame](http://www.pygame.org/) are installed.
 2.  Copy the included `ankijoy.py` file into the `addons` directory.
