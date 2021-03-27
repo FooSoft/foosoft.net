@@ -133,7 +133,7 @@ h5, h6 {
  */
 
 * {
-    scrollbar-color: #586e75 #073642;
+    scrollbar-color: #93a1a1 #586e75;
     scrollbar-width: thin;
 }
 
@@ -143,11 +143,11 @@ h5, h6 {
 }
 
 *::-webkit-scrollbar-track {
-    background: #073642;
+    background: #586e75;
 }
 
 *::-webkit-scrollbar-thumb {
-    background-color: #586e75;
+    background-color: #93a1a1;
 }
 
 /*
