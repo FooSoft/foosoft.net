@@ -57,6 +57,7 @@ article img {
 
 article a img {
     border: 1px #2aa198 solid;
+    padding: 0.1rem;
 }
 
 /*
@@ -93,7 +94,6 @@ hr {
 img {
     max-height: 100%;
     max-width: 100%;
-    padding: 0.25rem;
 }
 
 /*
