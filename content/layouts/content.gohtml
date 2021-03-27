@@ -1,6 +1,7 @@
 {{define "page"}}
 {{template "header" .}}
 {{template "navbar" .}}
+{{template "lightbox"}}
 {{template "github" .}}
 <article>
     <h1>
@@ -18,6 +19,7 @@
 {{define "tag"}}
 {{template "header" .}}
 {{template "navbar" .}}
+{{template "lightbox"}}
 <article>
     <h1>Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</h1>
     <ul>
@@ -32,6 +34,7 @@
 {{define "tags"}}
 {{template "header" .}}
 {{template "navbar" .}}
+{{template "lightbox"}}
 <article>
     <h1>Tags</h1>
     <ul>
@@ -46,6 +49,7 @@
 {{define "index"}}
 {{template "header" .}}
 {{template "navbar" .}}
+{{template "lightbox"}}
 <article>
     <h1>Index of /{{.Dir}}</h1>
     <table>
@@ -76,6 +80,7 @@
 {{define "posts"}}
 {{template "header" .}}
 {{template "navbar" .}}
+{{template "lightbox"}}
 <article>
     <h1>{{.Meta.Title}}</h1>
     {{.Meta.Content}}
@@ -87,6 +92,7 @@
 {{define "projects"}}
 {{template "header" .}}
 {{template "navbar" .}}
+{{template "lightbox"}}
 <article>
     <h1>{{.Meta.Title}}</h1>
     {{.Meta.Content}}

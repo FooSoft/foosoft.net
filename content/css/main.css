@@ -55,6 +55,10 @@ article img {
     border-radius: 0.25rem;
 }
 
+article a img {
+    border: 1px #2aa198 solid;
+}
+
 /*
  * Tables
  */
@@ -84,6 +88,12 @@ td {
 hr {
     border-top: 1px #073642 solid;
     border: 0px;
+}
+
+img {
+    max-height: 100%;
+    max-width: 100%;
+    padding: 0.25rem;
 }
 
 /*
@@ -223,12 +233,39 @@ nav a:hover {
 }
 
 /*
+ * Lightbox
+ */
+
+#lightbox {
+    background: rgba(0, 0, 0, 0.8);
+    height: 100%;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+#lightbox img {
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 90%;
+    max-height: 90%;
+}
+
+/*
  * Helpers
  */
 
 .flex-group-start {
     align-items: start;
     display: flex;
+}
+
+.hidden {
+    display: none;
 }
 
 /*
