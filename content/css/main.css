@@ -131,9 +131,7 @@ pre, code, kbd {
 }
 
 pre {
-    border: 1px #073642 dashed;
     overflow: auto;
-    padding: 0.5rem;
 }
 
 code:not(pre > code) {
