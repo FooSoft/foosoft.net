@@ -8,6 +8,8 @@ import (
 	"github.com/FooSoft/goldsmith"
 	"github.com/FooSoft/goldsmith-components/devserver"
 	"github.com/FooSoft/goldsmith-components/filters/condition"
+	"github.com/FooSoft/goldsmith-components/filters/operator"
+	"github.com/FooSoft/goldsmith-components/filters/wildcard"
 	"github.com/FooSoft/goldsmith-components/plugins/absolute"
 	"github.com/FooSoft/goldsmith-components/plugins/collection"
 	"github.com/FooSoft/goldsmith-components/plugins/frontmatter"
@@ -55,7 +57,9 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(collection.New()).
+		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
+		FilterPop().
 		Chain(tags.New().IndexMeta(tagMeta)).
 		Chain(layout.New()).
 		Chain(absolute.New()).
