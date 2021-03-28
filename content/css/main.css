@@ -3,6 +3,11 @@
  */
 
 @font-face {
+    font-family: libre-barcode;
+    src: url(/fonts/LibreBarcode128Text-Regular.ttf);
+}
+
+@font-face {
     font-family: roboto;
     src: url(/fonts/Roboto-Regular.ttf);
 }
@@ -17,16 +22,6 @@
     src: url(/fonts/RobotoSlab-Regular.ttf);
 }
 
-@font-face {
-    font-family: noto-sans-jp;
-    src: url(/fonts/NotoSansJP-Regular.otf);
-}
-
-@font-face {
-    font-family: libre-barcode;
-    src: url(/fonts/LibreBarcode128Text-Regular.ttf);
-}
-
 /*
  * Base
  */
@@ -34,7 +29,7 @@
 body {
     background-color: #002b36;
     color: #93a1a1;
-    font-family: roboto, noto-sans-jp;
+    font-family: roboto, sans-serif;
     margin: 0;
 }
 
@@ -75,6 +70,35 @@ article a img {
 }
 
 /*
+ * Headings
+ */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: roboto-slab, serif;
+    margin: 1rem, 0;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+h4 {
+    font-size: 1.25rem;
+}
+
+h5, h6 {
+    font-size: 1rem;
+}
+
+/*
  * Tables
  */
 
@@ -100,32 +124,28 @@ td {
 }
 
 /*
- * Headings
+ * Code
  */
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: roboto-slab;
-    margin: 1rem, 0;
+pre, code, kbd {
+    font-family: roboto-mono, monospace;
 }
 
-h1 {
-    font-size: 2rem;
+pre {
+    border: 1px #073642 dashed;
+    overflow: auto;
+    padding: 0.5rem;
 }
 
-h2 {
-    font-size: 1.75rem;
+code:not(pre > code) {
+    color: #657b83;
 }
 
-h3 {
-    font-size: 1.5rem;
-}
-
-h4 {
-    font-size: 1.25rem;
-}
-
-h5, h6 {
-    font-size: 1rem;
+kbd {
+    border-radius: 0.25rem;
+    border: 1px #93a1a1 solid;
+    font-size: 0.75rem;
+    padding: 0 0.25rem;
 }
 
 /*
@@ -148,31 +168,6 @@ h5, h6 {
 
 *::-webkit-scrollbar-thumb {
     background-color: #93a1a1;
-}
-
-/*
- * Code
- */
-
-pre, code, kbd {
-    font-family: roboto-mono;
-}
-
-pre {
-    border: 1px #073642 dashed;
-    overflow: auto;
-    padding: 0.5rem;
-}
-
-code:not(pre > code) {
-    color: #657b83;
-}
-
-kbd {
-    border-radius: 0.25rem;
-    border: 1px #93a1a1 solid;
-    font-size: 0.75rem;
-    padding: 0 0.25rem;
 }
 
 /*
