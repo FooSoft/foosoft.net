@@ -20,8 +20,8 @@ Yomichan provides advanced features not available in other browser-based diction
 *   On-demand audio playback for select dictionary definitions.
 *   Kanji stroke order diagrams are just a click away for most characters.
 *   Custom search page for easily executing custom search queries.
-*   Support for multiple dictionary formats including [EPWING](https://ja.wikipedia.org/wiki/EPWING) via the [Yomichan Import](https://foosoft.net/projects/yomichan-import) tool.
-*   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](https://foosoft.net/projects/anki-connect) plugin.
+*   Support for multiple dictionary formats including [EPWING](https://ja.wikipedia.org/wiki/EPWING) via the [Yomichan Import](/projects/yomichan-import) tool.
+*   Automatic note creation for the [Anki](https://apps.ankiweb.net/) flashcard program via the [AnkiConnect](/projects/anki-connect) plugin.
 *   Clean, modern code makes it easy for developers to [contribute](https://github.com/FooSoft/yomichan/blob/master/CONTRIBUTING.md) new features.
 
 ## Table of Contents
@@ -41,54 +41,54 @@ Yomichan provides advanced features not available in other browser-based diction
 ## Installation
 
 Yomichan comes in two flavors: *stable* and *testing*. Over the years, this extension has evolved to contain many
-complex features which have become increasingly difficult to test across different browsers, versions, and
-environments. New changes are initially introduced into the *testing* version, and after some time spent ensuring
-that they are relatively bug free, they will be promoted to the *stable* version. If you are technically savvy and don't mind
+complex features which have become increasingly difficult to test across different browsers, versions, and environments.
+New changes are initially introduced into the *testing* version, and after some time spent ensuring that they are
+relatively bug free, they will be promoted to the *stable* version. If you are technically savvy and don't mind
 submitting issues on GitHub, try the *testing* version; otherwise, the *stable* version will be your best bet.
 
 *   **Google Chrome**
     ([stable](https://chrome.google.com/webstore/detail/yomichan/ogmnaimimemjmbakcfefmnahgdfhfami) or [testing](https://chrome.google.com/webstore/detail/yomichan-testing/bcknnfebhefllbjhagijobjklocakpdm))
 
-    [![](https://foosoft.net/projects/yomichan/img/chrome-web-store.png)](https://chrome.google.com/webstore/detail/yomichan/ogmnaimimemjmbakcfefmnahgdfhfami)
+    [![](img/chrome-web-store.png)](https://chrome.google.com/webstore/detail/yomichan/ogmnaimimemjmbakcfefmnahgdfhfami)
 
 *   **Mozilla Firefox**
-    ([stable](https://addons.mozilla.org/en-US/firefox/addon/yomichan/) or [testing](https://foosoft.net/projects/yomichan/dl/yomichan_testing.xpi))
+    ([stable](https://addons.mozilla.org/en-US/firefox/addon/yomichan/) or [testing](dl/yomichan_testing.xpi))
 
-    [![](https://foosoft.net/projects/yomichan/img/firefox-marketplace.png)](https://addons.mozilla.org/en-US/firefox/addon/yomichan/)
+    [![](img/firefox-marketplace.png)](https://addons.mozilla.org/en-US/firefox/addon/yomichan/)
 
 ## Dictionaries
 
 There are several free Japanese dictionaries available for Yomichan, with two of them having glossaries available in
 different languages. You must download and import the dictionaries you wish to use in order to enable Yomichan
 definition lookups. If you have proprietary EPWING dictionaries that you would like to use, check the [Yomichan
-Import](https://foosoft.net/projects/yomichan-import) page to learn how to convert and import them into Yomichan.
+Import](/projects/yomichan-import) page to learn how to convert and import them into Yomichan.
 
 Be aware that the non-English dictionaries contain fewer entries than their English counterparts. Even if your
 primary language is not English, you may consider also importing the English version for better coverage.
 
 *   **[JMdict](https://www.edrdg.org/jmdict/edict_doc.html)** (Japanese vocabulary)
-    *   [jmdict\_dutch.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_dutch.zip)
-    *   [jmdict\_english.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_english.zip)
-    *   [jmdict\_french.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_french.zip)
-    *   [jmdict\_german.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_german.zip)
-    *   [jmdict\_hungarian.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_hungarian.zip)
-    *   [jmdict\_russian.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_russian.zip)
-    *   [jmdict\_slovenian.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_slovenian.zip)
-    *   [jmdict\_spanish.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_spanish.zip)
-    *   [jmdict\_swedish.zip](https://foosoft.net/projects/yomichan/dl/dict/jmdict_swedish.zip)
+    *   [jmdict\_dutch.zip](dl/dict/jmdict_dutch.zip)
+    *   [jmdict\_english.zip](dl/dict/jmdict_english.zip)
+    *   [jmdict\_french.zip](dl/dict/jmdict_french.zip)
+    *   [jmdict\_german.zip](dl/dict/jmdict_german.zip)
+    *   [jmdict\_hungarian.zip](dl/dict/jmdict_hungarian.zip)
+    *   [jmdict\_russian.zip](dl/dict/jmdict_russian.zip)
+    *   [jmdict\_slovenian.zip](dl/dict/jmdict_slovenian.zip)
+    *   [jmdict\_spanish.zip](dl/dict/jmdict_spanish.zip)
+    *   [jmdict\_swedish.zip](dl/dict/jmdict_swedish.zip)
 *   **[JMnedict](https://www.edrdg.org/enamdict/enamdict_doc.html)** (Japanese names)
-    *   [jmnedict.zip](https://foosoft.net/projects/yomichan/dl/dict/jmnedict.zip)
+    *   [jmnedict.zip](dl/dict/jmnedict.zip)
 *   **[KireiCake](https://kireicake.com/rikaicakes/)** (Japanese slang)
-    *   [kireicake.zip](https://foosoft.net/projects/yomichan/dl/dict/kireicake.zip)
+    *   [kireicake.zip](dl/dict/kireicake.zip)
 *   **[KANJIDIC](http://nihongo.monash.edu/kanjidic2/index.html)** (Japanese kanji)
-    *   [kanjidic\_english.zip](https://foosoft.net/projects/yomichan/dl/dict/kanjidic_english.zip)
-    *   [kanjidic\_french.zip](https://foosoft.net/projects/yomichan/dl/dict/kanjidic_french.zip)
-    *   [kanjidic\_portuguese.zip](https://foosoft.net/projects/yomichan/dl/dict/kanjidic_portuguese.zip)
-    *   [kanjidic\_spanish.zip](https://foosoft.net/projects/yomichan/dl/dict/kanjidic_spanish.zip)
+    *   [kanjidic\_english.zip](dl/dict/kanjidic_english.zip)
+    *   [kanjidic\_french.zip](dl/dict/kanjidic_french.zip)
+    *   [kanjidic\_portuguese.zip](dl/dict/kanjidic_portuguese.zip)
+    *   [kanjidic\_spanish.zip](dl/dict/kanjidic_spanish.zip)
 *   **[Innocent Corpus](https://web.archive.org/web/20190309073023/https://forum.koohii.com/thread-9459.html#pid168613)** (Term and kanji frequencies across 5000+ novels)
-    *   [innocent\_corpus.zip](https://foosoft.net/projects/yomichan/dl/dict/innocent_corpus.zip)
+    *   [innocent\_corpus.zip](dl/dict/innocent_corpus.zip)
 *   **[Kanjium](https://github.com/mifunetoshiro/kanjium)** (Pitch dictionary, see [related project page](https://github.com/toasted-nutbread/yomichan-pitch-accent-dictionary) for details)
-    *   [kanjium_pitch_accents.zip](https://foosoft.net/projects/yomichan/dl/dict/kanjium_pitch_accents.zip)
+    *   [kanjium_pitch_accents.zip](dl/dict/kanjium_pitch_accents.zip)
 
 ## Basic Usage
 
@@ -131,27 +131,28 @@ and excellent coverage of the Japanese language.
 
 Unfortunately, as most of the dictionaries released in this format are proprietary, they are unable to be bundled with
 Yomichan. Instead, you will need to procure these dictionaries yourself and import them using [Yomichan
-Import](https://foosoft.net/projects/yomichan-import). Check the project page for additional details.
+Import](/projects/yomichan-import). Check the project page for additional details.
 
-[![Pocket EPWING dictionaries](https://foosoft.net/projects/yomichan/img/epwing-devices-thumb.png)](https://foosoft.net/projects/yomichan/img/epwing-devices.jpg)
+[![Pocket EPWING dictionaries](img/epwing-devices-thumb.png)](img/epwing-devices.jpg)
 
 ## Anki Integration
 
-Yomichan features automatic flashcard creation for [Anki](https://apps.ankiweb.net/), a free application designed to help you
-retain knowledge. This feature requires the prior installation of an Anki plugin called [AnkiConnect](https://foosoft.net/projects/anki-connect).
-Check the respective project page for more information about how to set up this software.
+Yomichan features automatic flashcard creation for [Anki](https://apps.ankiweb.net/), a free application designed to
+help you retain knowledge. This feature requires the prior installation of an Anki plugin called
+[AnkiConnect](/projects/anki-connect).  Check the respective project page for more information about how to set up this
+software.
 
 ### Flashcard Configuration
 
 Before flashcards can be automatically created, you must configure the templates used to create term and/or kanji notes.
 If you are unfamiliar with Anki deck and model management, this would be a good time to reference the [Anki
-Manual](https://docs.ankiweb.net/#/). In short, you must specify what information should be included in the
-flashcards that Yomichan creates through AnkiConnect.
+Manual](https://docs.ankiweb.net/#/). In short, you must specify what information should be included in the flashcards
+that Yomichan creates through AnkiConnect.
 
 Flashcard fields can be configured with the following steps:
 
 1.  Open the Yomichan options page and scroll down to the section labeled *Anki Options*.
-2.  Tick the checkbox labeled *Enable Anki integration* (Anki must be running with [AnkiConnect](https://foosoft.net/projects/anki-connect) installed).
+2.  Tick the checkbox labeled *Enable Anki integration* (Anki must be running with [AnkiConnect](/projects/anki-connect) installed).
 3.  Select the type of template to configure by clicking on either the *Terms* or *Kanji* tabs.
 4.  Select the Anki deck and model to use for new creating new flashcards of this type.
 5.  Fill the model fields with markers corresponding to the information you wish to include (several can be used at
@@ -207,25 +208,25 @@ Flashcard fields can be configured with the following steps:
     `{stroke-count}` | Number of strokes that the kanji character has.
     `{url}` | Address of the web page in which the kanji appeared in.
 
-When creating your model for Yomichan, *make sure that you pick a unique field to be first*; fields that will
-contain `{expression}` or `{character}` are ideal candidates for this. Anki does not allow duplicate flashcards to be
-added to a deck by default; it uses the first field in the model to check for duplicates. For example, if you have `{reading}`
-configured to be the first field in your model and <ruby>橋<rt>はし</rt></ruby> is already in your deck, you will not
-be able to create a flashcard for <ruby>箸<rt>はし</rt></ruby> because they share the same reading.
+When creating your model for Yomichan, *make sure that you pick a unique field to be first*; fields that will contain
+`{expression}` or `{character}` are ideal candidates for this. Anki does not allow duplicate flashcards to be added to a
+deck by default; it uses the first field in the model to check for duplicates. For example, if you have `{reading}`
+configured to be the first field in your model and <ruby>橋<rt>はし</rt></ruby> is already in your deck, you will not be
+able to create a flashcard for <ruby>箸<rt>はし</rt></ruby> because they share the same reading.
 
 ### Flashcard Creation
 
 Once Yomichan is configured, it becomes trivial to create new flashcards with a single click. You will see the following
 icons next to term definitions:
 
-*   Clicking ![](https://foosoft.net/projects/yomichan/img/btn-add-expression.png) adds the current expression as kanji (e.g. 食べる).
-*   Clicking ![](https://foosoft.net/projects/yomichan/img/btn-add-reading.png) adds the current expression as hiragana or katakana (e.g. たべる).
+*   Clicking ![](img/btn-add-expression.png) adds the current expression as kanji (e.g. 食べる).
+*   Clicking ![](img/btn-add-reading.png) adds the current expression as hiragana or katakana (e.g. たべる).
 
 Below are some troubleshooting tips you can try if you are unable to create new flashcards:
 
 *   Individual icons will appear grayed out if a flashcard cannot be created for the current definition (e.g. it already exists in the deck).
 *   If all of the buttons appear grayed out, then you should double-check your deck and model configuration settings.
-*   If no icons appear at all, make sure that Anki is running in the background and that [AnkiConnect](https://foosoft.net/projects/anki-connect) has been installed.
+*   If no icons appear at all, make sure that Anki is running in the background and that [AnkiConnect](/projects/anki-connect) has been installed.
 
 ## Keyboard Shortcuts
 
@@ -284,12 +285,11 @@ your database and install the latest version of the KANJIDIC to see additional i
 
 **Can I still create cards without HTML formatting? The option for it is gone!**
 
-Developing Yomichan is a constant balance between including useful features and keeping complexity at a minimum.
-With the new user-editable card template system, it is possible to create text-only cards without having to double
-the number of field templates in the extension itself. If you would like to stop HTML tags from being added to your
-cards, simply copy the contents of the [text-only field template](https://foosoft.net/projects/yomichan/dl/fields.txt)
-into the template box on the Anki settings page (make sure you have the *Show advanced options* checkbox ticked),
-making sure to replace the existing values.
+Developing Yomichan is a constant balance between including useful features and keeping complexity at a minimum.  With
+the new user-editable card template system, it is possible to create text-only cards without having to double the number
+of field templates in the extension itself. If you would like to stop HTML tags from being added to your cards, simply
+copy the contents of the [text-only field template](dl/fields.txt) into the template box on the Anki settings page (make
+sure you have the *Show advanced options* checkbox ticked), making sure to replace the existing values.
 
 **Will you add support for online dictionaries?**
 
@@ -353,7 +353,7 @@ versions packaged.
 
 ## Screenshots
 
-[![Term definitions](https://foosoft.net/projects/yomichan/img/ss-terms-thumb.png)](https://foosoft.net/projects/yomichan/img/ss-terms.png)
-[![Kanji information](https://foosoft.net/projects/yomichan/img/ss-kanji-thumb.png)](https://foosoft.net/projects/yomichan/img/ss-kanji.png)
-[![Dictionary options](https://foosoft.net/projects/yomichan/img/ss-dictionaries-thumb.png)](https://foosoft.net/projects/yomichan/img/ss-dictionaries.png)
-[![Anki options](https://foosoft.net/projects/yomichan/img/ss-anki-thumb.png)](https://foosoft.net/projects/yomichan/img/ss-anki.png)
+[![Term definitions](img/ss-terms-thumb.png)](img/ss-terms.png)
+[![Kanji information](img/ss-kanji-thumb.png)](img/ss-kanji.png)
+[![Dictionary options](img/ss-dictionaries-thumb.png)](img/ss-dictionaries.png)
+[![Anki options](img/ss-anki-thumb.png)](img/ss-anki.png)

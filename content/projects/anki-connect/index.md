@@ -8,7 +8,7 @@ Description = "Anki plugin to expose a remote API for creating flash cards."
 Collection = "ProjectsActive"
 +++
 
-AnkiConnect enables external applications such as [Yomichan](https://foosoft.net/projects/yomichan/) to communicate with
+AnkiConnect enables external applications such as [Yomichan](/projects/yomichan/) to communicate with
 [Anki](https://apps.ankiweb.net/) over a simple HTTP API. Its capabilities include executing queries against the user's
 card deck, automatically creating new cards, and more. AnkiConnect is compatible with the latest stable (2.1.x) releases
 of Anki; older versions (2.0.x and below) are no longer supported.
@@ -172,10 +172,9 @@ corresponding to when the API was available for use.
 
 ### Hey, could you add a new action to support $FEATURE?
 
-The primary goal for AnkiConnect was to support real-time flash card creation from the
-[Yomichan](https://foosoft.net/projects/yomichan/) browser extension. The current API provides all the required actions
-to make this happen. I recognise that the role of AnkiConnect has evolved from this original vision, and I am happy to
-review new feature requests.
+The primary goal for AnkiConnect was to support real-time flash card creation from the [Yomichan](/projects/yomichan/)
+browser extension. The current API provides all the required actions to make this happen. I recognise that the role of
+AnkiConnect has evolved from this original vision, and I am happy to review new feature requests.
 
 With that said, *this project operates on a self-serve model*. If you would like a new feature, create a PR. I'll review
 it and if it looks good, it will be merged in. *Requests to add new features without accompanying PRs will not be
