@@ -16,13 +16,6 @@ devices written in Python. With this application you can easily:
 *   Downsample and rotate images for optimal viewing on Kindle, convert to grayscale to save space and improve contrast.
 *   Automatically generate book meta-data so that your Manga is always properly detected and viewable in-order.
 
-### Screenshots
-
-[![Main window](img/main-thumb.png)](img/main.png)
-[![Options dialog](img/options-thumb.png)](img/options.png)
-
-### On the Kindle...
-
 [![](img/kindle1-thumb.png)](img/kindle1.png)
 [![](img/kindle2-thumb.png)](img/kindle2.png)
 [![](img/kindle3-thumb.png)](img/kindle3.png)
