@@ -1,8 +1,0 @@
-ErrorDocument 403 /errors/403.html
-ErrorDocument 404 /errors/404.html
-
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteCond %{HTTP_USER_AGENT} ^Anki [NC]
-  RewriteRule .* - [F,L]
-</IfModule>
