@@ -264,6 +264,7 @@ nav a:hover {
 }
 
 #lightbox img {
+    background-color: #000000;
     border-radius: 0.25rem;
     border: 1px #586e75 solid;
     left: 50%;
