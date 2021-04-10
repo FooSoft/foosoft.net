@@ -47,30 +47,31 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		"Layout": "tag",
 	}
 
+	indexMeta := map[string]interface{}{
+		"Layout": "index",
+	}
+
 	forwardMeta := map[string]interface{}{
 		"Layout": "forward",
+		"Title":  "File Moved",
 	}
 
 	forwardPathMap := map[string]string{
-		"/yomichan/index.html": "/projects/yomichan/",
-		"/mangle/index.html":   "/projects/mangle/",
-	}
-
-	indexMeta := map[string]interface{}{
-		"Layout": "index",
+		"yomichan/index.html": "/projects/yomichan/",
+		"mangle/index.html":   "/projects/mangle/",
 	}
 
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
 		Chain(frontmatter.New()).
-		Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(collection.New()).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
 		FilterPop().
 		Chain(tags.New().IndexMeta(tagMeta)).
+		Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
 		Chain(layout.New()).
 		Chain(absolute.New()).
 		Chain(thumbnail.New()).

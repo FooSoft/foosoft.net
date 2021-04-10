@@ -11,8 +11,8 @@
 {{define "forward"}}
 {{template "header" .}}
 <article>
-    <h1>This Page Has Moved</h1>
-    <p>You can still access it at its <a href="{{.Meta.PathNew}}">new location here</a>. Update your links and bookmarks accordingly.</p>
+    <h1>{{.Meta.Title}}</h1>
+    <p>The requested file has been moved to a <a href="{{.Meta.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
 </article>
 {{template "footer" .}}
 {{end}}
