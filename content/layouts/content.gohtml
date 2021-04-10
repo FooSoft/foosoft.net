@@ -8,6 +8,15 @@
 {{template "footer" .}}
 {{end}}
 
+{{define "forward"}}
+{{template "header" .}}
+<article>
+    <h1>This Page Has Moved</h1>
+    <p>You can still access it at its <a href="{{.Meta.PathNew}}">new location here</a>. Update your links and bookmarks accordingly.</p>
+</article>
+{{template "footer" .}}
+{{end}}
+
 {{define "tag"}}
 {{template "header" .}}
 <article>

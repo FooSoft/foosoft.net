@@ -12,6 +12,7 @@ import (
 	"github.com/FooSoft/goldsmith-components/filters/wildcard"
 	"github.com/FooSoft/goldsmith-components/plugins/absolute"
 	"github.com/FooSoft/goldsmith-components/plugins/collection"
+	"github.com/FooSoft/goldsmith-components/plugins/forward"
 	"github.com/FooSoft/goldsmith-components/plugins/frontmatter"
 	"github.com/FooSoft/goldsmith-components/plugins/index"
 	"github.com/FooSoft/goldsmith-components/plugins/layout"
@@ -42,9 +43,17 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 	)
 
 	tagMeta := map[string]interface{}{
-		"Area":        "tags",
-		"CrumbParent": "tags",
-		"Layout":      "tag",
+		"Area":   "tags",
+		"Layout": "tag",
+	}
+
+	forwardMeta := map[string]interface{}{
+		"Layout": "forward",
+	}
+
+	forwardPathMap := map[string]string{
+		"/yomichan/index.html": "/projects/yomichan/",
+		"/mangle/index.html":   "/projects/mangle/",
 	}
 
 	indexMeta := map[string]interface{}{
@@ -55,6 +64,7 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Cache(cacheDir).
 		Clean(true).
 		Chain(frontmatter.New()).
+		Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(collection.New()).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
