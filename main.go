@@ -57,8 +57,10 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	forwardPathMap := map[string]string{
-		"yomichan/index.html": "/projects/yomichan/",
-		"mangle/index.html":   "/projects/mangle/",
+		"mangle/index.html":                   "/projects/mangle/",
+		"projects/kanji-frequency/index.html": "/posts/kanji-frequency/",
+		"projects/yomichan-chrome/index.html": "/projects/yomichan/",
+		"yomichan/index.html":                 "/projects/yomichan/",
 	}
 
 	errs := goldsmith.Begin(contentDir).
