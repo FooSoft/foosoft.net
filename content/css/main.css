@@ -276,6 +276,14 @@ nav a:hover {
 }
 
 /*
+ * Directory
+ */
+
+table.directory {
+    width: 100%;
+}
+
+/*
  * Helpers
  */
 
