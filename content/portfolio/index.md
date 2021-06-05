@@ -9,7 +9,7 @@ I graduated from the [University of Washington](http://www.bothell.washington.ed
 career](https://www.mobygames.com/developer/sheet/view/developerId,204633/) as a software developer since 2005. In 2014,
 I enrolled in the [Cyber Informatics](http://www.sfc.keio.ac.jp/en/gsmg/education/program/ci.html) Master's program at
 [Keio University](http://www.sfc.keio.ac.jp/en/gsmg/), in Japan. Upon graduating in 2016, I returned to the United
-States to continue my career as a game programmer.
+States to continue developing my career.
 
 ## Microsoft
 
