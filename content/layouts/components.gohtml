@@ -65,7 +65,7 @@
 {{end}}
 
 {{define "description-list-item"}}
-<li><a href="/{{.Dir}}">{{.Meta.Title}}</a>: {{.Meta.Description}}</li>
+<li><a href="/{{.Dir}}">{{.Meta.Title}}</a>{{if .Meta.Description}}: {{.Meta.Description}}{{end}}</li>
 {{end}}
 
 {{define "description-list"}}
@@ -74,7 +74,7 @@
 
 {{define "summary-list-item"}}
 <h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
-<p>{{.Meta.Summary}}</p>
+{{if .Meta.Summary}}<p>{{.Meta.Summary}}</p>{{end}}
 {{end}}
 
 {{define "summary-list"}}

@@ -14,8 +14,8 @@ name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (thi
 not being a real corporation, it continues to be a personal brand that I use for many of my projects.
 
 Questions about my projects should be directed to the corresponding [GitHub page](https://github.com/FooSoft/) as
-issues. For everything else, feel free to reach out via email at <alex@foosoft.net> and I will try to respond as soon as
-I as I am able to do so.
+issues. For everything else, feel free to reach out via email at alex<span class="hidden">_remove_</span>@<span
+class="hidden">_remove_</span>foosoft.net and I will respond when I am able to.
 
 ![Alex](img/alex.png)
 
