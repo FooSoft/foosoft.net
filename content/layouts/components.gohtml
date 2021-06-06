@@ -31,9 +31,10 @@
     </div>
     <div id="navbar-links">
         {{$area := .Meta.Area}}
-        <a href="/" class="{{if $area}}{{if eq $area "home"}}active{{end}}{{end}}">Home</a>
-        <a href="/projects" class="{{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}">Projects</a>
+        <a href="/" class="{{if $area}}{{if eq $area "overview"}}active{{end}}{{end}}">Overview</a>
+        <a href="/posts" class="{{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}">Posts</a>
         <a href="/portfolio" class="{{if $area}}{{if eq $area "portfolio"}}active{{end}}{{end}}">Portfolio</a>
+        <a href="/projects" class="{{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}">Projects</a>
         <a href="/tags" class="{{if $area}}{{if eq $area "tags"}}active{{end}}{{end}}">Tags</a></li>
     </div>
 </nav>
@@ -70,7 +71,7 @@
 {{end}}
 
 {{define "summary-list-item"}}
-<h3><a href="/{{.Dir}}">{{.Meta.Title}}</a></h3>
+<h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
 <p>{{.Meta.Summary}}</p>
 {{end}}
 
