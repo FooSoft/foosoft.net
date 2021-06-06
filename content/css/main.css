@@ -286,11 +286,6 @@ table.directory {
  * Helpers
  */
 
-.flex-group-start {
-    align-items: start;
-    display: flex;
-}
-
 .hidden {
     display: none;
 }
