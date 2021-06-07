@@ -67,6 +67,7 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Cache(cacheDir).
 		Clean(true).
 		Chain(frontmatter.New()).
+		Chain(new(git)).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(collection.New()).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
