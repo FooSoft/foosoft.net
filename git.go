@@ -31,7 +31,7 @@ func (plugin *git) Initialize(context *goldsmith.Context) error {
 	plugin.siteFiles = make(map[string]*goldsmith.File)
 	plugin.repoDbFilter = wildcard.New("**/.git/**")
 	plugin.repoFilter = wildcard.New("**/git/**")
-	plugin.repoAllowFilter = wildcard.New("**/*.md", "**/*.png")
+	plugin.repoAllowFilter = wildcard.New("**/*.md", "**/*.png", "**/*.svg")
 
 	plugin.headingExp = regexp.MustCompile(`(?m)^\s*#[^#\n]+#?$`)
 	plugin.domainExp = regexp.MustCompile(`https://foosoft.net`)
