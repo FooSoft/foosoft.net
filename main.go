@@ -10,7 +10,6 @@ import (
 	"github.com/FooSoft/goldsmith-components/filters/condition"
 	"github.com/FooSoft/goldsmith-components/filters/operator"
 	"github.com/FooSoft/goldsmith-components/filters/wildcard"
-	"github.com/FooSoft/goldsmith-components/plugins/absolute"
 	"github.com/FooSoft/goldsmith-components/plugins/collection"
 	"github.com/FooSoft/goldsmith-components/plugins/forward"
 	"github.com/FooSoft/goldsmith-components/plugins/frontmatter"
@@ -76,7 +75,6 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(tags.New().IndexMeta(tagMeta)).
 		Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
 		Chain(layout.New()).
-		Chain(absolute.New()).
 		Chain(thumbnail.New()).
 		FilterPush(condition.New(b.dev)).
 		Chain(livejs.New()).

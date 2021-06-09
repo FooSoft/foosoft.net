@@ -1,10 +1,9 @@
 package main
 
 import (
-	"bufio"
-	"bytes"
+	"io/ioutil"
 	"path"
-	"strings"
+	"regexp"
 
 	"github.com/FooSoft/goldsmith"
 	"github.com/FooSoft/goldsmith-components/filters/wildcard"
@@ -17,6 +16,9 @@ type git struct {
 	repoDbFilter    goldsmith.Filter
 	repoFilter      goldsmith.Filter
 	repoAllowFilter goldsmith.Filter
+
+	headingExp *regexp.Regexp
+	domainExp  *regexp.Regexp
 }
 
 func (*git) Name() string {
@@ -30,6 +32,9 @@ func (plugin *git) Initialize(context *goldsmith.Context) error {
 	plugin.repoDbFilter = wildcard.New("**/.git/**")
 	plugin.repoFilter = wildcard.New("**/git/**")
 	plugin.repoAllowFilter = wildcard.New("**/*.md", "**/*.png")
+
+	plugin.headingExp = regexp.MustCompile(`(?m)^\s*#[^#]+$`)
+	plugin.domainExp = regexp.MustCompile(`https://foosoft.net`)
 
 	return nil
 }
@@ -49,30 +54,15 @@ func (plugin *git) Process(context *goldsmith.Context, inputFile *goldsmith.File
 	}
 
 	if inputFile.Ext() == ".md" {
-		var (
-			buffer  bytes.Buffer
-			scanner = bufio.NewScanner(inputFile)
-			first   = true
-		)
-
-		for scanner.Scan() {
-			line := scanner.Text()
-
-			if first {
-				first = false
-				if lineTrimmed := strings.TrimSpace(line); strings.HasPrefix(lineTrimmed, "# ") {
-					continue
-				}
-			}
-
-			buffer.Write([]byte(line + "\n"))
-		}
-
-		if err := scanner.Err(); err != nil {
+		data, err := ioutil.ReadAll(inputFile)
+		if err != nil {
 			return err
 		}
 
-		inputFile = context.CreateFileFromData(inputFile.Path(), buffer.Bytes())
+		data = plugin.headingExp.ReplaceAll(data, []byte(""))
+		data = plugin.domainExp.ReplaceAll(data, []byte(""))
+
+		inputFile = context.CreateFileFromData(inputFile.Path(), data)
 	}
 
 	if inputFile.Name() == "README.md" {
