@@ -33,7 +33,7 @@ func (plugin *git) Initialize(context *goldsmith.Context) error {
 	plugin.repoFilter = wildcard.New("**/git/**")
 	plugin.repoAllowFilter = wildcard.New("**/*.md", "**/*.png", "**/*.svg")
 
-	plugin.headingExp = regexp.MustCompile(`(?m)^\s*#[^#\n]+#?$`)
+	plugin.headingExp = regexp.MustCompile(`^\s*#[^#\n]+#?`)
 	plugin.domainExp = regexp.MustCompile(`https://foosoft.net`)
 
 	return nil
