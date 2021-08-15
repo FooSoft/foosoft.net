@@ -72,13 +72,13 @@
 <ul>{{range .}}{{template "description-list-item" .}}{{end}}</ul>
 {{end}}
 
-{{define "summary-list-item"}}
-<h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
+{{define "post-list-item"}}
+<h2>{{.Meta.Date.Format "2006-01-02"}}: <a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
 {{if .Meta.Summary}}<p>{{.Meta.Summary}}</p>{{end}}
 {{end}}
 
-{{define "summary-list"}}
-{{range .}}{{template "summary-list-item" .}}{{end}}
+{{define "post-list"}}
+{{range .}}{{template "post-list-item" .}}{{end}}
 {{end}}
 
 {{define "footer"}}

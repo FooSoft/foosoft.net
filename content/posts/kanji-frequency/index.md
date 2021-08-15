@@ -4,6 +4,7 @@ Layout = "page"
 Tags = ["japanese", "kanji", "perl", "remembering the kanji", "wikipedia", "research"]
 Title = "Kanji Frequency in Wikipedia and Novels"
 Collection = "Posts"
+Date = 2010-02-20
 +++
 
 I love learning new Kanji, probably too much in fact. Once I finished [Remembering The

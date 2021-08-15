@@ -4,6 +4,7 @@ Title = "Decrapifying the Twitter Timeline"
 Layout = "page"
 Collection = "Posts"
 Tags = ["twitter", "guide"]
+Date = 2018-07-22
 +++
 
 If you have been using [Twitter](https://twitter.com) as of recently that other people's "likes" are now showing up in
