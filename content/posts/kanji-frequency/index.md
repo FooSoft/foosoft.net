@@ -1,7 +1,7 @@
 +++
 Area = "posts"
 Layout = "page"
-Tags = ["japanese", "kanji", "perl", "remembering the kanji", "wikipedia", "research"]
+Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
 Title = "Kanji Frequency in Wikipedia and Novels"
 Collection = "Posts"
 Date = 2010-02-20
