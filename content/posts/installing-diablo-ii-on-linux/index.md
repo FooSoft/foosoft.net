@@ -17,8 +17,8 @@ process is even more involved if you wish to make the game look its best via the
 1.  Install Wine:
     *   Ubuntu: `sudo apt-get install wine`
     *   Fedora: `sudo dnf install wine`
-2.  Make a virtual CD-ROM directory in your home directory: `mkdir ~/cdrom`
-3.  Mount the Diablo II install disk image: `sudo mount -o loop /path/to/install.iso ~/cdrom`
+2.  Make a virtual CD-ROM directory in your home directory: `mkdir ~/cdrom`.
+3.  Mount the Diablo II install disk image: `sudo mount -o loop /path/to/install.iso ~/cdrom`.
 4.  Run `install.exe` from the CD-ROM, and select *Full Install* when prompted. \
     ![](./img/d2-install.png)
 5.  When prompted to do so, unmount the currently inserted disk: `sudo umount -f ~/cdrom`
@@ -28,8 +28,6 @@ process is even more involved if you wish to make the game look its best via the
 8.  Mount the expansion disk image, and install Diablo II Lord of Destruction: \
     ![](./img/d2lod-install.png)
 9.  Copy over `d2xvideo.mpq` and `d2xmusic.mpq` from the expansion CD-ROM to your game install directory.
-10. Download and install the [1.13d patch](https://www.moddb.com/games/diablo-2-lod/downloads/patch-1-13d) patch or the
-    [latest patch](https://us.battle.net/support/en/article/7836) if you will not be using PlugY.
 
 ## Install GLIDE3-to-OpenGL-Wrapper
 
@@ -37,17 +35,17 @@ process is even more involved if you wish to make the game look its best via the
 2.  Extract the glide wrapper to your game install directory and run `glide-init.exe`.
 3.  Change the language to English if necessary by clicking the second to last button on the left. \
     ![](./img/glide-wrapper.png).
-4.  Under the **Extensions** section, make sure the **WGL\_ARB\_render\_texture** checkbox is ticked.
-5.  Under the **settings** section, tick the **desktopresolution** checkbox.
-6.  Under the **renderer** section, tick the **no gamma** and **supersampling** checkboxes.
-7.  Run `D2VidTst.exe` from the game directory and select **3dfx Glide**: \
+4.  Under the *Extensions* section, make sure the *WGL\_ARB\_render\_texture* checkbox is ticked.
+5.  Under the *settings* section, tick the *desktopresolution* checkbox.
+6.  Under the *renderer* section, tick the *no gamma* and *supersampling* checkboxes.
+7.  Run `D2VidTst.exe` from the game directory and select *3dfx Glide*: \
     ![](./img/video-test-glide.png).
 
 ## Install PlugY
 
 1.  Download and install [PlugY](http://plugy.free.fr/en/index.html). \
     ![](./img/plugy.png)
-2.  Edit the `PlugY.ini` file in the `Mod PlugY` directory; in the **LAUNCHING** section, set `Param=--3dfx`.
+2.  Edit the `PlugY.ini` file in the `Mod PlugY` directory; in the `LAUNCHING` section, set `Param=--3dfx`.
 3.  Run `PlugY.exe` from the `Mod PlugY` directory to start the game (don't use `Game.exe` directly).
 4.  Don't forget to change the resolution from 640x480 to 800x600 in the settings menu! \
     ![](./img/d2-settings.png)
