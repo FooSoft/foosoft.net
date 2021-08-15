@@ -4,6 +4,8 @@ import (
 	"flag"
 	"log"
 	"path/filepath"
+	"strings"
+	"time"
 
 	"github.com/FooSoft/goldsmith"
 	"github.com/FooSoft/goldsmith-components/devserver"
@@ -62,13 +64,29 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		"yomichan/index.html":                 "/projects/yomichan/",
 	}
 
+	collectionComparer := func(i, j *goldsmith.File) bool {
+		if iData, iOk := i.Meta["Date"]; iOk {
+			if jData, jOk := j.Meta["Date"]; jOk {
+				return iData.(time.Time).UnixNano() > jData.(time.Time).UnixNano()
+			}
+		}
+
+		if iData, iOk := i.Meta["Title"]; iOk {
+			if jData, jOk := j.Meta["Title"]; jOk {
+				return strings.Compare(iData.(string), jData.(string)) < 0
+			}
+		}
+
+		return strings.Compare(i.Path(), j.Path()) < 0
+	}
+
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
 		Chain(frontmatter.New()).
 		Chain(new(git)).
 		Chain(markdown.NewWithGoldmark(gm)).
-		Chain(collection.New()).
+		Chain(collection.New().Comparer(collectionComparer)).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
 		FilterPop().
