@@ -1,8 +1,23 @@
 +++
 Area = "portfolio"
+Collection = "Portfolio"
 Layout = "page"
 Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
 Title = "Amaze Entertainment"
+Summary = '''
+I joined the team just in time for the development kickoff of the award-winning [Guild Wars
+2](http://www.guildwars2.com/) MMORPG. Although my official role was that of an engine programmer, I made significant
+contributions across the entire code base, designing, implementing, and optimizing key systems. I am particularly proud
+of my improvements to the game patching system, which saved the company millions of dollars on net café data transaction
+fees in China.
+
+I returned to ArenaNet after completing my studies to contribute to a new and exciting
+technology initiative. Given the title of *Programmer at Large*, I had the latitude and trust of my employer to work on
+engine features that I identified as being important to the project. One of my overarching responsibilities became
+rearchitecting an existing codebase to support very large streaming worlds, which have never been seen in the Guild Wars
+franchise. This complex and far-reaching task gave me the opportunity to engineer multiple systems of which I am very
+proud.
+'''
 +++
 
 ## Pirates of the Caribbean: Dead Man's Chest

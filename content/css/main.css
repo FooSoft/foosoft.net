@@ -250,30 +250,30 @@ nav a:hover {
 }
 
 /*
- * Post
+ * Story
  */
 
-.post {
+.story {
     border-left: 0.2rem #073642 solid;
     margin-bottom: 1rem;
     padding: 0.5rem;
 }
 
-.post-meta {
+.story-meta {
     align-items: center;
     display: flex;
     flex-wrap: wrap;
     vertical-align: middle;
 }
 
-.post-date {
+.story-date {
     align-items: center;
     color: #657b83;
     display: flex;
     margin-right: 0.5rem;
 }
 
-.post-icon {
+.story-icon {
     margin-right: 0.1rem;
 }
 

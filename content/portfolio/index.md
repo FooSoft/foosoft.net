@@ -1,6 +1,6 @@
 +++
 Area = "portfolio"
-Layout = "page"
+Layout = "portfolio"
 Title = "Portfolio"
 +++
 

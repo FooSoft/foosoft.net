@@ -72,22 +72,25 @@
 <ul>{{range .}}{{template "description-list-item" .}}{{end}}</ul>
 {{end}}
 
-{{define "post-list-item"}}
-<div class="post">
+{{define "story-list-item"}}
+<div class="story">
     <h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
-    <div class="post-meta">
-        <div class="post-date">
-            <div class="post-icon icon">&#xe8b5;</div>
+    <div class="story-meta">
+        <div class="story-date">
+            <div class="story-icon icon">&#xe8b5;</div>
             {{.Meta.Date.Format "2006-01-02"}}
         </div>
         {{template "tag-list" .}}
     </div>
+    {{if .Meta.Summary}}
+    <p>{.Meta.Summary}</p>
+    {{end}}
 </div>
 {{end}}
 
-{{define "post-list"}}
-<div class="post-list">
-    {{range .}}{{template "post-list-item" .}}{{end}}
+{{define "story-list"}}
+<div class="story-list">
+    {{range .}}{{template "story-list-item" .}}{{end}}
 </div>
 {{end}}
 
