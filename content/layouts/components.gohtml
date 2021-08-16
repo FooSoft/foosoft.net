@@ -84,7 +84,9 @@
         {{end}}
         {{template "tag-list" .}}
     </div>
+    {{if .Meta.Summary}}
     <p>{{.Meta.Summary}}</p>
+    {{end}}
 </div>
 {{end}}
 
