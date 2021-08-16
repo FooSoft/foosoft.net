@@ -76,15 +76,15 @@
 <div class="story">
     <h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
     <div class="story-meta">
+        {{if .Meta.Date}}
         <div class="story-date">
             <div class="story-icon icon">&#xe8b5;</div>
             {{.Meta.Date.Format "2006-01-02"}}
         </div>
+        {{end}}
         {{template "tag-list" .}}
     </div>
-    {{if .Meta.Summary}}
-    <p>{.Meta.Summary}</p>
-    {{end}}
+    <p>{{.Meta.Summary}}</p>
 </div>
 {{end}}
 
