@@ -40,7 +40,7 @@ body {
 
 hr {
     border: 0px;
-    border-top: 1px #073642 solid;
+    border-top: 0.2rem #073642 solid;
 }
 
 img, iframe {
@@ -258,8 +258,7 @@ nav a:hover {
  */
 
 .post {
-    border-radius: 0.25rem;
-    border: 1px #073642 solid;
+    border-left: 0.2rem #073642 solid;
     margin-bottom: 1rem;
     padding: 0.5rem;
 }
@@ -283,7 +282,6 @@ nav a:hover {
 }
 
 .post-icon {
-    font-family: material-icons;
     margin-right: 0.1rem;
 }
 
@@ -327,6 +325,10 @@ table.directory {
 
 .hidden {
     display: none;
+}
+
+.icon {
+    font-family: material-icons;
 }
 
 /*
