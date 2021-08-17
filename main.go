@@ -34,7 +34,8 @@ type builder struct {
 }
 
 func (b *builder) Build(contentDir, buildDir, cacheDir string) {
-	log.Print("building...")
+	startTime := time.Now()
+	log.Print("building site...")
 
 	gm := goldmark.New(
 		goldmark.WithExtensions(extension.GFM, extension.Typographer),
@@ -105,6 +106,8 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 	for _, err := range errs {
 		log.Print(err)
 	}
+
+	log.Printf("completed in %f sec", time.Since(startTime).Seconds())
 }
 
 func main() {
