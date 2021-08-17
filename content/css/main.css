@@ -259,6 +259,10 @@ nav a:hover {
     padding: 0.5rem;
 }
 
+.story p {
+    margin: 0.5rem 0rem 0rem 0rem;
+}
+
 .story-meta {
     align-items: center;
     display: flex;

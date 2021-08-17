@@ -1,10 +1,11 @@
 +++
 Area = "portfolio"
 Collection = "Portfolio"
+Date = 2007-09-27
 Layout = "page"
+Summary = "Developing the custom Guild Wars 2 engine, tools, and core tech for new games."
 Tags = ["arenanet", "cpp", "csharp", "directx", "games", "html", "javascript", "lua", "python"]
 Title = "ArenaNet"
-Date = 2007-09-27
 +++
 
 I joined the team at [ArenaNet](https://en.wikipedia.org/wiki/ArenaNet) in autumn of 2007, just in time for the kickoff

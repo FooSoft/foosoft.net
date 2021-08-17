@@ -3,6 +3,7 @@ Area = "portfolio"
 Collection = "Portfolio"
 Date = 2019-04-15
 Layout = "page"
+Summary = "Writing critical platform components to power games on Xbox consoles."
 Tags = ["microsoft", "cpp", "csharp", "python"]
 Title = "Microsoft"
 +++
