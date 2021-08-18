@@ -25,11 +25,9 @@
 
 {{define "navbar"}}
 <nav id="navbar">
-    <div id="navbar-logo">
-        <a href="/"><img src="/img/foosoft.png" alt></a>
-    </div>
-    <div id="navbar-title">
-        <a href="/">FooSoft Productions</a>
+    <div id="navbar-brand">
+        <a id="navbar-logo" href="/"><img src="/img/foosoft.png" alt></a>
+        <a id="navbar-title" href="/">FooSoft Productions</a>
     </div>
     <div id="navbar-links">
         {{$area := .Meta.Area}}

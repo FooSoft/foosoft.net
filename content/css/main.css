@@ -216,6 +216,12 @@ nav a:hover {
     flex-wrap: wrap;
 }
 
+#navbar-brand {
+    align-items: center;
+    display: flex;
+    flex-grow: 1;
+}
+
 #navbar-logo img {
     border-radius: 50%;
     border: 2px #eee8d5 solid;
@@ -225,15 +231,12 @@ nav a:hover {
 }
 
 #navbar-title {
-    flex-grow: 1;
-}
-
-#navbar-title a {
     color: #eee8d5;
     font-family: libre-barcode;
     font-size: 2.5rem;
     height: 2.5rem;
     margin-right: 0.5rem;
+    white-space: nowrap;
 }
 
 #navbar-links a {
