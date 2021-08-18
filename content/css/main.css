@@ -107,7 +107,7 @@ h5, h6 {
  */
 
 table {
-    margin-bottom: 1rem;
+    margin: 1rem 0rem;
 }
 
 table, th, td {
@@ -312,7 +312,6 @@ nav a:hover {
  */
 
 .directory {
-    margin: 1rem 0rem;
     width: 100%;
 }
 
