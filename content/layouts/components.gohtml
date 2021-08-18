@@ -14,14 +14,17 @@
         {{end}}
     </head>
     <body>
-    {{template "navbar" .}}
-    {{template "lightbox"}}
-    {{template "github" .}}
+        {{template "navbar" .}}
+        {{template "lightbox"}}
+        {{template "github" .}}
+        <section>
 {{end}}
+
 
 {{define "lightbox"}}
 <div id="lightbox" tabindex="0" class="hidden"></div>
 {{end}}
+
 
 {{define "navbar"}}
 <nav id="navbar">
@@ -34,11 +37,11 @@
         <a href="/" class="{{if $area}}{{if eq $area "readme"}}active{{end}}{{end}}">Readme</a>
         <a href="/posts" class="{{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}">Posts</a>
         <a href="/projects" class="{{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}">Projects</a>
-        <a href="/portfolio" class="{{if $area}}{{if eq $area "portfolio"}}active{{end}}{{end}}">Portfolio</a>
-        <a href="/tags" class="{{if $area}}{{if eq $area "tags"}}active{{end}}{{end}}">Tags</a></li>
+        <a href="/portfolio" class="{{if $area}}{{if eq $area "portfolio"}}active{{end}}{{end}}">Portfolio</a> <a href="/tags" class="{{if $area}}{{if eq $area "tags"}}active{{end}}{{end}}">Tags</a></li>
     </div>
 </nav>
 {{end}}
+
 
 {{define "github"}}
 {{if .Meta.GitHub}}
@@ -52,6 +55,7 @@
 {{end}}
 {{end}}
 
+
 {{define "tag-list"}}
 {{if .Meta.TagState.CurrentTags}}
 <div>
@@ -62,13 +66,16 @@
 {{end}}
 {{end}}
 
+
 {{define "description-list-item"}}
 <li><a href="/{{.Dir}}">{{.Meta.Title}}</a>{{if .Meta.Description}}: {{.Meta.Description}}{{end}}</li>
 {{end}}
 
+
 {{define "description-list"}}
 <ul>{{range .}}{{template "description-list-item" .}}{{end}}</ul>
 {{end}}
+
 
 {{define "story-list-item"}}
 <div class="story">
@@ -88,14 +95,17 @@
 </div>
 {{end}}
 
+
 {{define "story-list"}}
 <div class="story-list">
     {{range .}}{{template "story-list-item" .}}{{end}}
 </div>
 {{end}}
 
+
 {{define "footer"}}
-    <script src="/js/main.js"></script>
+        </section>
+        <script src="/js/main.js"></script>
     </body>
 </html>
 {{end}}

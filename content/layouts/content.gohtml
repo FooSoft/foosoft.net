@@ -1,111 +1,117 @@
 {{define "page"}}
 {{template "header" .}}
-<article>
-    <h1>{{.Meta.Title}}</h1>
-    {{template "tag-list" .}}
-    {{.Meta.Content}}
-</article>
+
+<h1>{{.Meta.Title}}</h1>
+{{template "tag-list" .}}
+{{.Meta.Content}}
+
 {{template "footer" .}}
 {{end}}
+
 
 {{define "forward"}}
 {{template "header" .}}
-<article>
-    <h1>{{.Meta.Title}}</h1>
-    <p>The requested file has been moved to a <a href="{{.Meta.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
-</article>
+
+<h1>{{.Meta.Title}}</h1>
+<p>The requested file has been moved to a <a href="{{.Meta.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
+
 {{template "footer" .}}
 {{end}}
+
 
 {{define "tag"}}
 {{template "header" .}}
-<article>
-    <h1>Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</h1>
-    <ul>
-        {{range .Meta.TagState.CurrentTag.TaggedFiles}}
-        <li><a href="/{{.Dir}}">{{.Meta.Title}}</a></li>
-        {{end}}
-    </ul>
-</article>
+
+<h1>Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</h1>
+<ul>
+    {{range .Meta.TagState.CurrentTag.TaggedFiles}}
+    <li><a href="/{{.Dir}}">{{.Meta.Title}}</a></li>
+    {{end}}
+</ul>
+
 {{template "footer" .}}
 {{end}}
+
 
 {{define "tags"}}
 {{template "header" .}}
-<article>
-    <h1>Tags</h1>
-    <ul>
-        {{range .Meta.TagState.TagsByCount}}
-        <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
-        {{end}}
-    </ul>
-</article>
+
+<h1>Tags</h1>
+<ul>
+    {{range .Meta.TagState.TagsByCount}}
+    <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
+    {{end}}
+</ul>
+
 {{template "footer" .}}
 {{end}}
+
 
 {{define "index"}}
 {{template "header" .}}
-<article>
-    <h1>Index of /{{.Dir}}</h1>
-    <table class="directory">
-        <thead>
-            <tr>
-                <th>Name</th>
-                <th>Size</th>
-            </tr>
-        </thead>
-        <tbody>
+
+<h1>Index of /{{.Dir}}</h1>
+<table class="directory">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Size</th>
+        </tr>
+    </thead>
+    <tbody>
         {{range .Meta.Files}}
-            <tr>
-                {{if .IsDir}}
-                <td><strong><a href="/{{.Path}}">{{.Name}}</a></strong></td>
-                <td></td>
-                {{else}}
-                <td><a href="/{{.Path}}">{{.Name}}</a></td>
-                <td>{{.File.Size}}</td>
-                {{end}}
-            </tr>
+        <tr>
+            {{if .IsDir}}
+            <td class="directory-child"><span class="icon">&#xe2c7;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></td>
+            <td></td>
+            {{else}}
+            <td class="directory-child"><span class="icon">&#xe873;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></td>
+            <td>{{.File.Size}}</td>
+            {{end}}
+        </tr>
         {{end}}
-        </tbody>
-    </table>
-</article>
+    </tbody>
+</table>
+
 {{template "footer" .}}
 {{end}}
 
+
 {{define "posts"}}
 {{template "header" .}}
-<article>
-    <h1>{{.Meta.Title}}</h1>
-    {{.Meta.Content}}
-    {{template "story-list" .Meta.Groups.Posts}}
-</article>
+
+<h1>{{.Meta.Title}}</h1>
+{{.Meta.Content}}
+{{template "story-list" .Meta.Groups.Posts}}
+
 {{template "footer" .}}
 {{end}}
 
 {{define "portfolio"}}
 {{template "header" .}}
-<article>
-    <h1>{{.Meta.Title}}</h1>
-    {{.Meta.Content}}
-    {{template "story-list" .Meta.Groups.Portfolio}}
-</article>
+
+<h1>{{.Meta.Title}}</h1>
+{{.Meta.Content}}
+{{template "story-list" .Meta.Groups.Portfolio}}
+
 {{template "footer" .}}
 {{end}}
 
+
 {{define "projects"}}
 {{template "header" .}}
-<article>
-    <h1>{{.Meta.Title}}</h1>
-    {{.Meta.Content}}
-    <h2>Active</h2>
-    <p>These projects are ready to be used, but are still under active development.</p>
-    {{template "description-list" .Meta.Groups.ProjectsActive}}
-    <h2>Complete</h2>
-    <p>These projects have either met or exceeded the goals I had envisioned for them.</p>
-    {{template "description-list" .Meta.Groups.ProjectsComplete}}
-    <h2>Abandoned</h2>
-    <p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
-    {{template "description-list" .Meta.Groups.ProjectsAbandoned}}
-</article>
+
+<h1>{{.Meta.Title}}</h1>
+{{.Meta.Content}}
+<h2>Active</h2>
+<p>These projects are ready to be used, but are still under active development.</p>
+{{template "description-list" .Meta.Groups.ProjectsActive}}
+<h2>Complete</h2>
+<p>These projects have either met or exceeded the goals I had envisioned for them.</p>
+{{template "description-list" .Meta.Groups.ProjectsComplete}}
+<h2>Abandoned</h2>
+<p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
+{{template "description-list" .Meta.Groups.ProjectsAbandoned}}
+
 {{template "footer" .}}
 {{end}}

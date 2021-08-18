@@ -40,7 +40,7 @@ body {
 
 hr {
     border: 0px;
-    border-top: 0.2rem #073642 solid;
+    border-top: 0.1rem #073642 solid;
 }
 
 img, iframe {
@@ -49,27 +49,27 @@ img, iframe {
 }
 
 /*
- * Article
+ * Section
  */
 
-article {
+section {
     margin: 1rem 1.5rem;
 }
 
-article a {
+section a {
     color: #2aa198;
     text-decoration: none;
 }
 
-article a:hover {
+section a:hover {
     text-decoration: underline;
 }
 
-article img {
+section img {
     border-radius: 0.25rem;
 }
 
-article a img {
+section a img {
     border: 1px #2aa198 solid;
 }
 
@@ -197,7 +197,10 @@ kbd {
  */
 
 nav {
+    align-items: center;
     background-color: #073642;
+    display: flex;
+    flex-wrap: wrap;
     padding: 1rem 1.5rem;
 }
 
@@ -208,12 +211,6 @@ nav a {
 
 nav a:hover {
     color: #eee8d5;
-}
-
-#navbar {
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
 }
 
 #navbar-brand {
@@ -257,7 +254,7 @@ nav a:hover {
  */
 
 .story {
-    border-left: 0.2rem #073642 solid;
+    border-left: 0.3rem #073642 solid;
     margin-bottom: 1rem;
     padding: 0.5rem;
 }
@@ -314,20 +311,14 @@ nav a:hover {
  * Directory
  */
 
-table.directory {
+.directory {
+    margin: 1rem 0rem;
     width: 100%;
 }
 
-/*
- * Helpers
- */
-
-.hidden {
-    display: none;
-}
-
-.icon {
-    font-family: material-icons;
+.directory-child {
+    align-items: middle;
+    display: flex;
 }
 
 /*
@@ -372,4 +363,16 @@ table.directory {
 	.github-corner .octo-arm {
 		animation: octocat-wave 560ms ease-in-out;
 	}
+}
+
+/*
+ * Helpers
+ */
+
+.hidden {
+    display: none;
+}
+
+.icon {
+    font-family: material-icons;
 }
