@@ -271,7 +271,6 @@ nav a:hover {
     align-items: center;
     display: flex;
     flex-wrap: wrap;
-    vertical-align: middle;
 }
 
 .story-date {
@@ -320,7 +319,7 @@ nav a:hover {
 }
 
 .directory-child {
-    align-items: middle;
+    align-items: center;
     display: flex;
 }
 
