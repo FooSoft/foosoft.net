@@ -85,6 +85,10 @@
                 {
                     "version": "21.8.31.1",
                     "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan_testing-21.8.31.1-an+fx.xpi"
+                },
+                {
+                    "version": "21.9.30.0",
+                    "update_link": "https://foosoft.net/projects/yomichan/dl/yomichan_testing-21.9.30.0-an+fx.xpi"
                 }
             ]
         }
