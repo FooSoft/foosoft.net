@@ -118,7 +118,7 @@ td {
 
 pre, code, kbd {
     font-family: monospace;
-    font-size: 0.9rem;
+    font-size: 1rem;
 }
 
 pre {
@@ -256,7 +256,6 @@ nav a:hover {
 
 .story-date {
     align-items: center;
-    color: #657b83;
     display: flex;
     margin-right: 0.5rem;
 }
@@ -358,4 +357,8 @@ nav a:hover {
 
 .icon {
     font-family: material-icons;
+}
+
+.title {
+    text-transform: capitalize;
 }
