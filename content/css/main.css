@@ -3,11 +3,6 @@
  */
 
 @font-face {
-    font-family: libre-barcode;
-    src: url(/fonts/LibreBarcode128Text-Regular.ttf);
-}
-
-@font-face {
     font-family: material-icons;
     src: url(/fonts/MaterialIcons-Regular.ttf);
 }
@@ -199,26 +194,8 @@ nav a:hover {
 }
 
 #navbar-brand {
-    align-items: center;
-    display: flex;
     flex-grow: 1;
-}
-
-#navbar-logo img {
-    border-radius: 50%;
-    border: 2px #eee8d5 solid;
-    height: 2.5rem;
-    margin-right: 0.5rem;
-    width: 2.5rem;
-}
-
-#navbar-title {
-    color: #eee8d5;
-    font-family: libre-barcode;
-    font-size: 2.5rem;
-    height: 2.5rem;
-    margin-right: 0.5rem;
-    white-space: nowrap;
+    height: 4rem;
 }
 
 #navbar-links a {
