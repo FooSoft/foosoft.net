@@ -200,7 +200,7 @@ nav a:hover {
 
 #navbar-brand {
     flex-grow: 1;
-    height: 3.5rem;
+    height: 3rem;
 }
 
 #navbar-links a {
