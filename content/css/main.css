@@ -47,10 +47,15 @@ section a:hover {
 
 section img {
     border-radius: 0.25rem;
+    margin: 0.25rem 0rem 0rem 0rem;
 }
 
 section a img {
     border: 1px #2aa198 solid;
+}
+
+section li {
+    margin: 0.1rem 0rem 0rem 0rem;
 }
 
 /*
