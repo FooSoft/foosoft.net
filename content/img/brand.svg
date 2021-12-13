@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="378.07993"
-   height="70"
-   viewBox="0 0 100.03364 18.520834"
+   width="363.07993"
+   height="55"
+   viewBox="0 0 96.06489 14.552084"
    version="1.1"
    id="svg5"
    sodipodi:docname="brand.svg"
@@ -24,9 +24,9 @@
      inkscape:pagecheckerboard="false"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="5.9346461"
-     inkscape:cx="24.095792"
-     inkscape:cy="25.022554"
+     inkscape:zoom="2.0982143"
+     inkscape:cx="8.1021278"
+     inkscape:cy="15.012766"
      inkscape:window-width="2560"
      inkscape:window-height="1386"
      inkscape:window-x="0"
@@ -66,8 +66,8 @@
        type="xygrid"
        id="grid24986"
        dotted="false"
-       originx="-5.2916646"
-       originy="-5.2916665" />
+       originx="-9.260416"
+       originy="-7.9375004" />
   </sodipodi:namedview>
   <defs
      id="defs2">
@@ -94,7 +94,7 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-2.6458325,-2.6458331)">
+     transform="translate(-6.6145844,-5.2916665)">
     <g
        aria-label="FooSoft Productions"
        id="text4215"
@@ -178,7 +178,7 @@
     </g>
     <g
        id="g10214"
-       transform="translate(1.3229164,1.322916)">
+       transform="matrix(0.78571422,0,0,0.78571426,5.5751504,4.2522317)">
       <image
          width="30.232401"
          height="30.232401"
