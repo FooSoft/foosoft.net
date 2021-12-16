@@ -1,5 +1,6 @@
 +++
 Area = "tags"
 Layout = "tags"
-Title = "Tags"
 +++
+
+# Tags

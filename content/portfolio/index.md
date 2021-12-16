@@ -1,8 +1,9 @@
 +++
 Area = "portfolio"
 Layout = "portfolio"
-Title = "Portfolio"
 +++
+
+# Portfolio
 
 I graduated from the [University of Washington](http://www.bothell.washington.edu/) with a bachelor's degree in
 [Computing Software Systems](http://www.bothell.washington.edu/CSS/) and have been actively [building my

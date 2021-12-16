@@ -11,6 +11,8 @@
         <title>FooSoft Productions - Tagged "{{.Meta.TagState.CurrentTag.RawName}}"</title>
         {{else if eq .Meta.Layout "index"}}
         <title>FooSoft Productions - Index of /{{.Dir}}</title>
+        {{else}}
+        <title>FooSoft Productions</title>
         {{end}}
     </head>
     <body>

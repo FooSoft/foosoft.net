@@ -1,8 +1,6 @@
 {{define "page"}}
 {{template "header" .}}
 
-<h1>{{.Meta.Title}}</h1>
-{{template "tag-list" .}}
 {{.Meta.Content}}
 
 {{template "footer" .}}
@@ -36,7 +34,8 @@
 {{define "tags"}}
 {{template "header" .}}
 
-<h1>Tags</h1>
+{{.Meta.Content}}
+
 <ul>
     {{range .Meta.TagState.TagsByCount}}
     <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
@@ -80,17 +79,16 @@
 {{define "posts"}}
 {{template "header" .}}
 
-<h1>{{.Meta.Title}}</h1>
 {{.Meta.Content}}
 {{template "story-list" .Meta.Groups.Posts}}
 
 {{template "footer" .}}
 {{end}}
 
+
 {{define "portfolio"}}
 {{template "header" .}}
 
-<h1>{{.Meta.Title}}</h1>
 {{.Meta.Content}}
 {{template "story-list" .Meta.Groups.Portfolio}}
 
@@ -101,7 +99,6 @@
 {{define "projects"}}
 {{template "header" .}}
 
-<h1>{{.Meta.Title}}</h1>
 {{.Meta.Content}}
 <h2>Active</h2>
 <p>These projects are ready to be used, but are still under active development.</p>

@@ -1,11 +1,12 @@
 +++
 Area = "posts"
-Title = "Installing Diablo II on Linux"
 Layout = "page"
 Collection = "Posts"
 Tags = ["diablo", "games", "guide"]
 Date = 2018-04-28
 +++
+
+# Installing Diablo II on Linux
 
 Originally released in 2000, Diablo II can be a hassle to get up and running on any modern operating system. The setup
 process is even more involved if you wish to make the game look its best via the

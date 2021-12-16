@@ -1,63 +1,63 @@
 [submodule "content/projects/anki-connect/anki-connect"]
-	path = content/projects/anki-connect/git
+	path = content/projects/anki-connect
 	url = https://github.com/FooSoft/anki-connect
 [submodule "content/projects/goldsmith/git"]
-	path = content/projects/goldsmith/git
+	path = content/projects/goldsmith
 	url = https://github.com/FooSoft/goldsmith
 [submodule "content/projects/mangle/git"]
-	path = content/projects/mangle/git
+	path = content/projects/mangle
 	url = https://github.com/FooSoft/mangle
 [submodule "content/projects/metacall/git"]
-	path = content/projects/metacall/git
+	path = content/projects/metacall
 	url = https://github.com/FooSoft/metacall
 [submodule "content/projects/scrawl/git"]
-	path = content/projects/scrawl/git
+	path = content/projects/scrawl
 	url = https://github.com/FooSoft/scrawl
 [submodule "content/projects/vim-argwrap/git"]
-	path = content/projects/vim-argwrap/git
+	path = content/projects/vim-argwrap
 	url = https://github.com/FooSoft/vim-argwrap
 [submodule "content/projects/yomichan-import/git"]
-	path = content/projects/yomichan-import/git
+	path = content/projects/yomichan-import
 	url = https://github.com/FooSoft/yomichan-import
 [submodule "content/projects/hlm2-wad-extract/git"]
-	path = content/projects/hlm2-wad-extract/git
+	path = content/projects/hlm2-wad-extract
 	url = https://github.com/FooSoft/hlm2-wad-extract
 [submodule "content/projects/jmdict/git"]
-	path = content/projects/jmdict/git
+	path = content/projects/jmdict
 	url = https://github.com/FooSoft/jmdict
 [submodule "content/projects/md2vim/git"]
-	path = content/projects/md2vim/git
+	path = content/projects/md2vim
 	url = https://github.com/FooSoft/md2vim
 [submodule "content/projects/moonfall/git"]
-	path = content/projects/moonfall/git
+	path = content/projects/moonfall
 	url = https://github.com/FooSoft/moonfall
 [submodule "content/projects/tetrys/git"]
-	path = content/projects/tetrys/git
+	path = content/projects/tetrys
 	url = https://github.com/FooSoft/tetrys
 [submodule "content/projects/yomichan/git"]
-	path = content/projects/yomichan/git
+	path = content/projects/yomichan
 	url = https://github.com/FooSoft/yomichan
 [submodule "content/projects/zero-epwing/git"]
-	path = content/projects/zero-epwing/git
+	path = content/projects/zero-epwing
 	url = https://github.com/FooSoft/zero-epwing
 [submodule "content/projects/homemaker/git"]
-	path = content/projects/homemaker/git
+	path = content/projects/homemaker
 	url = https://github.com/FooSoft/homemaker
 [submodule "content/projects/lazarus/git"]
-	path = content/projects/lazarus/git
+	path = content/projects/lazarus
 	url = https://github.com/FooSoft/lazarus
 [submodule "content/projects/meganekko/git"]
-	path = content/projects/meganekko/git
+	path = content/projects/meganekko
 	url = https://github.com/FooSoft/meganekko
 [submodule "content/projects/restaurant-search/git"]
-	path = content/projects/restaurant-search/git
+	path = content/projects/restaurant-search
 	url = https://github.com/FooSoft/restaurant-search
 [submodule "content/projects/vfs/git"]
-	path = content/projects/vfs/git
+	path = content/projects/vfs
 	url = https://github.com/FooSoft/vfs
 [submodule "content/projects/yomichan-anki/git"]
-	path = content/projects/yomichan-anki/git
+	path = content/projects/yomichan-anki
 	url = https://github.com/FooSoft/yomichan-anki
 [submodule "content/projects/ankijoy/git"]
-	path = content/projects/ankijoy/git
+	path = content/projects/ankijoy
 	url = https://github.com/FooSoft/ankijoy

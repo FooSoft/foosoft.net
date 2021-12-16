@@ -2,10 +2,11 @@
 Area = "projects"
 Layout = "page"
 Tags = ["ascii art", "btac", "cpp"]
-Title = "Bitmap to ASCII Converter"
 Description = "Colored ASCII art generator that I wrote a really long time ago."
 Collection = "ProjectsComplete"
 +++
+
+# Bitmap to ASCII Converter
 
 Bitmap to ASCII Converter (abbreviated as BTAC) was an experimental [ASCII Art](http://en.wikipedia.org/wiki/ASCII_art)
 generator, and was written for pretty much no good reason at all. Although the conversion algorithm was very

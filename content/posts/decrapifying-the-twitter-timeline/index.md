@@ -1,11 +1,12 @@
 +++
 Area = "posts"
-Title = "Decrapifying the Twitter Timeline"
 Layout = "page"
 Collection = "Posts"
 Tags = ["twitter", "guide"]
 Date = 2018-07-22
 +++
+
+# Decrapifying the Twitter Timeline
 
 If you have been using [Twitter](https://twitter.com) as of recently that other people's "likes" are now showing up in
 your timeline. To make matters even worse, you will get notifications about these "likes" even for people who you have
@@ -16,11 +17,9 @@ extension.
 1.  Open the uBlock settings page.
 2.  Select the "My filters" tab.
 3.  Add the following filters:
-
     ```
     twitter.com##.tweet[data-component-context="suggest_activity_tweet"]
     twitter.com##.tweet[data-component-context="suggest_recycled_tweet_inline"]
     twitter.com##.tweet[data-component-context="suggest_pyle_tweet"]
     ```
-
 4.  Enjoy a timeline with less noise!

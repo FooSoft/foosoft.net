@@ -1,8 +1,9 @@
 +++
 Area = "projects"
 Layout = "projects"
-Title = "Projects"
 +++
+
+# Projects
 
 I work on various personal projects during my free time. Most of these programs were developed in response to specific
 needs; however some were written for fun alone. Although I primarily use and develop for Linux, I strive for

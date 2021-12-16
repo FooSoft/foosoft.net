@@ -50,6 +50,10 @@ section img {
     margin: 0.25rem 0rem 0rem 0rem;
 }
 
+section img[src$=".svg"] {
+    background-color: #93a1a1;
+}
+
 section a img {
     border: 1px #2aa198 solid;
 }
@@ -118,7 +122,7 @@ td {
 
 pre, code, kbd {
     font-family: monospace;
-    font-size: 1rem;
+    font-size: 0.9rem;
 }
 
 pre {

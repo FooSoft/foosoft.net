@@ -5,8 +5,9 @@ Date = 2005-04-25
 Layout = "page"
 Summary = "Building tools and writing gameplay code for several Nintendo DS games."
 Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
-Title = "Amaze Entertainment"
 +++
+
+# Amaze Entertainment
 
 While at [Amaze](http://en.wikipedia.org/wiki/Amaze_Entertainment), I worked on small teams of two to three programmers
 to develop six [Nintendo DS](https://en.wikipedia.org/wiki/Nintendo_DS) titles including several well-known Disney

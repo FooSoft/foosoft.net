@@ -2,10 +2,11 @@
 Area = "posts"
 Layout = "page"
 Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
-Title = "Kanji Frequency in Wikipedia and Novels"
 Collection = "Posts"
 Date = 2010-02-20
 +++
+
+# Kanji Frequency in Wikipedia and Novels
 
 I love learning new Kanji, probably too much in fact. Once I finished [Remembering The
 Kanji](http://en.wikipedia.org/wiki/Remembering_the_Kanji) Volume 1 & 3 I couldn't just quit! I had to find more
