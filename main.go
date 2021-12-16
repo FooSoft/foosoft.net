@@ -149,13 +149,20 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		"**/*.tar.gz",
 		"**/*.ttf",
 		"**/*.zip",
+		"**/.htaccess",
+	}
+
+	forbiddenPaths := []string{
+		"**/.git/**",
+		"**/build/**",
+		"**/builds/**",
 	}
 
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
 		FilterPush(wildcard.New(allowedPaths...)).
-		FilterPush(operator.Not(wildcard.New("**/.git/**"))).
+		FilterPush(operator.Not(wildcard.New(forbiddenPaths...))).
 		Chain(new(renamer)).
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
