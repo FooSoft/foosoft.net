@@ -176,7 +176,7 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
 		Chain(layout.New()).
 		Chain(document.New(tagBuilder)).
-		Chain(thumbnail.New()).
+		Chain(thumbnail.New().Style(thumbnail.Crop)).
 		FilterPush(condition.New(b.dev)).
 		Chain(livejs.New()).
 		FilterPop().
