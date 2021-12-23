@@ -38,11 +38,6 @@ section {
 
 section a {
     color: #2aa198;
-    text-decoration: none;
-}
-
-section a:hover {
-    text-decoration: underline;
 }
 
 section img {
@@ -172,13 +167,13 @@ kbd {
     color: #93a1a1;
     line-height: 1.5rem;
     padding: 0 0.5rem;
+    text-decoration: none;
     white-space: nowrap;
 }
 
 .tag:hover {
     background-color: #586e75;
     color: #eee8d5;
-    text-decoration: none;
 }
 
 /*
