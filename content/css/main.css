@@ -33,7 +33,9 @@ img, iframe {
  */
 
 section {
-    margin: 1rem 1.5rem;
+    margin: 1rem auto;
+    max-width: 64rem;
+    padding: 0rem 1.5rem;
 }
 
 section a {
