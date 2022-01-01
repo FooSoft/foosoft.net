@@ -4,6 +4,7 @@ Layout = "page"
 Collection = "Posts"
 Tags = ["diablo", "games", "guide"]
 Date = 2018-04-28
+Summary = "Installing Diablo II with the GLIDE3-to-OpenGL-Wrapper and PlugY on Linux using the original disk ISOs."
 +++
 
 # Installing Diablo II on Linux
@@ -29,6 +30,7 @@ process is even more involved if you wish to make the game look its best via the
 8.  Mount the expansion disk image, and install Diablo II Lord of Destruction: \
     ![](./img/d2lod-install.png)
 9.  Copy over `d2xvideo.mpq` and `d2xmusic.mpq` from the expansion CD-ROM to your game install directory.
+10. Update to the latest version of the game (1.14d at the time of this writing).
 
 ## Install GLIDE3-to-OpenGL-Wrapper
 

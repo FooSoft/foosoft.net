@@ -4,13 +4,14 @@ Layout = "page"
 Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
 Collection = "Posts"
 Date = 2010-02-20
+Summary = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
 +++
 
 # Kanji Frequency in Wikipedia and Novels
 
-I love learning new Kanji, probably too much in fact. Once I finished [Remembering The
+I love learning new kanji, probably too much in fact. Once I finished [Remembering The
 Kanji](http://en.wikipedia.org/wiki/Remembering_the_Kanji) Volume 1 & 3 I couldn't just quit! I had to find more
-characters to study! After memorizing another meager 25 or so Kanji to catch up to the proposed revision of the 常用漢字
+characters to study! After memorizing another meager 25 or so kanji to catch up to the proposed revision of the 常用漢字
 standard, I tried to find good frequency lists on the internet but none were very extensive and had relatively limited
 sample sizes.
 
