@@ -14,11 +14,12 @@ fictitious corporation. It is a combination of "Foo", a common [placeholder vari
 name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (think some faceless tech giant). Despite
 not being a real corporation, it continues to be a personal brand that I use for many of my projects.
 
-Questions about my projects should be directed to the corresponding [GitHub page](https://github.com/FooSoft/) as
-issues. For everything else, feel free to reach out via email at alex<span class="hidden">_remove_</span>@<span
-class="hidden">_remove_</span>foosoft.net and I will respond when I am able. *Please do not ask for software support via
-email*. Replies over email are not discoverable by other users, leading to the same questions being asked numerous
-times. As much as I would like to help everyone individually, this approach simply does not scale.
+Feel free to ask about anything on this site on the [FooSoft Productions Discord
+Server](https://discord.com/channels/927001093559435314), or just stop by to say hello! You can also reach out to me via
+email at alex<span class="hidden">_remove_</span>@<span class="hidden">_remove_</span>foosoft.net for when direct
+communication is required. *Please do not ask for software support via email, I will not be able to help you*. Replies
+over email are not discoverable by other users, leading to the same questions being asked numerous times. I would love
+to help everyone individually, but email simply does not scale.
 
 ![Alex](img/alex.png)
 
