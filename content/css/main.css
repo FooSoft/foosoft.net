@@ -11,6 +11,10 @@
  * Base
  */
 
+html, body {
+    height: 100%;
+}
+
 body {
     background-color: #002b36;
     color: #93a1a1;
@@ -20,7 +24,7 @@ body {
 
 hr {
     border: 0px;
-    border-top: 0.1rem #073642 solid;
+    border-top: 0.2rem #073642 solid;
 }
 
 img, iframe {
@@ -61,6 +65,19 @@ section a img {
 
 section li {
     margin: 0.1rem 0rem 0rem 0rem;
+}
+
+/*
+ * Footer
+ */
+
+footer {
+    color: #657b83;
+    margin: 1rem auto;
+    max-width: 64rem;
+    position: sticky;
+    text-align: right;
+    top: 100vh;
 }
 
 /*
