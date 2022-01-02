@@ -42,6 +42,10 @@ section a {
     color: #2aa198;
 }
 
+section em {
+    font-family: serif;
+}
+
 section img {
     border-radius: 0.25rem;
     margin: 0.25rem 0rem 0rem 0rem;
@@ -124,10 +128,6 @@ pre, code, kbd {
 
 pre {
     overflow: auto;
-}
-
-code:not(pre > code) {
-    color: #657b83;
 }
 
 kbd {
