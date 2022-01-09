@@ -55,7 +55,7 @@ type builder struct {
 	dev bool
 }
 
-func (b *builder) Build(contentDir, buildDir, cacheDir string) {
+func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	startTime := time.Now()
 	log.Print("building site...")
 
@@ -89,14 +89,14 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	collectionComparer := func(i, j *goldsmith.File) bool {
-		if iData, iOk := i.Meta["Date"]; iOk {
-			if jData, jOk := j.Meta["Date"]; jOk {
+		if iData, iOk := i.Prop("Date"); iOk {
+			if jData, jOk := j.Prop("Date"); jOk {
 				return iData.(time.Time).UnixNano() > jData.(time.Time).UnixNano()
 			}
 		}
 
-		if iData, iOk := i.Meta["Title"]; iOk {
-			if jData, jOk := j.Meta["Title"]; jOk {
+		if iData, iOk := i.Prop("Title"); iOk {
+			if jData, jOk := j.Prop("Title"); jOk {
 				return strings.Compare(iData.(string), jData.(string)) < 0
 			}
 		}
@@ -105,15 +105,15 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	titleBuilder := func(file *goldsmith.File, doc *goquery.Document) error {
-		if _, ok := file.Meta["Title"]; !ok {
-			file.Meta["Title"] = doc.Find("h1").First().Text()
+		if _, ok := file.Prop("Title"); !ok {
+			file.SetProp("Title", doc.Find("h1").First().Text())
 		}
 
 		return nil
 	}
 
 	tagBuilder := func(file *goldsmith.File, doc *goquery.Document) error {
-		tagStateTemp, ok := file.Meta["TagState"]
+		tagStateTemp, ok := file.Prop("TagState")
 		if !ok {
 			return nil
 		}
@@ -177,10 +177,10 @@ func (b *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(layout.New()).
 		Chain(document.New(tagBuilder)).
 		Chain(thumbnail.New().Style(thumbnail.Crop)).
-		FilterPush(condition.New(b.dev)).
+		FilterPush(condition.New(self.dev)).
 		Chain(livejs.New()).
 		FilterPop().
-		FilterPush(condition.New(!b.dev)).
+		FilterPush(condition.New(!self.dev)).
 		Chain(minify.New()).
 		FilterPop().
 		End(buildDir)

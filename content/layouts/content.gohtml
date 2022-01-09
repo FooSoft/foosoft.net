@@ -1,7 +1,7 @@
 {{define "page"}}
 {{template "header" .}}
 
-{{.Meta.Content}}
+{{.Props.Content}}
 
 {{template "footer" .}}
 {{end}}
@@ -10,8 +10,8 @@
 {{define "forward"}}
 {{template "header" .}}
 
-<h1>{{.Meta.Title}}</h1>
-<p>The requested file has been moved to a <a href="{{.Meta.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
+<h1>{{.Props.Title}}</h1>
+<p>The requested file has been moved to a <a href="{{.Props.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
 
 {{template "footer" .}}
 {{end}}
@@ -20,10 +20,10 @@
 {{define "tag"}}
 {{template "header" .}}
 
-<h1>Tagged &ldquo;{{.Meta.TagState.CurrentTag.RawName}}&rdquo;</h1>
+<h1>Tagged &ldquo;{{.Props.TagState.CurrentTag.RawName}}&rdquo;</h1>
 <ul>
-    {{range .Meta.TagState.CurrentTag.TaggedFiles}}
-    <li><a href="/{{.Dir}}">{{.Meta.Title}}</a>{{if .Meta.Area}} (<span class="title">{{.Meta.Area}}</span>{{end}})</li>
+    {{range .Props.TagState.CurrentTag.TaggedFiles}}
+    <li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Area}} (<span class="title">{{.Props.Area}}</span>{{end}})</li>
     {{end}}
 </ul>
 
@@ -34,10 +34,10 @@
 {{define "tags"}}
 {{template "header" .}}
 
-{{.Meta.Content}}
+{{.Props.Content}}
 
 <ul>
-    {{range .Meta.TagState.TagsByCount}}
+    {{range .Props.TagState.TagsByCount}}
     <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
     {{end}}
 </ul>
@@ -58,7 +58,7 @@
         </tr>
     </thead>
     <tbody>
-        {{range .Meta.Files}}
+        {{range .Props.Files}}
         <tr>
             {{if .IsDir}}
             <td class="directory-child"><span class="icon">&#xe2c7;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></td>
@@ -79,8 +79,8 @@
 {{define "posts"}}
 {{template "header" .}}
 
-{{.Meta.Content}}
-{{template "story-list" .Meta.Groups.Posts}}
+{{.Props.Content}}
+{{template "story-list" .Props.Groups.Posts}}
 
 {{template "footer" .}}
 {{end}}
@@ -89,8 +89,8 @@
 {{define "portfolio"}}
 {{template "header" .}}
 
-{{.Meta.Content}}
-{{template "story-list" .Meta.Groups.Portfolio}}
+{{.Props.Content}}
+{{template "story-list" .Props.Groups.Portfolio}}
 
 {{template "footer" .}}
 {{end}}
@@ -99,16 +99,16 @@
 {{define "projects"}}
 {{template "header" .}}
 
-{{.Meta.Content}}
+{{.Props.Content}}
 <h2>Active</h2>
 <p>These projects are ready to be used, but are still under active development.</p>
-{{template "description-list" .Meta.Groups.ProjectsActive}}
+{{template "description-list" .Props.Groups.ProjectsActive}}
 <h2>Complete</h2>
 <p>These projects have either met or exceeded the goals I had envisioned for them.</p>
-{{template "description-list" .Meta.Groups.ProjectsComplete}}
+{{template "description-list" .Props.Groups.ProjectsComplete}}
 <h2>Abandoned</h2>
 <p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
-{{template "description-list" .Meta.Groups.ProjectsAbandoned}}
+{{template "description-list" .Props.Groups.ProjectsAbandoned}}
 
 {{template "footer" .}}
 {{end}}

@@ -5,11 +5,11 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="/css/main.css">
-        {{if .Meta.Title}}
-        <title>FooSoft Productions - {{.Meta.Title}}</title>
-        {{else if eq .Meta.Layout "tag"}}
-        <title>FooSoft Productions - Tagged "{{.Meta.TagState.CurrentTag.RawName}}"</title>
-        {{else if eq .Meta.Layout "index"}}
+        {{if .Props.Title}}
+        <title>FooSoft Productions - {{.Props.Title}}</title>
+        {{else if eq .Props.Layout "tag"}}
+        <title>FooSoft Productions - Tagged "{{.Props.TagState.CurrentTag.RawName}}"</title>
+        {{else if eq .Props.Layout "index"}}
         <title>FooSoft Productions - Index of /{{.Dir}}</title>
         {{else}}
         <title>FooSoft Productions</title>
@@ -36,7 +36,7 @@
         <a href="/"><img src="/img/brand.svg" alt="FooSoft Productions"></a>
     </div>
     <div id="navbar-links">
-        {{$area := .Meta.Area}}
+        {{$area := .Props.Area}}
         <a href="/" class="{{if $area}}{{if eq $area "readme"}}active{{end}}{{end}}">Readme</a>
         <a href="/posts" class="{{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}">Posts</a>
         <a href="/projects" class="{{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}">Projects</a>
@@ -47,8 +47,8 @@
 
 
 {{define "github"}}
-{{if .Meta.GitHub}}
-<a href="https://github.com/FooSoft/{{.Meta.GitHub}}" class="github-corner" aria-label="View source on GitHub">
+{{if .Props.GitHub}}
+<a href="https://github.com/FooSoft/{{.Props.GitHub}}" class="github-corner" aria-label="View source on GitHub">
     <svg width="80" height="80" viewBox="0 0 250 250" aria-hidden="true">
         <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>
         <path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path>
@@ -60,9 +60,9 @@
 
 
 {{define "tag-list"}}
-{{if .Meta.TagState.CurrentTags}}
+{{if .Props.TagState.CurrentTags}}
 <div>
-    {{range .Meta.TagState.CurrentTags}}
+    {{range .Props.TagState.CurrentTags}}
     <a class="tag" href="/{{.IndexFile.Dir}}">{{.RawName}}</a>
     {{end}}
 </div>
@@ -71,7 +71,7 @@
 
 
 {{define "description-list-item"}}
-<li><a href="/{{.Dir}}">{{.Meta.Title}}</a>{{if .Meta.Description}}: {{.Meta.Description}}{{end}}</li>
+<li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Description}}: {{.Props.Description}}{{end}}</li>
 {{end}}
 
 
@@ -82,18 +82,18 @@
 
 {{define "story-list-item"}}
 <div class="story">
-    <h2><a href="/{{.Dir}}">{{.Meta.Title}}</a></h2>
+    <h2><a href="/{{.Dir}}">{{.Props.Title}}</a></h2>
     <div class="story-meta">
-        {{if .Meta.Date}}
+        {{if .Props.Date}}
         <div class="story-date">
             <div class="story-icon icon">&#xe8b5;</div>
-            {{.Meta.Date.Format "2006-01-02"}}
+            {{.Props.Date.Format "2006-01-02"}}
         </div>
         {{end}}
         {{template "tag-list" .}}
     </div>
-    {{if .Meta.Summary}}
-    <p>{{.Meta.Summary}}</p>
+    {{if .Props.Summary}}
+    <p>{{.Props.Summary}}</p>
     {{end}}
 </div>
 {{end}}
