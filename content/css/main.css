@@ -84,6 +84,7 @@ section li {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: roboto-slab, serif;
+    font-weight: normal;
     margin: 0;
 }
 
