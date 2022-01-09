@@ -138,7 +138,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"**/*.css",
 		"**/*.gif",
 		"**/*.gohtml",
-		"**/*.html",
 		"**/*.jpeg",
 		"**/*.jpg",
 		"**/*.js",
