@@ -3,6 +3,21 @@
  */
 
 @font-face {
+    font-family: roboto;
+    src: url(/fonts/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family: roboto-mono;
+    src: url(/fonts/RobotoMono-Regular.ttf);
+}
+
+@font-face {
+    font-family: roboto-slab;
+    src: url(/fonts/RobotoSlab-Regular.ttf);
+}
+
+@font-face {
     font-family: material-icons;
     src: url(/fonts/MaterialIcons-Regular.ttf);
 }
@@ -18,7 +33,7 @@ html, body {
 body {
     background-color: #002b36;
     color: #93a1a1;
-    font-family: sans-serif;
+    font-family: roboto, sans-serif;
     margin: 0;
 }
 
@@ -68,7 +83,7 @@ section li {
  */
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: serif;
+    font-family: roboto-slab, serif;
     margin: 0;
 }
 
@@ -122,7 +137,7 @@ td {
  */
 
 pre, code, kbd {
-    font-family: monospace;
+    font-family: roboto-mono, monospace;
     font-size: 1rem;
 }
 
