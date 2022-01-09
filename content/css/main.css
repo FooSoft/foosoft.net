@@ -64,19 +64,6 @@ section li {
 }
 
 /*
- * Footer
- */
-
-footer {
-    color: #657b83;
-    margin: 1rem auto;
-    max-width: 64rem;
-    position: sticky;
-    text-align: right;
-    top: 100vh;
-}
-
-/*
  * Headings
  */
 
