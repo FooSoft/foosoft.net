@@ -237,30 +237,24 @@ nav a:hover {
  * Story
  */
 
-.story {
-    border-left: 0.2rem #073642 solid;
-    margin-bottom: 1rem;
-    padding: 0.5rem;
-}
-
-.story p {
-    margin: 0.5rem 0rem 0rem 0rem;
-}
-
-.story-meta {
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
+.story-list {
+    display: grid;
+    grid-gap: 1rem;
+    grid-template-columns: auto 1fr;
 }
 
 .story-date {
-    align-items: center;
-    display: flex;
-    margin-right: 0.5rem;
+    align-self: center;
+    justify-self: end;
 }
 
-.story-icon {
-    margin-right: 0.1rem;
+.story-summary {
+    border-left: 0.2rem #073642 solid;
+    padding-left: 1rem;
+}
+
+.story-summary p {
+    margin: 0.5rem 0 0.5rem 0;
 }
 
 /*

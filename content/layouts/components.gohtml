@@ -81,20 +81,13 @@
 
 
 {{define "story-list-item"}}
-<div class="story">
+<div class="story-date">
+    {{.Props.Date.Format "Jan 2, 2006"}}
+</div>
+<div class="story-summary">
     <h2><a href="/{{.Dir}}">{{.Props.Title}}</a></h2>
-    <div class="story-meta">
-        {{if .Props.Date}}
-        <div class="story-date">
-            <div class="story-icon icon">&#xe8b5;</div>
-            {{.Props.Date.Format "2006-01-02"}}
-        </div>
-        {{end}}
-        {{template "tag-list" .}}
-    </div>
-    {{if .Props.Summary}}
+    {{template "tag-list" .}}
     <p>{{.Props.Summary}}</p>
-    {{end}}
 </div>
 {{end}}
 
