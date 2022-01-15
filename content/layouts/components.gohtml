@@ -61,7 +61,7 @@
 
 {{define "tag-list"}}
 {{if .Props.TagState.CurrentTags}}
-<div>
+<div class="tag-list">
     {{range .Props.TagState.CurrentTags}}
     <a class="tag" href="/{{.IndexFile.Dir}}">{{.RawName}}</a>
     {{end}}
