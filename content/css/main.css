@@ -61,6 +61,10 @@ section a {
     color: #2aa198;
 }
 
+section a:hover {
+    color: #32c1b6;
+}
+
 section img {
     border-radius: 0.25rem;
     margin: 0.25rem 0rem 0rem 0rem;
@@ -72,6 +76,10 @@ section img[src$=".svg"] {
 
 section a img {
     border: 1px #2aa198 solid;
+}
+
+section a img:hover {
+    border: 1px #32c1b6 solid;
 }
 
 section li {
@@ -193,6 +201,11 @@ kbd {
     white-space: nowrap;
 }
 
+.tag:hover {
+    background-color: #08414f;
+    color: #b0c1c1;
+}
+
 /*
  * Navbar
  */
@@ -212,6 +225,10 @@ nav a {
 
 nav a.active {
     color: #eee8d5;
+}
+
+nav a:not(.active):hover {
+    color: #b0c1c1;
 }
 
 #navbar-brand {
@@ -301,7 +318,7 @@ nav a.active {
 }
 
 .github-corner:hover {
-    color: #eee8d5;
+    color: #b0c1c1;
 }
 
 .github-corner:hover .octo-arm {
