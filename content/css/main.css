@@ -189,11 +189,6 @@ kbd {
     white-space: nowrap;
 }
 
-.tag:hover {
-    background-color: #586e75;
-    color: #eee8d5;
-}
-
 /*
  * Navbar
  */
@@ -211,7 +206,7 @@ nav a {
     text-decoration: none;
 }
 
-nav a:hover {
+nav a.active {
     color: #eee8d5;
 }
 
@@ -227,10 +222,6 @@ nav a:hover {
 
 #navbar-links a:not(:first-child) {
     margin-left: 0.5rem;
-}
-
-#navbar-links a.active {
-    color: #fdf6e3;
 }
 
 /*
