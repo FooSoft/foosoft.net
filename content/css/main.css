@@ -26,20 +26,11 @@
  * Base
  */
 
-html, body {
-    height: 100%;
-}
-
 body {
     background-color: #002b36;
     color: #93a1a1;
     font-family: roboto, sans-serif;
     margin: 0;
-}
-
-hr {
-    border: 0px;
-    border-top: 0.2rem #073642 solid;
 }
 
 img, iframe {
@@ -54,7 +45,6 @@ img, iframe {
 section {
     margin: 1rem auto;
     max-width: 64rem;
-    padding: 0rem 1.5rem;
 }
 
 section a {
@@ -75,15 +65,15 @@ section img[src$=".svg"] {
 }
 
 section a img {
-    border: 1px #2aa198 solid;
+    border: 0.1rem #2aa198 solid;
 }
 
 section a img:hover {
-    border: 1px #32c1b6 solid;
+    border: 0.1rem #32c1b6 solid;
 }
 
 section li {
-    margin: 0.1rem 0rem 0rem 0rem;
+    margin: 0.1rem 0 0 0;
 }
 
 /*
@@ -121,7 +111,7 @@ h5, h6 {
  */
 
 table {
-    margin: 1rem 0rem;
+    margin: 1rem 0;
 }
 
 table, th, td {
@@ -138,7 +128,7 @@ th {
 }
 
 td {
-    border-top: 1px #073642 solid;
+    border-top: 0.1rem #073642 solid;
 }
 
 /*
@@ -156,7 +146,7 @@ pre {
 
 kbd {
     border-radius: 0.25rem;
-    border: 1px #93a1a1 solid;
+    border: 0.1rem #93a1a1 solid;
     font-size: 0.75rem;
     padding: 0 0.25rem;
 }
@@ -195,7 +185,6 @@ kbd {
     background-color: #073642;
     border-radius: 0.25rem;
     color: #93a1a1;
-    line-height: 1.5rem;
     padding: 0 0.5rem;
     text-decoration: none;
     white-space: nowrap;
@@ -283,7 +272,7 @@ nav a:not(.active):hover {
 #lightbox img {
     background-color: #000000;
     border-radius: 0.25rem;
-    border: 1px #586e75 solid;
+    border: 0.1rem #586e75 solid;
     left: 50%;
     max-height: 90%;
     max-width: 90%;
