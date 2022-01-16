@@ -34,7 +34,6 @@ body {
 }
 
 img, iframe {
-    max-height: 100%;
     max-width: 100%;
 }
 
@@ -186,6 +185,7 @@ kbd {
     background-color: #073642;
     border-radius: 0.25rem;
     color: #93a1a1;
+    line-height: 1.5rem;
     padding: 0 0.5rem;
     text-decoration: none;
     white-space: nowrap;
