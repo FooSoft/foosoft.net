@@ -204,7 +204,6 @@ nav {
     align-items: center;
     background-color: #073642;
     display: flex;
-    flex-wrap: wrap;
     padding: 1rem 1.5rem;
 }
 
@@ -228,11 +227,22 @@ nav a:not(.active):hover {
 
 #navbar-links a {
     display: inline-block;
-    line-height: 1.5rem;
+    margin-left: 0.5rem;
 }
 
-#navbar-links a:not(:first-child) {
-    margin-left: 0.5rem;
+@media (max-width: 768px) {
+    nav {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin-top: 0.75rem;
+    }
+
+    #navbar-links {
+        margin-left: 3.5rem;
+    }
 }
 
 /*
