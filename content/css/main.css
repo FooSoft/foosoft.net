@@ -255,6 +255,10 @@ nav {
     padding-left: 1rem;
 }
 
+.story-summary p {
+    margin: 0.5rem 0 0 0;
+}
+
 /*
  * Lightbox
  */
