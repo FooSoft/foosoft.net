@@ -124,9 +124,9 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		}
 
 		var builder strings.Builder
-		builder.WriteString("<div>")
+		builder.WriteString("<div class=\"tag-list\">")
 		for _, tag := range tagState.CurrentTags {
-			builder.WriteString(fmt.Sprintf("<a class=\"tag\" href=\"/%s\">%s</a>&nbsp;", tag.IndexFile.Dir(), tag.RawName))
+			builder.WriteString(fmt.Sprintf("<a class=\"tag\" href=\"/%s\">%s</a> ", tag.IndexFile.Dir(), tag.RawName))
 		}
 		builder.WriteString("</div>")
 

@@ -57,7 +57,7 @@ section a:hover {
 
 section img {
     border-radius: 0.25rem;
-    margin: 0.25rem 0rem 0rem 0rem;
+    margin: 0.25rem 0;
 }
 
 section img[src$=".svg"] {
@@ -73,8 +73,9 @@ section a img:hover {
 }
 
 section li {
-    margin: 0.1rem 0 0 0;
+    margin: 0.1rem 0;
 }
+
 
 /*
  * Headings
