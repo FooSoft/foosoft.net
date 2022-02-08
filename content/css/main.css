@@ -153,7 +153,10 @@ pre, code, kbd {
 }
 
 pre {
+    background-color: #073642 !important;
+    border-radius: 0.25rem;
     overflow: auto;
+    padding: 0.5rem;
 }
 
 kbd {
