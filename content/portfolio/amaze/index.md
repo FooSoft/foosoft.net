@@ -9,10 +9,11 @@ Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
 
 # Amaze Entertainment
 
-While at [Amaze](http://en.wikipedia.org/wiki/Amaze_Entertainment), I worked on small teams of two to three programmers
-to develop six [Nintendo DS](https://en.wikipedia.org/wiki/Nintendo_DS) titles including several well-known Disney
-licenses. I communicated directly with designers and artists to build new game features and tools; the managed DirectX
-based game I wrote in college became the foundation of a studio-wide map content editor.
+While at [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment), I worked with small teams of two to
+three programmers to develop six [Nintendo DS](https://en.wikipedia.org/wiki/Nintendo_DS) titles, including several
+well-known Disney licenses. I communicated directly with designers and artists to iterate on new game features and
+tools. Unexpectedly, the fledgling DirectX game engine I developed for a college course became the foundation of a
+studio-wide content editor.
 
 ## Pirates of the Caribbean: Dead Man's Chest
 
@@ -30,7 +31,7 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 
 ## Pirates of the Caribbean: At World's End
 
-Pirates of the Caribbean: At World's End is a sequel to the previous PotC game I've worked on at Amaze Entertainment,
+Pirates of the Caribbean: At World's End is a sequel to the previous Pirates game I've worked on at Amaze Entertainment,
 and follows the plot of the Disney movie. This game, while still action adventure, featured significantly more
 platforming than its predecessor (hooking, sidling, rope swinging, climbing, etc., as well as two new minigames: *Liar's
 Dice* and *Dueling* (which made heavy use of the Nintendo DS touch screen). Although this title did not feature a co-op
@@ -45,11 +46,10 @@ mode, both of the minigames had multiplayer capability for local wireless play.
 
 ## Studio Tools and Support
 
-While working at [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment), I have contributed my effort
-to the development of numerous in-house tools. The most significant of these was an application known internally as
-*Quintessence* --- a studio-wide level scripting tool that was utilized on virtually all 3d games made by Amaze.
-Quintessence had many features but it was primarily used by designers to add enemies, world objects, triggers, spawn
-points, camera paths, and countless other game-specific features to raw map geometry.
+While working at Amaze Entertainment, I helped develop numerous in-house tools. The most significant of these was an
+application known internally as *Quintessence* --- a studio-wide level scripting tool that was utilized on virtually all
+3d games made by the company. Quintessence had many features but it was primarily used by designers to add enemies,
+world objects, triggers, spawn points, camera paths, and countless other game-specific features to raw map geometry.
 
 Quintessence was still in its infancy when I joined Amaze, and thus two of my coworkers and I were tasked to quickly get
 it up and running with the features needed by designers. This tool was the first large-scale C# application I had worked
