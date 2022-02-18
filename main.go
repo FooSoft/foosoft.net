@@ -158,7 +158,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	forbiddenPaths := []string{
-		"**/.git/**",
+		"**/.*/**",
 		"**/yomichan/**/*.zip",
 	}
 
