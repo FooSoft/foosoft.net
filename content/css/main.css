@@ -149,7 +149,10 @@ td {
 
 pre, code, kbd {
     font-family: roboto-mono, monospace;
-    font-size: 0.9rem;
+}
+
+:not(pre) > code {
+    color: #657b83;
 }
 
 pre {
@@ -161,7 +164,8 @@ pre {
 
 kbd {
     border-radius: 0.25rem;
-    border: 0.1rem #93a1a1 solid;
+    border: 0.1rem #657b83 solid;
+    color: #657b83;
     font-size: 0.75rem;
     padding: 0 0.25rem;
 }
