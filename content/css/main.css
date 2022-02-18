@@ -309,10 +309,6 @@ nav {
  * Directory
  */
 
-.directory {
-    width: 100%;
-}
-
 .directory-child {
     align-items: center;
     display: flex;
