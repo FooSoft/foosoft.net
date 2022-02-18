@@ -150,6 +150,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"**/*.ttf",
 		"**/*.zip",
 		"**/.htaccess",
+		"CNAME",
 	}
 
 	forbiddenPaths := []string{
