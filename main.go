@@ -157,6 +157,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"**/.git/**",
 		"**/build/**",
 		"**/builds/**",
+		"**/yomichan/**/*.zip",
 	}
 
 	errs := goldsmith.Begin(contentDir).
