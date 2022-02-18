@@ -4,22 +4,22 @@
 
 @font-face {
     font-family: roboto;
-    src: url(/fonts/Roboto-Regular.ttf);
+    src: url(/ttf/Roboto-Regular.ttf);
 }
 
 @font-face {
     font-family: roboto-mono;
-    src: url(/fonts/RobotoMono-Regular.ttf);
+    src: url(/ttf/RobotoMono-Regular.ttf);
 }
 
 @font-face {
     font-family: roboto-slab;
-    src: url(/fonts/RobotoSlab-Regular.ttf);
+    src: url(/ttf/RobotoSlab-Regular.ttf);
 }
 
 @font-face {
     font-family: material-icons;
-    src: url(/fonts/MaterialIcons-Regular.ttf);
+    src: url(/ttf/MaterialIcons-Regular.ttf);
 }
 
 /*

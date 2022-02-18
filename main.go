@@ -135,28 +135,30 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	allowedPaths := []string{
-		"**/*.css",
-		"**/*.gif",
-		"**/*.gohtml",
-		"**/*.jpeg",
-		"**/*.jpg",
-		"**/*.js",
-		"**/*.json",
 		"**/*.md",
-		"**/*.pdf",
-		"**/*.png",
-		"**/*.svg",
-		"**/*.tar.gz",
-		"**/*.ttf",
-		"**/*.zip",
-		"**/.htaccess",
+		"**/dl/**/*.json",
+		"**/dl/**/*.pdf",
+		"**/dl/**/*.tar.gz",
+		"**/dl/**/*.zip",
+		"**/images/**/*.gif",
+		"**/images/**/*.jpeg",
+		"**/images/**/*.jpg",
+		"**/images/**/*.png",
+		"**/images/**/*.svg",
+		"**/img/**/*.gif",
+		"**/img/**/*.jpeg",
+		"**/img/**/*.jpg",
+		"**/img/**/*.png",
+		"**/img/**/*.svg",
 		"CNAME",
+		"css/**/*.css",
+		"gohtml/**/*.gohtml",
+		"js/**/*.js",
+		"ttf/**/*.ttf",
 	}
 
 	forbiddenPaths := []string{
 		"**/.git/**",
-		"**/build/**",
-		"**/builds/**",
 		"**/yomichan/**/*.zip",
 	}
 
