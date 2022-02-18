@@ -21,7 +21,7 @@ process is even more involved if you wish to make the game look its best via the
     *   Fedora: `sudo dnf install wine`
 2.  Make a virtual CD-ROM directory in your home directory: `mkdir ~/cdrom`.
 3.  Mount the Diablo II install disk image: `sudo mount -o loop /path/to/install.iso ~/cdrom`.
-4.  Run `install.exe` from the CD-ROM, and select *Full Install* when prompted. \
+4.  Run `install.exe` from the CD-ROM, and select "Full Install" when prompted. \
     ![](./img/d2-install.png)
 5.  When prompted to do so, unmount the currently inserted disk: `sudo umount -f ~/cdrom`
 6.  Proceed to mount and unmount disk images as needed until installation is complete.
@@ -38,10 +38,10 @@ process is even more involved if you wish to make the game look its best via the
 2.  Extract the glide wrapper to your game install directory and run `glide-init.exe`.
 3.  Change the language to English if necessary by clicking the second to last button on the left. \
     ![](./img/glide-wrapper.png).
-4.  Under the *Extensions* section, make sure the *WGL\_ARB\_render\_texture* checkbox is ticked.
-5.  Under the *settings* section, tick the *desktopresolution* checkbox.
-6.  Under the *renderer* section, tick the *no gamma* and *supersampling* checkboxes.
-7.  Run `D2VidTst.exe` from the game directory and select *3dfx Glide*: \
+4.  Under the "Extensions" section, make sure the "WGL\_ARB\_render\_texture" checkbox is ticked.
+5.  Under the "settings" section, tick the *desktopresolution* checkbox.
+6.  Under the "renderer" section, tick the "no gamma" and "supersampling" checkboxes.
+7.  Run `D2VidTst.exe` from the game directory and select "3dfx Glide": \
     ![](./img/video-test-glide.png).
 
 ## Install PlugY
