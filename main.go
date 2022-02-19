@@ -135,7 +135,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	allowedPaths := []string{
-		"**/*.md",
+		"**/README.md",
 		"**/dl/**/*.json",
 		"**/dl/**/*.pdf",
 		"**/dl/**/*.tar.gz",
@@ -150,6 +150,8 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"**/img/**/*.jpg",
 		"**/img/**/*.png",
 		"**/img/**/*.svg",
+		"**/index.md",
+		"404.md",
 		"CNAME",
 		"css/**/*.css",
 		"gohtml/**/*.gohtml",
