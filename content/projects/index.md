@@ -5,10 +5,8 @@ Layout = "projects"
 
 # Projects
 
-I work on various personal projects during my free time. Most of these programs were developed in response to specific
-needs; however some were written for fun alone. Although I primarily use and develop for Linux, I strive for
-cross-platform compatibility in my software.
+I work on open source projects during my free time. Some applications were developed in response to specific needs,
+others for fun alone. I primarily use and develop for Linux, but aim for cross-platform compatibility when possible.
 
-I rely every day on free software, and do my part to contribute to the open source movement. The source code for most of
-my software is available on [GitHub](https://github.com/FooSoft/) for viewing. I eagerly welcome high quality code
-contributions and suggestions!
+Most of my work is available on [GitHub](https://github.com/FooSoft/). Look for the Octocat in the upper right corner on
+specific project pages to access the corresponding repository! I welcome your code contributions and suggestions.
