@@ -308,7 +308,15 @@ nav {
  * Directory
  */
 
+.directory {
+    width: 100%;
+}
+
 .directory-child {
+    width: 95%;
+}
+
+.directory-group {
     align-items: center;
     display: flex;
 }
