@@ -23,6 +23,7 @@ import (
 	"github.com/FooSoft/goldsmith-components/plugins/livejs"
 	"github.com/FooSoft/goldsmith-components/plugins/markdown"
 	"github.com/FooSoft/goldsmith-components/plugins/minify"
+	"github.com/FooSoft/goldsmith-components/plugins/rss"
 	"github.com/FooSoft/goldsmith-components/plugins/tags"
 	"github.com/FooSoft/goldsmith-components/plugins/thumbnail"
 	"github.com/PuerkitoBio/goquery"
@@ -86,6 +87,21 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"projects/kanji-frequency/index.html": "/posts/kanji-frequency/",
 		"projects/yomichan-chrome/index.html": "/projects/yomichan/",
 		"yomichan/index.html":                 "/projects/yomichan/",
+	}
+
+	feedConfig := rss.FeedConfig{
+		Title:       "Foosoft Productions",
+		Url:         "https://foosoft.net",
+		AuthorName:  "Alex Yatskov",
+		AuthorEmail: "alex@foosoft.net",
+	}
+
+	itemConfig := rss.ItemConfig{
+		BaseUrl:        "https://foosoft.net",
+		RssEnableKey:   "Rss",
+		TitleKey:       "Title",
+		CreatedKey:     "Date",
+		DescriptionKey: "Summary",
 	}
 
 	collectionComparer := func(i, j *goldsmith.File) bool {
@@ -174,6 +190,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(document.New(titleBuilder)).
+		Chain(rss.New(feedConfig, itemConfig).RssPath("rss.xml")).
 		Chain(collection.New().Comparer(collectionComparer)).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
