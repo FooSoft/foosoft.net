@@ -190,7 +190,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(document.New(titleBuilder)).
-		Chain(rss.New(feedConfig, itemConfig).RssPath("rss.xml")).
+		Chain(rss.New(feedConfig, itemConfig).RssPath("feeds/rss.xml")).
 		Chain(collection.New().Comparer(collectionComparer)).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
