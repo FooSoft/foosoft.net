@@ -5,7 +5,7 @@ Collection = "Posts"
 Tags = ["twitter", "guide"]
 Date = 2018-07-22
 Summary = "Taking a look at a couple of uBlock rules to block Twitter's forced engagement mechanism."
-Rss = true
+FeedName = "posts"
 +++
 
 # Decrapifying the Twitter Timeline

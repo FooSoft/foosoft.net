@@ -2,6 +2,10 @@ github.com/FooSoft/goldsmith v0.0.0-20220109020919-4adf5b9bd304 h1:DMheEwJILWsdD
 github.com/FooSoft/goldsmith v0.0.0-20220109020919-4adf5b9bd304/go.mod h1:4Xvg5yaavuqsFYPiQgc2bB3R3O+qZrWxgvfIQTZxt34=
 github.com/FooSoft/goldsmith-components v0.0.0-20220409040836-a244d68e8897 h1:PWzXDuCGsxN2E79c09fV1J957274r8XmdaDWmRFBUww=
 github.com/FooSoft/goldsmith-components v0.0.0-20220409040836-a244d68e8897/go.mod h1:egc00AfSgJ3d78V80G38Sk3sekTCW7nKyUJUJSWSJmU=
+github.com/FooSoft/goldsmith-components v0.0.0-20220410001050-5b00bab67058 h1:KiIQEppYDNdSvq3mJOl17aB9jfUF020058asOWP6ox4=
+github.com/FooSoft/goldsmith-components v0.0.0-20220410001050-5b00bab67058/go.mod h1:egc00AfSgJ3d78V80G38Sk3sekTCW7nKyUJUJSWSJmU=
+github.com/FooSoft/goldsmith-components v0.0.0-20220410002729-5b9d9a0676ee h1:in3lVFI5Io8kbRS830JD8uOje/jv4FyRlexJN48TGOk=
+github.com/FooSoft/goldsmith-components v0.0.0-20220410002729-5b9d9a0676ee/go.mod h1:egc00AfSgJ3d78V80G38Sk3sekTCW7nKyUJUJSWSJmU=
 github.com/PuerkitoBio/goquery v1.8.0 h1:PJTF7AmFCFKk1N6V6jmKfrNH9tV5pNE6lZMkG0gta/U=
 github.com/PuerkitoBio/goquery v1.8.0/go.mod h1:ypIiRMtY7COPGk+I/YbZLbxsxn9g5ejnI2HSMtkjZvI=
 github.com/alecthomas/chroma v0.9.4/go.mod h1:jtJATyUxlIORhUOFNA9NZDWGAQ8wpxQQqNSB4rjA/1s=

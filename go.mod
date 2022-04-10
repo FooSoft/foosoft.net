@@ -4,7 +4,7 @@ go 1.16
 
 require (
 	github.com/FooSoft/goldsmith v0.0.0-20220109020919-4adf5b9bd304
-	github.com/FooSoft/goldsmith-components v0.0.0-20220409040836-a244d68e8897
+	github.com/FooSoft/goldsmith-components v0.0.0-20220410002729-5b9d9a0676ee
 	github.com/PuerkitoBio/goquery v1.8.0
 	github.com/tdewolff/minify/v2 v2.11.1 // indirect
 	github.com/yuin/goldmark v1.4.11
