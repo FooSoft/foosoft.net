@@ -1,6 +1,6 @@
 +++
 Area = "portfolio"
-Collection = "Portfolio"
+Collection = "portfolio"
 Date = 2007-09-27
 Layout = "page"
 Summary = "Developing the custom Guild Wars 2 engine, tools, and core tech for new games."

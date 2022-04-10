@@ -1,11 +1,11 @@
 +++
 Area = "posts"
-Layout = "page"
-Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
-Collection = "Posts"
+Collection = "posts"
 Date = 2010-02-20
-Summary = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
 Feed = "posts"
+Layout = "page"
+Summary = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
+Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
 +++
 
 # Kanji Frequency in Wikipedia and Novels

@@ -1,11 +1,11 @@
 +++
 Area = "posts"
-Layout = "page"
-Collection = "Posts"
-Tags = ["twitter", "guide"]
+Collection = "posts"
 Date = 2018-07-22
-Summary = "Taking a look at a couple of uBlock rules to block Twitter's forced engagement mechanism."
 Feed = "posts"
+Layout = "page"
+Summary = "Taking a look at a couple of uBlock rules to block Twitter's forced engagement mechanism."
+Tags = ["twitter", "guide"]
 +++
 
 # Decrapifying the Twitter Timeline
