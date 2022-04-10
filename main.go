@@ -188,7 +188,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(document.New(titleBuilder)).
-		Chain(syndicate.New("https://foosoft.net", "FeedName").WithFeed("posts", feedConfig)).
+		Chain(syndicate.New("https://foosoft.net", "Feed").WithFeed("posts", feedConfig)).
 		Chain(collection.New().Comparer(collectionComparer)).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
