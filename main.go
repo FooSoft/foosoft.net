@@ -94,7 +94,9 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Url:         "https://foosoft.net",
 		AuthorName:  "Alex Yatskov",
 		AuthorEmail: "alex@foosoft.net",
-		RssPath:     "feeds/rss.xml",
+		RssPath:     "feeds/posts.xml",
+		AtomPath:    "feeds/posts.atom",
+		JsonPath:    "feeds/posts.json",
 		ItemConfig: syndicate.ItemConfig{
 			TitleKey:       "Title",
 			CreatedKey:     "Date",
