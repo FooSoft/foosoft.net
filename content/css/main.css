@@ -65,11 +65,11 @@ section img[src$=".svg"] {
 }
 
 section a img {
-    border: 0.1rem #2aa198 solid;
+    border: 1px #2aa198 solid;
 }
 
 section a img:hover {
-    border: 0.1rem #32c1b6 solid;
+    border: 1px #32c1b6 solid;
 }
 
 section li {
@@ -141,7 +141,7 @@ th {
 }
 
 td {
-    border-top: 0.1rem #073642 solid;
+    border-top: 1px #073642 solid;
 }
 
 /*
@@ -165,7 +165,7 @@ pre {
 
 kbd {
     border-radius: 0.25rem;
-    border: 0.1rem #93a1a1 solid;
+    border: 1px #93a1a1 solid;
     font-size: 0.75rem;
     padding: 0 0.25rem;
 }
@@ -296,7 +296,7 @@ nav {
 #lightbox img {
     background-color: #000000;
     border-radius: 0.25rem;
-    border: 0.1rem #586e75 solid;
+    border: 1px #586e75 solid;
     left: 50%;
     max-height: 90%;
     max-width: 90%;
