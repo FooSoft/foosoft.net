@@ -2,13 +2,16 @@
     --sol-base00: #657b83;
     --sol-base01: #586e75;
     --sol-base02: #073642;
+    --sol-base02-hi: #08414f;
     --sol-base03: #002b36;
     --sol-base0: #839496;
     --sol-base1: #93a1a1;
+    --sol-base1-hi: #b0c1c1;
     --sol-base2: #eee8d5;
     --sol-base3: #fdf6e3;
     --sol-blue: #268bd2;
     --sol-cyan: #2aa198;
+    --sol-cyan-hi: #32c1b6;
     --sol-green: #859900;
     --sol-magenta: #d33682;
     --sol-orange: #cb4b16;
@@ -71,7 +74,7 @@ section a {
 }
 
 section a:hover {
-    color: #32c1b6;
+    color: var(--sol-cyan-hi);
 }
 
 section img {
@@ -88,7 +91,7 @@ section a img {
 }
 
 section a img:hover {
-    border: 1px #32c1b6 solid;
+    border: 1px var(--sol-cyan-hi) solid;
 }
 
 section li {
@@ -230,8 +233,8 @@ kbd {
 }
 
 .tag:hover {
-    background-color: #08414f;
-    color: #b0c1c1;
+    background-color: var(--sol-base02-hi);
+    color: var(--sol-base1-hi);
 }
 
 /*
@@ -269,7 +272,7 @@ nav {
 }
 
 #navbar-links a:not(.active):hover {
-    color: #b0c1c1;
+    color: var(--sol-base1-hi);
 }
 
 /*
@@ -354,7 +357,7 @@ nav {
 }
 
 .github-corner:hover {
-    color: #b0c1c1;
+    color: var(--sol-base1-hi);
 }
 
 .github-corner:hover .octo-arm {
