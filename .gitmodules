@@ -61,3 +61,6 @@
 [submodule "content/projects/ankijoy/git"]
 	path = content/projects/ankijoy
 	url = https://github.com/FooSoft/ankijoy
+[submodule "content/projects/mdview"]
+	path = content/projects/mdview
+	url = git@github.com:FooSoft/mdview.git
