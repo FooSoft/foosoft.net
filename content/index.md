@@ -5,7 +5,7 @@ Layout = "page"
 
 # Readme
 
-Hi, my name is Alex Yatskov; welcome to my homepage. I am a software engineer living in Washington State, USA. My
+Hi, my name is Alexei Yatskov; welcome to my homepage. I am a software engineer living in Washington State, USA. My
 interests include learning about technology, contributing to [open source](/projects), studying the
 [Japanese](/tags/japanese) language, and enjoying nature.
 
