@@ -52,6 +52,7 @@ body {
     background-color: var(--sol-base03);
     color: var(--sol-base1);
     font-family: roboto, sans-serif;
+    line-height: 150%;
     margin: 0;
 }
 
@@ -219,7 +220,7 @@ kbd {
  */
 
 .tag-list {
-    margin: 0.25rem 0 0.25rem 0;
+    margin: 0.75rem 0 0.75rem 0;
 }
 
 .tag {
