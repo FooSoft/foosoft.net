@@ -178,6 +178,8 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	forbiddenPaths := []string{
 		"**/*-thumb.png",
 		"**/.*/**",
+		"**/basic/**",
+		"**/bootstrap/**",
 		"**/yomichan/**/*.zip",
 	}
 

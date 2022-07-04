@@ -67,3 +67,6 @@
 [submodule "content/projects/goldsmith-components"]
 	path = content/projects/goldsmith-components
 	url = git@github.com:FooSoft/goldsmith-components
+[submodule "content/projects/goldsmith-samples"]
+	path = content/projects/goldsmith-samples
+	url = git@github.com:FooSoft/goldsmith-samples.git
