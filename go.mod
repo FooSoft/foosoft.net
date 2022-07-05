@@ -20,8 +20,6 @@ require (
 	github.com/fsnotify/fsnotify v1.5.4 // indirect
 	github.com/gorilla/feeds v1.1.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
-	github.com/naoina/go-stringutil v0.1.0 // indirect
-	github.com/naoina/toml v0.1.1 // indirect
 	github.com/rogpeppe/go-internal v1.8.1 // indirect
 	github.com/tdewolff/minify/v2 v2.11.11 // indirect
 	github.com/tdewolff/parse/v2 v2.6.0 // indirect
