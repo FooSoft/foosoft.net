@@ -1,0 +1,36 @@
+[[rules]]
+drop = true
+unmatch = [
+    "**/README.md",
+    "**/dl/**/*.json",
+    "**/dl/**/*.pdf",
+    "**/dl/**/*.tar.gz",
+    "**/dl/**/*.zip",
+    "**/images/**/*.gif",
+    "**/images/**/*.jpeg",
+    "**/images/**/*.jpg",
+    "**/images/**/*.png",
+    "**/images/**/*.svg",
+    "**/img/**/*.gif",
+    "**/img/**/*.jpeg",
+    "**/img/**/*.jpg",
+    "**/img/**/*.png",
+    "**/img/**/*.svg",
+    "**/index.md",
+    "404.md",
+    "CNAME",
+    "css/**/*.css",
+    "gohtml/**/*.gohtml",
+    "js/**/*.js",
+    "ttf/**/*.ttf",
+]
+
+[[rules]]
+drop = true
+match = [
+    "**/*-thumb.png",
+    "**/.*/**",
+    "**/basic/**",
+    "**/bootstrap/**",
+    "**/yomichan/**/*.zip",
+]

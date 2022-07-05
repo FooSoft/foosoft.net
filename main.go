@@ -23,6 +23,7 @@ import (
 	"foosoft.net/projects/goldsmith-components/plugins/livejs"
 	"foosoft.net/projects/goldsmith-components/plugins/markdown"
 	"foosoft.net/projects/goldsmith-components/plugins/minify"
+	"foosoft.net/projects/goldsmith-components/plugins/rule"
 	"foosoft.net/projects/goldsmith-components/plugins/syndicate"
 	"foosoft.net/projects/goldsmith-components/plugins/tags"
 	"foosoft.net/projects/goldsmith-components/plugins/thumbnail"
@@ -150,44 +151,10 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		return nil
 	}
 
-	allowedPaths := []string{
-		"**/README.md",
-		"**/dl/**/*.json",
-		"**/dl/**/*.pdf",
-		"**/dl/**/*.tar.gz",
-		"**/dl/**/*.zip",
-		"**/images/**/*.gif",
-		"**/images/**/*.jpeg",
-		"**/images/**/*.jpg",
-		"**/images/**/*.png",
-		"**/images/**/*.svg",
-		"**/img/**/*.gif",
-		"**/img/**/*.jpeg",
-		"**/img/**/*.jpg",
-		"**/img/**/*.png",
-		"**/img/**/*.svg",
-		"**/index.md",
-		"404.md",
-		"CNAME",
-		"css/**/*.css",
-		"gohtml/**/*.gohtml",
-		"js/**/*.js",
-		"ttf/**/*.ttf",
-	}
-
-	forbiddenPaths := []string{
-		"**/*-thumb.png",
-		"**/.*/**",
-		"**/basic/**",
-		"**/bootstrap/**",
-		"**/yomichan/**/*.zip",
-	}
-
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
-		FilterPush(wildcard.New(allowedPaths...)).
-		FilterPush(operator.Not(wildcard.New(forbiddenPaths...))).
+		Chain(rule.New()).
 		Chain(new(renamer)).
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
