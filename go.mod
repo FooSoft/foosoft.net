@@ -3,14 +3,15 @@ module github.com/FooSoft/foosoft.net
 go 1.18
 
 require (
-	foosoft.net/projects/goldsmith v0.0.0-20220704005305-57dfa350ee16
-	foosoft.net/projects/goldsmith-components v0.0.0-20220704004514-df042bf0235b
+	foosoft.net/projects/goldsmith v0.0.0-20220704171836-b72cc94e5d3a
+	foosoft.net/projects/goldsmith-components v0.0.0-20220705013840-a6c22b6b2a6b
 	github.com/PuerkitoBio/goquery v1.8.0
 	github.com/yuin/goldmark v1.4.12
 	github.com/yuin/goldmark-highlighting v0.0.0-20220208100518-594be1970594
 )
 
 require (
+	github.com/BurntSushi/toml v1.1.0 // indirect
 	github.com/alecthomas/chroma v0.10.0 // indirect
 	github.com/andybalholm/cascadia v1.3.1 // indirect
 	github.com/bmatcuk/doublestar v1.3.4 // indirect
@@ -24,8 +25,8 @@ require (
 	github.com/rogpeppe/go-internal v1.8.1 // indirect
 	github.com/tdewolff/minify/v2 v2.11.11 // indirect
 	github.com/tdewolff/parse/v2 v2.6.0 // indirect
-	golang.org/x/image v0.0.0-20191009234506-e7c1f5e7dbb8 // indirect
-	golang.org/x/net v0.0.0-20210916014120-12bc252f5db8 // indirect
-	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
+	golang.org/x/image v0.0.0-20220617043117-41969df76e82 // indirect
+	golang.org/x/net v0.0.0-20220630215102-69896b714898 // indirect
+	golang.org/x/sys v0.0.0-20220704084225-05e143d24a9e // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
