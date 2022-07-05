@@ -1,9 +1,5 @@
 +++
-Area = "posts"
-Collection = "posts"
 Date = 2010-02-20
-Feed = "posts"
-Layout = "page"
 Summary = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
 Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
 +++

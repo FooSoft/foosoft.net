@@ -1,9 +1,5 @@
 +++
-Area = "posts"
-Collection = "posts"
 Date = 2022-06-12
-Feed = "posts"
-Layout = "page"
 Summary = "Generating and applying branch-agnostic patches for debug code in git."
 Tags = ["git", "guide"]
 +++

@@ -32,5 +32,6 @@ match = [
     "**/.*/**",
     "**/basic/**",
     "**/bootstrap/**",
+    "**/testdata/**",
     "**/yomichan/**/*.zip",
 ]

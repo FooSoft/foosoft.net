@@ -1,0 +1,4 @@
+[[rules]]
+match = ["*/*.md"]
+props.Area = "projects"
+props.Layout = "page"

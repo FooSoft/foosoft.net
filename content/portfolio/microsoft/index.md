@@ -1,8 +1,5 @@
 +++
-Area = "portfolio"
-Collection = "portfolio"
 Date = 2019-04-15
-Layout = "page"
 Summary = "Writing critical platform components to power games on Xbox and Windows."
 Tags = ["cpp", "csharp", "html", "javascript", "microsoft", "python"]
 +++

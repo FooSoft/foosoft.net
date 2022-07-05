@@ -1,9 +1,5 @@
 +++
-Area = "posts"
-Collection = "posts"
 Date = 2018-04-28
-Feed = "posts"
-Layout = "page"
 Summary = "Installing Diablo II with the GLIDE3-to-OpenGL-Wrapper and PlugY on Linux using the original disk ISOs."
 Tags = ["diablo", "games", "guide"]
 +++

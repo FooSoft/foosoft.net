@@ -1,8 +1,5 @@
 +++
-Area = "portfolio"
-Collection = "portfolio"
 Date = 2005-04-25
-Layout = "page"
 Summary = "Building tools and writing gameplay code for several Nintendo DS games."
 Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
 +++
