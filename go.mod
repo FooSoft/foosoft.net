@@ -4,7 +4,7 @@ go 1.18
 
 require (
 	foosoft.net/projects/goldsmith v0.0.0-20220704171836-b72cc94e5d3a
-	foosoft.net/projects/goldsmith-components v0.0.0-20220705013840-a6c22b6b2a6b
+	foosoft.net/projects/goldsmith-components v0.0.0-20220705032253-4e85fd7a4a18
 	github.com/PuerkitoBio/goquery v1.8.0
 	github.com/yuin/goldmark v1.4.12
 	github.com/yuin/goldmark-highlighting v0.0.0-20220208100518-594be1970594
