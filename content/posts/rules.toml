@@ -1,5 +1,5 @@
 [[rules]]
-match = ["*/*.md"]
+accept = ["*/*.md"]
 props.Area = "posts"
 props.Collection = "posts"
 props.Feed = "posts"

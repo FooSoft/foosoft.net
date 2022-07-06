@@ -1,5 +1,5 @@
 [[rules]]
-match = ["*/*.md"]
+accept = ["*/*.md"]
 props.Area = "portfolio"
 props.Collection = "portfolio"
 props.Layout = "page"

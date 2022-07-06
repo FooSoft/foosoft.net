@@ -1,6 +1,5 @@
 [[rules]]
-drop = true
-unmatch = [
+reject = [
     "**/README.md",
     "**/dl/**/*.json",
     "**/dl/**/*.pdf",
@@ -26,8 +25,7 @@ unmatch = [
 ]
 
 [[rules]]
-drop = true
-match = [
+accept = [
     "**/*-thumb.png",
     "**/.*/**",
     "**/basic/**",
