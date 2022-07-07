@@ -1,4 +1,4 @@
-[[rules]]
+[[drop]]
 reject = [
     "**/README.md",
     "**/dl/**/*.json",
@@ -24,7 +24,7 @@ reject = [
     "ttf/**/*.ttf",
 ]
 
-[[rules]]
+[[drop]]
 accept = [
     "**/*-thumb.png",
     "**/.*/**",

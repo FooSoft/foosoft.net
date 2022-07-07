@@ -1,4 +1,4 @@
-[[rules]]
+[[apply]]
 accept = ["*/*.md"]
 props.Area = "posts"
 props.Collection = "posts"
