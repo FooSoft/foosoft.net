@@ -2,3 +2,10 @@
 accept = ["*/*.md"]
 props.Area = "projects"
 props.Layout = "page"
+
+[[apply]]
+accept = ["goldsmith/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Static pipeline-based website generator written in Go."
+props.GitHub = "goldsmith"
+props.Tags = ["generator", "golang", "goldsmith", "mit license", "web"]
