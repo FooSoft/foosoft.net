@@ -16,3 +16,10 @@ props.Collection = "ProjectsActive"
 props.Description = "Japanese pop-up dictionary extension for Chrome and Firefox."
 props.GitHub = "yomichan"
 props.Tags = ["anki", "gpl license", "japanese", "web", "yomichan", "anki-connect", "extension"]
+
+[[apply]]
+accept = ["anki-connect/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Anki plugin to expose a remote API for creating flash cards."
+props.GitHub = "anki-connect"
+props.Tags = ["anki", "gpl license", "japanese", "yomichan", "python", "anki-connect"]
