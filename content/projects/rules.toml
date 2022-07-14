@@ -4,11 +4,32 @@ props.Area = "projects"
 props.Layout = "page"
 
 [[apply]]
+accept = ["anki-connect/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Anki plugin to expose a remote API for creating flash cards."
+props.GitHub = "anki-connect"
+props.Tags = ["anki", "gpl license", "japanese", "yomichan", "python", "anki-connect"]
+
+[[apply]]
 accept = ["goldsmith/README.md"]
 props.Collection = "ProjectsActive"
 props.Description = "Static pipeline-based website generator written in Go."
 props.GitHub = "goldsmith"
 props.Tags = ["generator", "golang", "goldsmith", "mit license", "web"]
+
+[[apply]]
+accept = ["mdview/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Tool to view Github Flavored Markdown files in your web browser."
+props.GitHub = "mdview"
+props.Tags = ["generator", "golang", "markdown", "mdview", "mit license", "web"]
+
+[[apply]]
+accept = ["vim-argwrap/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Wrap and unwrap function arguments, lists, and dictionaries in Vim."
+props.GitHub = "vim-argwrap"
+props.Tags = ["argwrap", "vim", "mit license", "vimscript"]
 
 [[apply]]
 accept = ["yomichan/README.md"]
@@ -18,8 +39,120 @@ props.GitHub = "yomichan"
 props.Tags = ["anki", "gpl license", "japanese", "web", "yomichan", "anki-connect", "extension"]
 
 [[apply]]
-accept = ["anki-connect/README.md"]
+accept = ["yomichan-import/README.md"]
 props.Collection = "ProjectsActive"
-props.Description = "Anki plugin to expose a remote API for creating flash cards."
-props.GitHub = "anki-connect"
-props.Tags = ["anki", "gpl license", "japanese", "yomichan", "python", "anki-connect"]
+props.Description = "External dictionary importer for the Yomichan browser extension."
+props.GitHub = "yomichan-import"
+props.Tags = ["epwing", "golang", "japanese", "mit license", "yomichan", "zero-epwing"]
+
+[[apply]]
+accept = ["ankijoy/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Gamepad input plugin for Anki on Linux-based systems."
+props.GitHub = "ankijoy"
+props.Tags = ["anki", "pygame", "pyqt", "python", "gpl license"]
+
+[[apply]]
+accept = ["hlm2-wad-extract/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Asset extractor for Hotline Miami 2 WAD files."
+props.GitHub = "hlm2-wad-extract"
+props.Tags = ["hlm2-wad-extract", "hotline miami", "python", "mit license"]
+
+[[apply]]
+accept = ["homemaker/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Efficiently manage your dot-file configuration settings."
+props.GitHub = "homemaker"
+props.Tags = ["dot-files", "golang", "homemaker", "mit license", "yaml", "toml", "json"]
+
+[[apply]]
+accept = ["jmdict/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Library for processing JMDict, JMnedict, and KANJDIC Japanese dictionaries."
+props.GitHub = "jmdict"
+props.Tags = ["golang", "japanese", "mit license"]
+
+[[apply]]
+accept = ["mangle/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Manga processor for the Kindle e-book reader."
+props.GitHub = "mangle"
+props.Tags = ["kindle", "manga", "mangle", "pil", "pyqt", "python", "gpl license"]
+
+[[apply]]
+accept = ["md2vim/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Tool for automatically converting markdown to vimdoc format."
+props.GitHub = "md2vim"
+props.Tags = ["blackfriday", "golang", "markdown", "md2vim", "vim", "mit license"]
+
+[[apply]]
+accept = ["metacall/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Cross platform C++ template-based IPC library."
+props.GitHub = "metacall"
+props.Tags = ["cpp", "metacall", "rpc", "mit license"]
+
+[[apply]]
+accept = ["restaurant-search/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Kansei-based semantic restaurant search engine prototype."
+props.GitHub = "restaurant-search"
+props.Tags = ["golang", "kansei", "keio university", "mit license", "search", "sql", "web", "research"]
+
+[[apply]]
+accept = ["scrawl/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Command line CSS selector-based web scraper and downloader."
+props.GitHub = "scrawl"
+props.Tags = ["css", "downloader", "golang", "mit license", "scrawl", "web"]
+
+[[apply]]
+accept = ["tetrys/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Simple Tetris clone written in Python."
+props.GitHub = "tetrys"
+props.Tags = ["tetrys", "python", "games", "pygame", "tetris", "mit license", "sdl"]
+
+[[apply]]
+accept = ["yomichan-anki/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Plugin for sentence/vocab mining Japanese books in Anki."
+props.GitHub = "yomichan-anki"
+props.Tags = ["anki", "japanese", "pyqt", "python", "sql", "yomichan", "gpl license", "anki-connect"]
+
+[[apply]]
+accept = ["zero-epwing/README.md"]
+props.Collection = "ProjectsComplete"
+props.Description = "Sane data exporter for an insane dictionary format."
+props.GitHub = "zero-epwing"
+props.Tags = ["c", "epwing", "jansson", "japanese", "libeb", "gpl license", "zero-epwing"]
+
+[[apply]]
+accept = ["lazarus/README.md"]
+props.Collection = "ProjectsAbandoned"
+props.Description = "Modern reimplementation of the Diablo 2 engine."
+props.GitHub = "lazarus"
+props.Tags = ["lazarus", "golang", "cpp", "games", "msys2", "diablo", "imgui", "stormlib", "mit license"]
+
+[[apply]]
+accept = ["meganekko/README.md"]
+props.Collection = "ProjectsAbandoned"
+props.Description = "Flash card program I created and used prior to switching to Anki."
+props.GitHub = "meganekko"
+props.Tags = ["cpp", "japanese", "meganekko", "wxwidgets", "tinyxml", "gpl license"]
+
+[[apply]]
+accept = ["moonfall/README.md"]
+props.Collection = "ProjectsAbandoned"
+props.Description = "Role playing game that combines farm simulation with survival horror."
+props.GitHub = "moonfall"
+props.Tags = ["cpp", "games", "lua", "moonfall", "sdl", "wxwidgets", "tinyxml", "gpl license"]
+
+[[apply]]
+accept = ["vfs/README.md"]
+props.Collection = "ProjectsAbandoned"
+props.Description = "Simple versioning file system created for Linux with FUSE."
+props.GitHub = "vfs"
+props.Tags = ["bazil", "fuse", "golang", "vfs", "mit license", "research"]
