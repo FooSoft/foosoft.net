@@ -9,3 +9,10 @@ props.Collection = "ProjectsActive"
 props.Description = "Static pipeline-based website generator written in Go."
 props.GitHub = "goldsmith"
 props.Tags = ["generator", "golang", "goldsmith", "mit license", "web"]
+
+[[apply]]
+accept = ["yomichan/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Japanese pop-up dictionary extension for Chrome and Firefox."
+props.GitHub = "yomichan"
+props.Tags = ["anki", "gpl license", "japanese", "web", "yomichan", "anki-connect", "extension"]
