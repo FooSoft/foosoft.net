@@ -153,6 +153,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		return nil
 	}
 
+	baseUrl := "https://foosoft.net"
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
@@ -161,8 +162,11 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(document.New(titleBuilder)).
-		Chain(absolute.New()).
-		Chain(syndicate.New("https://foosoft.net", "Feed").WithFeed("posts", feedConfig)).
+		FilterPush(condition.New(!self.dev)).
+		Chain(absolute.New().BaseUrl(baseUrl)).
+		Chain(minify.New()).
+		FilterPop().
+		Chain(syndicate.New(baseUrl, "Feed").WithFeed("posts", feedConfig)).
 		Chain(collection.New().Comparer(collectionComparer)).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
 		Chain(index.New(indexMeta)).
@@ -176,6 +180,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(livejs.New()).
 		FilterPop().
 		FilterPush(condition.New(!self.dev)).
+		Chain(absolute.New().BaseUrl(baseUrl)).
 		Chain(minify.New()).
 		FilterPop().
 		End(buildDir)
