@@ -14,6 +14,7 @@ import (
 	"foosoft.net/projects/goldsmith-components/filters/condition"
 	"foosoft.net/projects/goldsmith-components/filters/operator"
 	"foosoft.net/projects/goldsmith-components/filters/wildcard"
+	"foosoft.net/projects/goldsmith-components/plugins/absolute"
 	"foosoft.net/projects/goldsmith-components/plugins/collection"
 	"foosoft.net/projects/goldsmith-components/plugins/document"
 	"foosoft.net/projects/goldsmith-components/plugins/forward"
@@ -99,9 +100,10 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		AtomPath:    "feeds/posts.atom",
 		JsonPath:    "feeds/posts.json",
 		ItemConfig: syndicate.ItemConfig{
-			TitleKey:       "Title",
-			CreatedKey:     "Date",
-			DescriptionKey: "Summary",
+			TitleKey:        "Title",
+			CreatedKey:      "Date",
+			DescriptionKey:  "Summary",
+			ContentFromFile: true,
 		},
 	}
 
@@ -159,6 +161,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(document.New(titleBuilder)).
+		Chain(absolute.New()).
 		Chain(syndicate.New("https://foosoft.net", "Feed").WithFeed("posts", feedConfig)).
 		Chain(collection.New().Comparer(collectionComparer)).
 		FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
