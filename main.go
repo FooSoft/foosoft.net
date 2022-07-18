@@ -180,7 +180,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(livejs.New()).
 		FilterPop().
 		FilterPush(condition.New(!self.dev)).
-		Chain(absolute.New().BaseUrl(baseUrl)).
 		Chain(minify.New()).
 		FilterPop().
 		End(buildDir)
