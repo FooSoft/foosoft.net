@@ -245,11 +245,12 @@ kbd {
  * Navbar
  */
 
-nav {
+#navbar {
     align-items: center;
     background-color: var(--sol-base02);
     display: flex;
     flex-wrap: wrap;
+    justify-content: right;
     padding: 1rem 1rem;
 }
 
