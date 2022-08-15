@@ -39,6 +39,8 @@
     <div id="navbar-brand">
         <a href="/"><img src="/img/brand.svg" alt="FooSoft Productions"></a>
     </div>
+    <input type="checkbox" id="navbar-burger"/>
+    <label for="navbar-burger" id="navbar-plate">&#9776;</label>
     <div id="navbar-links">
         {{$area := .Props.Area}}
         <a href="/" class="{{if $area}}{{if eq $area "readme"}}active{{end}}{{end}}">Readme</a>

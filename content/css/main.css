@@ -261,7 +261,7 @@ nav {
     height: 3rem;
 }
 
-#navbar-links a:not(:first-child) {
+#navbar-links a {
     display: inline-block;
     margin-left: 0.5rem;
 }
@@ -277,6 +277,47 @@ nav {
 
 #navbar-links a:not(.active):hover {
     color: var(--sol-base1-hi);
+}
+
+#navbar-plate {
+    color: var(--sol-base1);
+    cursor: pointer;
+    display: none;
+    font-size: 1.25rem;
+}
+
+#navbar-plate:hover {
+    color: var(--sol-base1-hi);
+}
+
+#navbar-burger {
+    display: none;
+}
+
+#navbar-burger:checked ~ #navbar-plate {
+    color: var(--sol-base2);
+}
+
+@media screen and (max-width: 768px) {
+    #navbar-links {
+        display: none;
+        text-align: center;
+        width: 100%;
+    }
+
+    #navbar-links a {
+        display: block;
+        margin-left: 0;
+        padding: 1rem;
+    }
+
+    #navbar-plate {
+        display: block;
+    }
+
+    #navbar-burger:checked ~ #navbar-links {
+        display: block;
+    }
 }
 
 /*
