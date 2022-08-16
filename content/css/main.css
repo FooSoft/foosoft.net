@@ -63,6 +63,14 @@ img, iframe {
     max-width: 100%;
 }
 
+header {
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,.2);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
 /*
  * Section
  */
@@ -284,7 +292,7 @@ kbd {
     color: var(--sol-base1);
     cursor: pointer;
     display: none;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
 }
 
 #navbar-plate:hover {
