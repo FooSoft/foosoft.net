@@ -63,20 +63,12 @@ img, iframe {
     max-width: 100%;
 }
 
-header {
-    box-shadow: 0 2px 4px 0 rgba(0,0,0,.2);
-    position: sticky;
-    top: 0;
-    width: 100%;
-    z-index: 9999;
-}
-
 /*
  * Section
  */
 
 section {
-    margin: 1rem auto;
+    margin: 6rem auto 1rem auto;
     max-width: 64rem;
     padding: 0 1.5rem;
 }
@@ -256,10 +248,15 @@ kbd {
 #navbar {
     align-items: center;
     background-color: var(--sol-base02);
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,0.2);
     display: flex;
     flex-wrap: wrap;
-    justify-content: right;
+    left: 0;
     padding: 1rem 1rem;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 9998;
 }
 
 #navbar-brand {
@@ -289,10 +286,14 @@ kbd {
 }
 
 #navbar-plate {
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -webkit-user-select: none;
     color: var(--sol-base1);
     cursor: pointer;
     display: none;
     font-size: 1.5rem;
+    user-select: none;
 }
 
 #navbar-plate:hover {
@@ -408,6 +409,7 @@ kbd {
     fill: var(--sol-base02);
     position: absolute;
     right: 0;
+    margin-top: -1rem;
 }
 
 .github-corner:hover {
