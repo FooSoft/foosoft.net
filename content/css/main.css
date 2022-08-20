@@ -334,40 +334,32 @@ kbd {
  * Story
  */
 
-.story-list {
-    display: grid;
-    grid-row-gap: 1rem;
-    grid-template-columns: auto 1fr;
-}
-
 .story-date {
-    align-self: center;
-    justify-self: end;
-    padding: 0.5rem 1rem 0.5rem 0;
-    white-space: nowrap;
+    display: none;
 }
 
-.story-summary {
-    border-left: 2px var(--sol-base02) solid;
-    padding: 0.5rem 0 0.5rem 1rem;
-}
-
-.story-summary p {
-    margin: 0.25rem 0;
-}
-
-@media screen and (max-width: 768px) {
+@media screen and (min-width: 768px) {
     .story-list {
-        grid-template-columns: 1fr;
+        display: grid;
+        grid-row-gap: 1rem;
+        grid-template-columns: auto 1fr;
     }
 
     .story-date {
-        display: none;
+        align-self: center;
+        display: block;
+        justify-self: end;
+        padding: 0.5rem 1rem 0.5rem 0;
+        white-space: nowrap;
     }
 
     .story-summary {
-        border-left-width: 0;
-        padding: 0.5rem 0;
+        border-left: 2px var(--sol-base02) solid;
+        padding: 0.5rem 0 0.5rem 1rem;
+    }
+
+    .story-summary p {
+        margin: 0.25rem 0;
     }
 }
 
