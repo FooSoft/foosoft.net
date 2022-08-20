@@ -359,7 +359,7 @@ kbd {
     }
 
     .story-summary p {
-        margin: 0.25rem 0;
+        margin-bottom: 0;
     }
 }
 
