@@ -343,7 +343,7 @@ kbd {
 .story-date {
     align-self: center;
     justify-self: end;
-    padding-right: 1rem;
+    padding: 0.5rem 1rem 0.5rem 0;
     white-space: nowrap;
 }
 
@@ -354,6 +354,21 @@ kbd {
 
 .story-summary p {
     margin: 0.25rem 0;
+}
+
+@media screen and (max-width: 768px) {
+    .story-list {
+        grid-template-columns: 1fr;
+    }
+
+    .story-date {
+        display: none;
+    }
+
+    .story-summary {
+        border-left-width: 0;
+        padding: 0.5rem 0;
+    }
 }
 
 /*
