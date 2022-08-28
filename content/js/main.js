@@ -48,4 +48,30 @@ function initLightbox() {
     }
 }
 
+function hideBurger() {
+    const burger = document.querySelector('#navbar-burger');
+    if (burger) {
+        burger.checked = false;
+    }
+}
+
+function initBurger() {
+    const section = document.querySelector('section');
+    if (section) {
+        section.addEventListener('click', function() {
+            hideBurger();
+        });
+    }
+
+    const plate = document.querySelector('#navbar-plate');
+    if (plate) {
+        plate.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                hideBurger();
+            }
+        });
+    }
+}
+
 initLightbox();
+initBurger();
