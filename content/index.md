@@ -14,10 +14,10 @@ fictitious corporation. It is a combination of "Foo", a common [placeholder vari
 name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (think some faceless tech giant). Despite
 not being a real corporation, it continues to be a personal brand that I use for many of my projects.
 
-If you have feedback, I can be reached via email at [alex@foosoft.net](mailto:alex@foosoft.net). Please do not ask for
-software support via email, I will not be able to help you. Replies over email are not discoverable by others, leading
-to similar questions being asked repeatedly. I would love to help everyone individually, but unfortunately I no longer
-have the time to do so.
+If you have feedback, I can be reached via email via alex&#64;foosoft.net. Please do not ask for software support via
+email, I will not be able to help you. Replies over email are not discoverable by others, leading to similar questions
+being asked repeatedly. I would love to help everyone individually, but unfortunately I no longer have the time to do
+so.
 
 ![Alex](img/alex.png)
 
