@@ -4,7 +4,7 @@ Summary = "A walkthrough for completely migrating a Neovim configuration from Vi
 Tags = ["guide", "lua", "vim", "vimscript"]
 +++
 
-# Goodbye to Vimscript
+# Saying Goodbye to Vimscript
 
 After using Neovim exclusively for the past several years, I've decided it's finally time to migrate all my
 configuration files from Vimscript to Lua. I no longer wish to remember the syntax peculiarities of an archaic language
