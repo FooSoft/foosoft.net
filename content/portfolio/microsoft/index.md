@@ -20,12 +20,12 @@ In the role of Senior Software Engineer on the GXP team, I design and implement 
 Windows and multiple generations of Xbox consoles. These modules are primarily leveraged by titles to communicate with
 the underlying operating system. The interfaces that I am responsible for perform critical tasks including:
 
-*   Managing global display state, including switching to HDR and DolbyVision when needed.
+*   Managing global display state, including handling HDR and DolbyVision when needed.
 *   Allocation and tracking of in-game users and handling controller association.
-*   Enabling games to seamlessly transfer execution to new processes (often seen in bundles).
+*   Enabling games to seamlessly transfer execution to new processes (as often seen in bundles).
 
 My API ownership includes the responsibility of building and maintaining test coverage, as well as helping ensure that
 our partners are able to accomplish their goals on our platforms. This work often involves communicating directly with
 external developers to diagnose problems without having access to game code (or sometimes even a way to reproduce the
-issue). This experience has done wonders for my "theorycrafting" skills! I have gotten much better at quickly zeroing in
+issue). This experience has done wonders for my theorycrafting skills. I have gotten much better at quickly zeroing in
 on viable solutions despite not always having the luxury to exhaustively inspect a given problem.

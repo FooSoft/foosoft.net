@@ -1,7 +1,7 @@
 +++
 Date = 2022-11-12
 Summary = "Migrating my Neovim configuration from Vimscript to Lua."
-Tags = ["lua", "vim", "vimscript"]
+Tags = ["guide", "lua", "vim", "vimscript"]
 +++
 
 # Goodbye to Vimscript
