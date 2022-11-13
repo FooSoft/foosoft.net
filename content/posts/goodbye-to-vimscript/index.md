@@ -8,7 +8,8 @@ Tags = ["guide", "lua", "vim", "vimscript"]
 
 After using Neovim exclusively for the past several years, I've decided it's finally time to migrate all my
 configuration files from Vimscript to Lua. I no longer wish to remember the syntax peculiarities of an archaic language
-not used anywhere else. Similarly, I can't think of a reason to ever return to vanilla Vim.
+not used anywhere else. Similarly, I can't think of a reason to ever return to vanilla Vim. In this post, I summarize
+what needs to be done to switch to lua for others thinking of taking the dive.
 
 ## File Layout
 
