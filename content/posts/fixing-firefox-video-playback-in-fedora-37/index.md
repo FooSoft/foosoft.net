@@ -1,7 +1,7 @@
 +++
 Date = 2022-11-18
 Summary = "Figuring out how to get Firefox video playback working in Fedora again."
-Tags = ["firefox", "guide", "linux"]
+Tags = ["firefox", "guide", "linux", "web"]
 +++
 
 # Fixing Firefox Video Playback in Fedora 37
