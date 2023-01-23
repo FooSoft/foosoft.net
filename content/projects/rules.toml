@@ -156,3 +156,10 @@ props.Collection = "ProjectsAbandoned"
 props.Description = "Simple versioning file system created for Linux with FUSE."
 props.GitHub = "vfs"
 props.Tags = ["golang", "vfs", "mit license", "research"]
+
+[[apply]]
+accept = ["guid.nvim/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Simply common operations when working with GUIDs in Neovim"
+props.GitHub = "guid.nvim"
+props.Tags = ["extension", "lua", "mit license", "vim"]

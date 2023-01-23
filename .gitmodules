@@ -73,3 +73,6 @@
 [submodule "content/projects/zero-epwing-go"]
 	path = content/projects/zero-epwing-go
 	url = git@github.com:foosoft/zero-epwing-go.git
+[submodule "content/projects/guid.nvim"]
+	path = content/projects/guid.nvim
+	url = git@github.com:FooSoft/guid.nvim
