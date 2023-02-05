@@ -55,12 +55,21 @@ body {
     margin: 0;
 }
 
+p {
+    margin: 1rem, 0, 1rem, 0;
+}
+
 p, li {
     line-height: 150%;
 }
 
 img, iframe {
     max-width: 100%;
+}
+
+hr {
+    border: none;
+    border-bottom: 2px var(--sol-base02) solid;
 }
 
 /*
@@ -123,6 +132,26 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: normal;
     color: var(--sol-base2);
     margin: 0;
+}
+
+h1 + :not(p),
+h2 + :not(p),
+h3 + :not(p),
+h4 + :not(p),
+h5 + :not(p),
+h6 + :not(p) {
+    margin-top: 1rem;
+}
+
+h1 > code,
+h2 > code,
+h3 > code,
+h4 > code,
+h5 > code,
+h5 > code {
+    background-color: var(--sol-base02);
+    border-radius: 0.25rem;
+    padding: 0 0.5rem;
 }
 
 h1 {
