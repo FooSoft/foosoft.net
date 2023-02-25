@@ -33,14 +33,14 @@ props.Tags = ["argwrap", "extension", "mit license", "vim", "vimscript"]
 
 [[apply]]
 accept = ["yomichan/README.md"]
-props.Collection = "ProjectsActive"
+props.Collection = "ProjectsComplete"
 props.Description = "Japanese pop-up dictionary extension for Chrome and Firefox."
 props.GitHub = "yomichan"
 props.Tags = ["anki", "anki-connect", "chrome", "extension", "firefox", "gpl license", "japanese", "web", "yomichan"]
 
 [[apply]]
 accept = ["yomichan-import/README.md"]
-props.Collection = "ProjectsActive"
+props.Collection = "ProjectsComplete"
 props.Description = "External dictionary importer for the Yomichan browser extension."
 props.GitHub = "yomichan-import"
 props.Tags = ["epwing", "golang", "japanese", "mit license", "yomichan", "zero-epwing"]
