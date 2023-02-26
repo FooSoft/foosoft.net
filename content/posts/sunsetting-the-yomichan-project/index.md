@@ -31,9 +31,10 @@ is time to say goodbye.
 
 ## Dear Yomichan Users
 
-Thank you for your support and feedback over all of these years. The extension will remain available and you are free to
-continue using it as long as you find it useful. Web-related technology moves quickly, and I suppose that at some point
-down the road, Yomichan will probably stop working. Please enjoy the extension and related tooling until then!
+Thank you for your support and feedback over all of these years. Yomichan will remain available in the browser extension
+stores indefinitely. You are free to continue using it as long as you find it useful or until you find something better.
+It will never be sold off to run ads and steal your data. Web technology moves quickly, and I suppose that at some point
+Yomichan will probably stop functioning. Please enjoy the extension and related tooling until then!
 
 ## Dear Yomichan Developers
 
