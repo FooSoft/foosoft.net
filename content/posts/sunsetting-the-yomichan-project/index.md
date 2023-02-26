@@ -1,12 +1,12 @@
 +++
 Date = 2023-02-25
-Summary = "Saying goodbye to the Yomichan ecosystem."
+Summary = "Winding down the Yomichan ecosystem after over a decade of development."
 Tags = ["yomichan", "yomichan-import", "zero-epwing", "jmdict", "anki-connect"]
 +++
 
 # Sunsetting the Yomichan Project
 
-Dear Japanese learning friends; after careful consideration, I've made the decision to cease development of
+Fellow Japanese learning friends, after careful consideration, I've made the decision to cease development of
 [Yomichan](/projects/yomichan) and related tools: [Yomichan Import](/projects/yomichan-import),
 [Zero-EPWING](/projects/zero-epwing), and [JMDict](/projects/jmdict). The [Anki-Connect](/projects/anki-connect) project
 continue to be supported for the foreseeable future.
