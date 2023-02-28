@@ -1,7 +1,7 @@
 +++
 Date = 2023-02-25
 Summary = "Winding down the Yomichan ecosystem after over a decade of development."
-Tags = ["yomichan", "yomichan-import", "zero-epwing", "jmdict", "anki-connect"]
+Tags = ["yomichan", "yomichan-import", "zero-epwing", "jmdict"]
 +++
 
 # Sunsetting the Yomichan Project
@@ -27,7 +27,7 @@ remember when the last time I used Yomichan in my browser other than to test cod
 
 I know that I do my best work on open source projects that answer my immediate needs. If I don't make this distinction
 then they just become a second (or third, or fourth...) job. Yomichan no longer meets this criteria for me, and thus it
-is time to say goodbye.
+is time to let go.
 
 ## Dear Yomichan Users
 
