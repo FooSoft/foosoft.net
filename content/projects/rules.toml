@@ -43,7 +43,7 @@ accept = ["yomichan-import/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "External dictionary importer for the Yomichan browser extension."
 props.GitHub = "yomichan-import"
-props.Tags = ["epwing", "golang", "japanese", "mit license", "yomichan", "zero-epwing"]
+props.Tags = ["epwing", "golang", "japanese", "mit license", "yomichan", "yomichan-import", "zero-epwing"]
 
 [[apply]]
 accept = ["ankijoy/README.md"]
