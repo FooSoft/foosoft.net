@@ -122,6 +122,19 @@ section blockquote p {
     padding: 0.1rem 0;
 }
 
+/*
+ * Float
+ */
+
+.float-left {
+    float: left;
+    margin: 0.75rem 0.75rem 0.75rem 0;
+}
+
+.float-right {
+    float: right;
+    margin: 0.75rem 0 0.75rem 0.75rem;
+}
 
 /*
  * Headings

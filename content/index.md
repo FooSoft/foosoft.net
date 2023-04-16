@@ -5,6 +5,8 @@ Layout = "page"
 
 # Readme
 
+<img src="img/alex.png" class="float-right">
+
 Hi, my name is Alexei Yatskov; welcome to my homepage. I am a software engineer living in Washington State, USA. My
 interests include learning about technology, contributing to [open source](/projects), studying the
 [Japanese](/tags/japanese) language, and enjoying nature.
@@ -18,7 +20,5 @@ If you have feedback, I can be reached via email via alex&#64;foosoft.net. Pleas
 email, I will not be able to help you. Replies over email are not discoverable by others, leading to similar questions
 being asked repeatedly. I would love to help everyone individually, but unfortunately I no longer have the time to do
 so.
-
-![Alex](img/alex.png)
 
 よろしくお願いします
