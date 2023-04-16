@@ -128,13 +128,15 @@ section blockquote p {
 
 .float-left {
     float: left;
-    margin: 0.5rem 0.5rem 0.5rem 0;
-    max-width: 50%;
+    margin: 0.25rem 0.5rem 0.25rem 0;
 }
 
 .float-right {
     float: right;
-    margin: 0.5rem 0 0.5rem 0.5rem;
+    margin: 0.25rem 0 0.25rem 0.5rem;
+}
+
+img.float-left, img.float-right {
     max-width: 50%;
 }
 
@@ -143,19 +145,10 @@ section blockquote p {
  */
 
 h1, h2, h3, h4, h5, h6 {
+    color: var(--sol-base2);
     font-family: roboto-slab, serif;
     font-weight: normal;
-    color: var(--sol-base2);
-    margin: 0;
-}
-
-h1 + :not(p),
-h2 + :not(p),
-h3 + :not(p),
-h4 + :not(p),
-h5 + :not(p),
-h6 + :not(p) {
-    margin-top: 1rem;
+    margin: 0 0 1rem 0;
 }
 
 h1 {
@@ -256,7 +249,7 @@ kbd {
  */
 
 .tag-list {
-    margin: 0.25rem 0 0.25rem 0;
+    margin: -0.75rem 0 0.25rem 0;
 }
 
 .tag {
