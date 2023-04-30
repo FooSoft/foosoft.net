@@ -19,12 +19,19 @@ into the action adventure genre, and follows the storyline of the Disney movie. 
 campaign, this title features a co-op multi-player mode and three mini-games: *Walk the Plank*, *Shoot the Monkey*, and
 *Boom Barge*.
 
+<div class="split">
+<img src="img/poc-dmc.png" alt>
+<div class="split-trim">
+
 *   Implementing all of the game's world objects: pickups, breakables, obstacles, and puzzle elements.
 *   Adding bone-based paper-dolling support (e.g. having Jack Sparrow wear a hat and wield a sword).
 *   Programming the three of the mini-games included in the title (single and multi-player modes).
 *   Designing and implementing the AI for several unconventional enemies and bosses.
 *   Defining and implementing the studio's first fixed rail camera system (which included various effects).
 *   Implementing scripting support for most of the game's features (triggers, object placement, event hooks).
+
+</div>
+</div>
 
 ## Pirates of the Caribbean: At World's End
 
@@ -34,12 +41,19 @@ platforming than its predecessor (hooking, sidling, rope swinging, climbing, etc
 Dice* and *Dueling* (which made heavy use of the Nintendo DS touch screen). Although this title did not feature a co-op
 mode, both of the minigames had multiplayer capability for local wireless play.
 
+<div class="split">
+<img src="img/poc-awe.png" alt>
+<div class="split-trim">
+
 *   Implementing the majority of world objects used in the game - pickups, breakables, obstacles and puzzle elements.
 *   Programming platforming mechanics such as ledge grab, sidle and climbing with respect to BSP and scripting constraints.
 *   Implementing the *Touch Screen Dueling* mechanic, including custom boss AI behavior and multiplayer functionality.
 *   Developing the enemy AI (behaviors and actions) for the game's adventure mode, including waypointless pathfinding.
 *   Implementation of the game's multiplayer lobbies, player matching, and *download and play* functionality.
 *   Design and programming of a versatile damage system for combat in the adventure mode.
+
+</div>
+</div>
 
 ## Studio Tools and Support
 
@@ -54,8 +68,15 @@ on up to that point, with the renderer being based on the Managed DirectX wrappe
 student. As time went on, Quintessence evolved into a sophisticated tool for design, being adaptable both specific
 project needs and personal preferences.
 
+<div class="split">
+<img src="img/quintessence.png" alt>
+<div class="split-trim">
+
 *   Implementing large portions of the tool's UI with .NET Windows Forms.
 *   Adding Visual Source Safe integration to simplify user-end source control tasks.
 *   Developing various DirectX world drawing and camera features to make Quintessence easier to use.
 *   Working on command line support for managing and exporting intermediate map formats to raw ROM data.
 *   Participating in requirement gathering and support roles with designers to improve the tool.
+
+</div>
+</div>

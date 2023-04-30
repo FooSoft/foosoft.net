@@ -27,6 +27,10 @@ working with my coworkers to help see it become an award winning, best selling r
 application stack for many years was an incredible learning experience for me; I acquired countless skills that shaped
 my career as a software engineer.
 
+<div class="split">
+<img src="img/gw2.png" alt>
+<div class="split-trim">
+
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
 *   Tools for environment art and designer content pipelines.
@@ -35,6 +39,9 @@ my career as a software engineer.
 *   In-game web browser integration for auction house and gem shop.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
+
+</div>
+</div>
 
 ## Unreleased Title
 
