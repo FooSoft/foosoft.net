@@ -21,7 +21,7 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 
 <div class="split">
 <img src="img/poc-dmc.png" alt>
-<div class="split-trim">
+<div class="split-item">
 
 *   Implementing all of the game's world objects: pickups, breakables, obstacles, and puzzle elements.
 *   Adding bone-based paper-dolling support (e.g. having Jack Sparrow wear a hat and wield a sword).
@@ -43,7 +43,7 @@ mode, both of the minigames had multiplayer capability for local wireless play.
 
 <div class="split">
 <img src="img/poc-awe.png" alt>
-<div class="split-trim">
+<div class="split-item">
 
 *   Implementing the majority of world objects used in the game - pickups, breakables, obstacles and puzzle elements.
 *   Programming platforming mechanics such as ledge grab, sidle and climbing with respect to BSP and scripting constraints.
@@ -70,7 +70,7 @@ project needs and personal preferences.
 
 <div class="split">
 <img src="img/quintessence.png" alt>
-<div class="split-trim">
+<div class="split-item">
 
 *   Implementing large portions of the tool's UI with .NET Windows Forms.
 *   Adding Visual Source Safe integration to simplify user-end source control tasks.

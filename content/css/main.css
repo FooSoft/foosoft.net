@@ -72,6 +72,11 @@ hr {
     border-bottom: 2px var(--sol-base02) solid;
 }
 
+ul {
+    padding-left: 2rem;
+}
+
+
 /*
  * Section
  */
@@ -473,21 +478,14 @@ kbd {
     .split {
         align-items: flex-start;
         display: flex;
+        gap: 1rem;
     }
 
-    .split-trim {
-        margin: 0 1rem 0 1rem;
-    }
-
-    .split-trim > ul {
-        padding-left: 1rem;
-    }
-
-    .split-trim > *:first-child {
+    .split-item > *:first-child {
         margin-top: 0;
     }
 
-    .split-trim > *:last-child {
+    .split-item > *:last-child {
         margin-bottom: 0;
     }
 }

@@ -29,7 +29,7 @@ my career as a software engineer.
 
 <div class="split">
 <img src="img/gw2.png" alt>
-<div class="split-trim">
+<div class="split-item">
 
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
