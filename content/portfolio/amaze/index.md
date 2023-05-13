@@ -6,16 +6,16 @@ Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
 
 # Amaze Entertainment
 
-While at [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment), I worked with small teams of two to
+While at [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment), I worked on small teams of two to
 three programmers to develop six [Nintendo DS](https://en.wikipedia.org/wiki/Nintendo_DS) titles, including several
-well-known Disney licenses. I communicated directly with designers and artists to iterate on new game features and
-tools. Unexpectedly, the fledgling DirectX game engine I developed for a college course became the foundation of a
+popular Disney licenses. I communicated directly with designers and artists to iterate on new game features and tools.
+Unexpectedly, the fledgling DirectX game engine I developed for a college course grew to be the foundation of a
 studio-wide content editor.
 
 ## Pirates of the Caribbean: Dead Man's Chest
 
-Pirates of the Caribbean: Dead Man's Chest is the first commercial title I've worked on at Amaze Entertainment. It falls
-into the action adventure genre, and follows the storyline of the Disney movie. In addition to the main single-player
+Pirates of the Caribbean: Dead Man's Chest is the first commercial title I developed at Amaze Entertainment. It is an
+action adventure game and closely follows the storyline of the Disney movie. In addition to the main single-player
 campaign, this title features a co-op multi-player mode and three mini-games: *Walk the Plank*, *Shoot the Monkey*, and
 *Boom Barge*.
 
@@ -23,34 +23,34 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 <img src="img/poc-dmc.png" alt>
 <div class="split-item">
 
-*   Implementing all of the game's world objects: pickups, breakables, obstacles, and puzzle elements.
-*   Adding bone-based paper-dolling support (e.g. having Jack Sparrow wear a hat and wield a sword).
-*   Programming the three of the mini-games included in the title (single and multi-player modes).
-*   Designing and implementing the AI for several unconventional enemies and bosses.
-*   Defining and implementing the studio's first fixed rail camera system (which included various effects).
-*   Implementing scripting support for most of the game's features (triggers, object placement, event hooks).
+*   World objects including powerups, breakables, obstacles, and puzzle elements.
+*   Paper-dolling system which allowed players and enemies to wield equipment.
+*   Minigame implementation featuring single-player and multiplayer game modes.
+*   AI design and implementation for the game's unique enemies and bosses.
+*   Camera effect and rail system used throughout the adventure mode.
+*   Scripting support for in-game triggers, object, and events.
 
 </div>
 </div>
 
 ## Pirates of the Caribbean: At World's End
 
-Pirates of the Caribbean: At World's End is a sequel to the previous Pirates game I've worked on at Amaze Entertainment,
-and follows the plot of the Disney movie. This game, while still action adventure, featured significantly more
-platforming than its predecessor (hooking, sidling, rope swinging, climbing, etc., as well as two new minigames: *Liar's
-Dice* and *Dueling* (which made heavy use of the Nintendo DS touch screen). Although this title did not feature a co-op
-mode, both of the minigames had multiplayer capability for local wireless play.
+Pirates of the Caribbean: At World's End is the sequel to Pirates of the Caribbean: Dead Man's Chest, the previous game
+that I worked on at Amaze. This game featured significantly improved platforming features such as hooking, sidling, rope
+swinging, and climbing. Two new minigames: *Liar's Dice* and *Dueling* (which made clever use of the Nintendo DS touch
+screen) were also introduced here. Although this title did not feature a co-op mode, both of the minigames had
+multiplayer capability for local wireless play.
 
 <div class="split">
 <img src="img/poc-awe.png" alt>
 <div class="split-item">
 
-*   Implementing the majority of world objects used in the game - pickups, breakables, obstacles and puzzle elements.
-*   Programming platforming mechanics such as ledge grab, sidle and climbing with respect to BSP and scripting constraints.
-*   Implementing the *Touch Screen Dueling* mechanic, including custom boss AI behavior and multiplayer functionality.
-*   Developing the enemy AI (behaviors and actions) for the game's adventure mode, including waypointless pathfinding.
-*   Implementation of the game's multiplayer lobbies, player matching, and *download and play* functionality.
-*   Design and programming of a versatile damage system for combat in the adventure mode.
+*   World objects including pickups, breakables, obstacles, and puzzle elements.
+*   Map geometry traversal abilities such as ledge grab, sidle, and climbing.
+*   Touch Screen Dueling game mode, including unique bosses and multiplayer.
+*   Enemy AI behavior and actions; navigation using waypointless pathfinding.
+*   Multiplayer lobbies, player matching, and the download and play feature.
+*   Versatile damage system which included various unique status effects.
 
 </div>
 </div>
@@ -72,11 +72,11 @@ project needs and personal preferences.
 <img src="img/quintessence.png" alt>
 <div class="split-item">
 
-*   Implementing large portions of the tool's UI with .NET Windows Forms.
-*   Adding Visual Source Safe integration to simplify user-end source control tasks.
-*   Developing various DirectX world drawing and camera features to make Quintessence easier to use.
-*   Working on command line support for managing and exporting intermediate map formats to raw ROM data.
-*   Participating in requirement gathering and support roles with designers to improve the tool.
+*   Main tool UI in .NET Windows Forms.
+*   Visual Source Safe integration.
+*   DirectX drawing and camera features.
+*   Exporting map formats to raw ROM data.
+*   Requirement gathering and user support.
 
 </div>
 </div>
