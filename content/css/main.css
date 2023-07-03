@@ -249,6 +249,10 @@ kbd {
     white-space: nowrap;
 }
 
+.tag::before {
+    content: '#';
+}
+
 .tag:hover {
     background-color: var(--sol-base02-hi);
     color: var(--sol-base1-hi);
