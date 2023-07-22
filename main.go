@@ -92,7 +92,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	}
 
 	feedConfig := syndicate.FeedConfig{
-		Title:       "Foosoft Productions",
+		Title:       "FooSoft Productions",
 		Url:         "https://foosoft.net",
 		AuthorName:  "Alex Yatskov",
 		AuthorEmail: "alex@foosoft.net",
