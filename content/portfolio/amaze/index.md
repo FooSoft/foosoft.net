@@ -20,8 +20,11 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 *Boom Barge*.
 
 <div class="split">
-<img src="img/poc-dmc.png" alt>
-<div class="split-item">
+
+![](img/poc-dmc.png)
+
+</div>
+<div class="split">
 
 *   World objects including powerups, breakables, obstacles, and puzzle elements.
 *   Paper-dolling system which allowed players and enemies to wield equipment.
@@ -30,7 +33,6 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 *   Camera effect and rail system used throughout the adventure mode.
 *   Scripting support for in-game triggers, object, and events.
 
-</div>
 </div>
 
 ## Pirates of the Caribbean: At World's End
@@ -42,8 +44,11 @@ screen) were also introduced here. Although this title did not feature a co-op m
 multiplayer capability for local wireless play.
 
 <div class="split">
-<img src="img/poc-awe.png" alt>
-<div class="split-item">
+
+![](img/poc-awe.png)
+
+</div>
+<div class="split">
 
 *   World objects including pickups, breakables, obstacles, and puzzle elements.
 *   Map geometry traversal abilities such as ledge grab, sidle, and climbing.
@@ -52,7 +57,6 @@ multiplayer capability for local wireless play.
 *   Multiplayer lobbies, player matching, and the download and play feature.
 *   Versatile damage system which included various unique status effects.
 
-</div>
 </div>
 
 ## Studio Tools and Support
@@ -69,8 +73,11 @@ student. As time went on, Quintessence evolved into a sophisticated tool for des
 project needs and personal preferences.
 
 <div class="split">
-<img src="img/quintessence.png" alt>
-<div class="split-item">
+
+![](img/quintessence.png)
+
+</div>
+<div class="split">
 
 *   Main tool UI in .NET Windows Forms.
 *   Visual Source Safe integration.
@@ -78,5 +85,4 @@ project needs and personal preferences.
 *   Exporting map formats to raw ROM data.
 *   Requirement gathering and user support.
 
-</div>
 </div>

@@ -478,18 +478,7 @@ kbd {
     text-transform: capitalize;
 }
 
-@media screen and (min-width: 769px) {
-    .split {
-        align-items: flex-start;
-        display: flex;
-        gap: 1rem;
-    }
-
-    .split-item > *:first-child {
-        margin-top: 0;
-    }
-
-    .split-item > *:last-child {
-        margin-bottom: 0;
-    }
+.split {
+    display: inline-block;
+    vertical-align: top;
 }

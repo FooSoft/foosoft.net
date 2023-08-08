@@ -28,8 +28,11 @@ application stack for many years was an incredible learning experience for me; I
 my career as a software engineer.
 
 <div class="split">
-<img src="img/gw2.png" alt>
-<div class="split-item">
+
+![](img/gw2.png)
+
+</div>
+<div class="split">
 
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
@@ -40,7 +43,6 @@ my career as a software engineer.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
 
-</div>
 </div>
 
 ## Unreleased Title

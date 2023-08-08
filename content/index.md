@@ -5,9 +5,6 @@ Layout = "page"
 
 # Readme
 
-<div class="split">
-<div class="split-item">
-
 Hi, my name is Alexei Yatskov; welcome to my homepage. I am a software engineer living in Washington State, USA. My
 interests include learning about technology, contributing to [open source](/projects), studying the
 [Japanese](/tags/japanese) language, and enjoying nature.
@@ -22,8 +19,6 @@ email, I will not be able to help you. Replies over email are not discoverable b
 being asked repeatedly. I would love to help everyone individually, but unfortunately I no longer have the time to do
 so.
 
-</div>
-<img src="img/alex.png" alt>
-</div>
+![](img/alex.png)
 
 よろしくお願いします
