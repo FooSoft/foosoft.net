@@ -97,14 +97,13 @@ type builder struct {
 
 func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	startTime := time.Now()
-	log.Print("building site...")
 
-	gm := goldmark.New(
-		goldmark.WithExtensions(extension.GFM, extension.Typographer),
-		goldmark.WithParserOptions(parser.WithAutoHeadingID()),
-		goldmark.WithRendererOptions(html.WithUnsafe()),
-		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("solarized-dark"))),
-	)
+	log.Print("building site...")
+	defer func() {
+		log.Printf("completed in %f sec", time.Since(startTime).Seconds())
+	}()
+
+	baseUrl := "https://foosoft.net"
 
 	tagMeta := map[string]any{
 		"Area":   "tags",
@@ -130,7 +129,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 
 	feedConfig := syndicate.FeedConfig{
 		Title:       "FooSoft Productions",
-		Url:         "https://foosoft.net",
+		Url:         baseUrl,
 		AuthorName:  "Alex Yatskov",
 		AuthorEmail: "alex@foosoft.net",
 		RssPath:     "feeds/posts.xml",
@@ -143,6 +142,13 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 			ContentFromFile: true,
 		},
 	}
+
+	gm := goldmark.New(
+		goldmark.WithExtensions(extension.GFM, extension.Typographer),
+		goldmark.WithParserOptions(parser.WithAutoHeadingID()),
+		goldmark.WithRendererOptions(html.WithUnsafe()),
+		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("solarized-dark"))),
+	)
 
 	collectionComparer := func(i, j *goldsmith.File) bool {
 		if iData, iOk := i.Prop("Date"); iOk {
@@ -160,7 +166,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		return strings.Compare(i.Path(), j.Path()) < 0
 	}
 
-	baseUrl := "https://foosoft.net"
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
@@ -193,8 +198,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	for _, err := range errs {
 		log.Print(err)
 	}
-
-	log.Printf("completed in %f sec", time.Since(startTime).Seconds())
 }
 
 func main() {
