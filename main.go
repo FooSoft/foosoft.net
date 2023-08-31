@@ -1,11 +1,14 @@
 package main
 
 import (
+	"bytes"
 	"flag"
 	"fmt"
+	"io"
 	"log"
 	"path"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"time"
 
@@ -36,21 +39,58 @@ import (
 	"github.com/yuin/goldmark/renderer/html"
 )
 
-type renamer struct{}
+type indexRenamer struct{}
 
-func (*renamer) Name() string {
-	return "renamer"
+func (*indexRenamer) Name() string {
+	return "indexRenamer"
 }
 
-func (*renamer) Initialize(context *goldsmith.Context) error {
+func (*indexRenamer) Initialize(context *goldsmith.Context) error {
 	context.Filter(wildcard.New("**/README.md"))
 	return nil
 }
 
-func (*renamer) Process(context *goldsmith.Context, inputFile *goldsmith.File) error {
+func (*indexRenamer) Process(context *goldsmith.Context, inputFile *goldsmith.File) error {
 	dir := path.Dir(inputFile.Path())
 	inputFile.Rename(path.Join(dir, "index.md"))
 	context.DispatchFile(inputFile)
+	return nil
+}
+
+type titleFixer struct {
+	titleExp *regexp.Regexp
+}
+
+func (*titleFixer) Name() string {
+	return "titleFixer"
+}
+
+func (self *titleFixer) Initialize(context *goldsmith.Context) error {
+	self.titleExp = regexp.MustCompile(`(?m)^\s*#([^#].*)$`)
+	context.Filter(wildcard.New("**/*.md"))
+	return nil
+}
+
+func (self *titleFixer) Process(context *goldsmith.Context, inputFile *goldsmith.File) error {
+	var inputData bytes.Buffer
+	if _, err := io.Copy(&inputData, inputFile); err != nil {
+		return err
+	}
+
+	if titleMatch := self.titleExp.FindSubmatch(inputData.Bytes()); titleMatch != nil {
+		fixedData := bytes.NewReader(self.titleExp.ReplaceAll(inputData.Bytes(), nil))
+		if fixedFile, err := context.CreateFileFromReader(inputFile.Path(), fixedData); err == nil {
+			fixedFile.SetProp("Title", strings.TrimSpace(string(titleMatch[1])))
+			fixedFile.CopyProps(inputFile)
+			context.DispatchFile(fixedFile)
+		} else {
+			return err
+		}
+
+	} else {
+		context.DispatchFile(inputFile)
+	}
+
 	return nil
 }
 
@@ -158,7 +198,8 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Cache(cacheDir).
 		Clean(true).
 		Chain(rule.New()).
-		Chain(new(renamer)).
+		Chain(new(indexRenamer)).
+		Chain(new(titleFixer)).
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(document.New(titleBuilder)).
