@@ -106,16 +106,16 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("solarized-dark"))),
 	)
 
-	tagMeta := map[string]interface{}{
+	tagMeta := map[string]any{
 		"Area":   "tags",
 		"Layout": "tag",
 	}
 
-	indexMeta := map[string]interface{}{
+	indexMeta := map[string]any{
 		"Layout": "index",
 	}
 
-	forwardMeta := map[string]interface{}{
+	forwardMeta := map[string]any{
 		"Layout": "forward",
 		"Title":  "File Moved",
 	}
