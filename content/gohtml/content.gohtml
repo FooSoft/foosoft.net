@@ -1,6 +1,5 @@
 {{define "page"}}
 {{template "header" .}}
-{{template "title" .}}
 
 {{.Props.Content}}
 
@@ -10,7 +9,6 @@
 
 {{define "forward"}}
 {{template "header" .}}
-{{template "title" .}}
 
 <p>The requested file has been moved to a <a href="{{.Props.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
 
@@ -34,7 +32,6 @@
 
 {{define "tags"}}
 {{template "header" .}}
-{{template "title" .}}
 
 {{.Props.Content}}
 
@@ -82,7 +79,6 @@
 
 {{define "posts"}}
 {{template "header" .}}
-{{template "title" .}}
 
 {{.Props.Content}}
 
@@ -93,7 +89,6 @@
 
 {{define "portfolio"}}
 {{template "header" .}}
-{{template "title" .}}
 
 {{.Props.Content}}
 
@@ -104,7 +99,6 @@
 
 {{define "projects"}}
 {{template "header" .}}
-{{template "title" .}}
 
 {{.Props.Content}}
 <h2>Active</h2>

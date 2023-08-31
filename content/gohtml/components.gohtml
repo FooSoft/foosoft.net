@@ -27,11 +27,8 @@
             {{template "github" .}}
         </header>
         <section>
-{{end}}
-
-
-{{define "lightbox"}}
-<div id="lightbox" tabindex="0" class="hidden"></div>
+        {{template "title" .}}
+        {{template "tag-list" .}}
 {{end}}
 
 
@@ -54,6 +51,11 @@
 {{end}}
 
 
+{{define "lightbox"}}
+<div id="lightbox" tabindex="0" class="hidden"></div>
+{{end}}
+
+
 {{define "github"}}
 {{if .Props.GitHub}}
 <a href="https://github.com/FooSoft/{{.Props.GitHub}}" class="github-corner" aria-label="View source on GitHub">
@@ -68,8 +70,7 @@
 
 
 {{define "title"}}
-<h1>{{.Props.Title}}</h1>
-{{template "tag-list" .}}
+{{if .Props.Title}}<h1>{{.Props.Title}}</h1>{{end}}
 {{end}}
 
 
