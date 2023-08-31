@@ -1,7 +1,7 @@
 {{define "page"}}
 {{template "header" .}}
+{{template "title" .}}
 
-<h1>{{.Props.Title}}</h1>
 {{.Props.Content}}
 
 {{template "footer" .}}
@@ -10,8 +10,8 @@
 
 {{define "forward"}}
 {{template "header" .}}
+{{template "title" .}}
 
-<h1>{{.Props.Title}}</h1>
 <p>The requested file has been moved to a <a href="{{.Props.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
 
 {{template "footer" .}}
@@ -34,8 +34,8 @@
 
 {{define "tags"}}
 {{template "header" .}}
+{{template "title" .}}
 
-<h1>{{.Props.Title}}</h1>
 {{.Props.Content}}
 
 <ul>
@@ -82,30 +82,30 @@
 
 {{define "posts"}}
 {{template "header" .}}
+{{template "title" .}}
 
-<h1>{{.Props.Title}}</h1>
 {{.Props.Content}}
-{{template "story-list" .Props.Groups.posts}}
 
+{{template "story-list" .Props.Groups.posts}}
 {{template "footer" .}}
 {{end}}
 
 
 {{define "portfolio"}}
 {{template "header" .}}
+{{template "title" .}}
 
-<h1>{{.Props.Title}}</h1>
 {{.Props.Content}}
-{{template "story-list" .Props.Groups.portfolio}}
 
+{{template "story-list" .Props.Groups.portfolio}}
 {{template "footer" .}}
 {{end}}
 
 
 {{define "projects"}}
 {{template "header" .}}
+{{template "title" .}}
 
-<h1>{{.Props.Title}}</h1>
 {{.Props.Content}}
 <h2>Active</h2>
 <p>These projects are ready to be used, but are still under active development.</p>

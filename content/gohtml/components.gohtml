@@ -67,6 +67,12 @@
 {{end}}
 
 
+{{define "title"}}
+<h1>{{.Props.Title}}</h1>
+{{template "tag-list" .}}
+{{end}}
+
+
 {{define "tag-list"}}
 {{if .Props.TagState.CurrentTags}}
 <div class="tag-list">

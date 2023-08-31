@@ -3,7 +3,6 @@ package main
 import (
 	"bytes"
 	"flag"
-	"fmt"
 	"io"
 	"log"
 	"path"
@@ -19,7 +18,6 @@ import (
 	"foosoft.net/projects/goldsmith-components/filters/wildcard"
 	"foosoft.net/projects/goldsmith-components/plugins/absolute"
 	"foosoft.net/projects/goldsmith-components/plugins/collection"
-	"foosoft.net/projects/goldsmith-components/plugins/document"
 	"foosoft.net/projects/goldsmith-components/plugins/forward"
 	"foosoft.net/projects/goldsmith-components/plugins/frontmatter"
 	"foosoft.net/projects/goldsmith-components/plugins/index"
@@ -31,7 +29,6 @@ import (
 	"foosoft.net/projects/goldsmith-components/plugins/syndicate"
 	"foosoft.net/projects/goldsmith-components/plugins/tags"
 	"foosoft.net/projects/goldsmith-components/plugins/thumbnail"
-	"github.com/PuerkitoBio/goquery"
 	"github.com/yuin/goldmark"
 	highlighting "github.com/yuin/goldmark-highlighting"
 	"github.com/yuin/goldmark/extension"
@@ -163,36 +160,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		return strings.Compare(i.Path(), j.Path()) < 0
 	}
 
-	titleBuilder := func(file *goldsmith.File, doc *goquery.Document) error {
-		if _, ok := file.Prop("Title"); !ok {
-			file.SetProp("Title", doc.Find("h1").First().Text())
-		}
-
-		return nil
-	}
-
-	tagBuilder := func(file *goldsmith.File, doc *goquery.Document) error {
-		tagStateTemp, ok := file.Prop("TagState")
-		if !ok {
-			return nil
-		}
-
-		tagState, ok := tagStateTemp.(*tags.TagState)
-		if !ok || len(tagState.CurrentTags) == 0 {
-			return nil
-		}
-
-		var builder strings.Builder
-		builder.WriteString("<div class=\"tag-list\">")
-		for _, tag := range tagState.CurrentTags {
-			builder.WriteString(fmt.Sprintf("<a class=\"tag\" href=\"/%s\">%s</a> ", tag.IndexFile.Dir(), tag.RawName))
-		}
-		builder.WriteString("</div>")
-
-		doc.Find("h1").First().AfterHtml(builder.String())
-		return nil
-	}
-
 	baseUrl := "https://foosoft.net"
 	errs := goldsmith.Begin(contentDir).
 		Cache(cacheDir).
@@ -202,7 +169,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(new(titleFixer)).
 		Chain(frontmatter.New()).
 		Chain(markdown.NewWithGoldmark(gm)).
-		Chain(document.New(titleBuilder)).
 		FilterPush(condition.New(!self.dev)).
 		Chain(absolute.New().BaseUrl(baseUrl)).
 		Chain(minify.New()).
@@ -215,7 +181,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(tags.New().IndexMeta(tagMeta)).
 		Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
 		Chain(layout.New()).
-		Chain(document.New(tagBuilder)).
 		Chain(thumbnail.New().Style(thumbnail.Crop)).
 		FilterPush(condition.New(self.dev)).
 		Chain(livejs.New()).
