@@ -79,7 +79,7 @@ func (self *titleFixer) Process(context *goldsmith.Context, inputFile *goldsmith
 		if fixedFile, err := context.CreateFileFromReader(inputFile.Path(), fixedData); err == nil {
 			fixedFile.SetProp("Title", strings.TrimSpace(string(titleMatch[1])))
 			fixedFile.CopyProps(inputFile)
-			context.DispatchFile(fixedFile)
+			context.DispatchAndCacheFile(fixedFile, inputFile)
 		} else {
 			return err
 		}
