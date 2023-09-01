@@ -12,29 +12,6 @@ popular Disney licenses. I communicated directly with designers and artists to i
 Unexpectedly, the fledgling DirectX game engine I developed for a college course grew to be the foundation of a
 studio-wide content editor.
 
-## Pirates of the Caribbean: Dead Man's Chest
-
-Pirates of the Caribbean: Dead Man's Chest is the first commercial title I developed at Amaze Entertainment. It is an
-action adventure game and closely follows the storyline of the Disney movie. In addition to the main single-player
-campaign, this title features a co-op multi-player mode and three mini-games: *Walk the Plank*, *Shoot the Monkey*, and
-*Boom Barge*.
-
-<div class="split">
-
-![](img/poc-dmc.png)
-
-</div>
-<div class="split">
-
-*   World objects including powerups, breakables, obstacles, and puzzle elements.
-*   Paper-dolling system which allowed players and enemies to wield equipment.
-*   Minigame implementation featuring single-player and multiplayer game modes.
-*   AI design and implementation for the game's unique enemies and bosses.
-*   Camera effect and rail system used throughout the adventure mode.
-*   Scripting support for in-game triggers, object, and events.
-
-</div>
-
 ## Pirates of the Caribbean: At World's End
 
 Pirates of the Caribbean: At World's End is the sequel to Pirates of the Caribbean: Dead Man's Chest, the previous game
@@ -56,6 +33,29 @@ multiplayer capability for local wireless play.
 *   Enemy AI behavior and actions; navigation using waypointless pathfinding.
 *   Multiplayer lobbies, player matching, and the download and play feature.
 *   Versatile damage system which included various unique status effects.
+
+</div>
+
+## Pirates of the Caribbean: Dead Man's Chest
+
+Pirates of the Caribbean: Dead Man's Chest is the first commercial title I developed at Amaze Entertainment. It is an
+action adventure game and closely follows the storyline of the Disney movie. In addition to the main single-player
+campaign, this title features a co-op multi-player mode and three mini-games: *Walk the Plank*, *Shoot the Monkey*, and
+*Boom Barge*.
+
+<div class="split">
+
+![](img/poc-dmc.png)
+
+</div>
+<div class="split">
+
+*   World objects including powerups, breakables, obstacles, and puzzle elements.
+*   Paper-dolling system which allowed players and enemies to wield equipment.
+*   Minigame implementation featuring single-player and multiplayer game modes.
+*   AI design and implementation for the game's unique enemies and bosses.
+*   Camera effect and rail system used throughout the adventure mode.
+*   Scripting support for in-game triggers, object, and events.
 
 </div>
 

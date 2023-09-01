@@ -12,6 +12,20 @@ for the unannounced sequel to [Guild Wars](https://en.wikipedia.org/wiki/Guild_W
 post-launch improvements. Several years later, I briefly left ArenaNet to study abroad in Japan. Upon returning to the
 United States, I joined up again to build out core technology for an exciting exciting new title.
 
+## Unreleased Title
+
+Given the title of *Programmer at Large*, I had the latitude and trust of my employer to work on engine features that I
+identified as being important to the project. One of my overarching responsibilities became rearchitecting an existing
+codebase to support very large streaming worlds, which have never been seen in the Guild Wars franchise. This complex
+and far-reaching task gave me the opportunity to engineer multiple systems of which I am very proud to this day.
+
+*   Game object streaming for vast, open worlds within an existing engine.
+*   Sparse database for storing and asynchronously retrieving millions of objects.
+*   Utility for automatically baking individually authored maps into a continuous world.
+*   Asynchronous broad phase system for graphics, audio, streaming, and game systems.
+*   Archive format with per-structure versioning, JSON round-tripping, and viewer.
+*   Data visualizers to facilitate debugging and performance optimization.
+
 ## Guild Wars 2
 
 Despite having just shipped the final expansion, [Guild Wars: Eye of the
@@ -44,17 +58,3 @@ my career as a software engineer.
 *   Web-based build monitoring and management tool.
 
 </div>
-
-## Unreleased Title
-
-Given the title of *Programmer at Large*, I had the latitude and trust of my employer to work on engine features that I
-identified as being important to the project. One of my overarching responsibilities became rearchitecting an existing
-codebase to support very large streaming worlds, which have never been seen in the Guild Wars franchise. This complex
-and far-reaching task gave me the opportunity to engineer multiple systems of which I am very proud to this day.
-
-*   Game object streaming for vast, open worlds within an existing engine.
-*   Sparse database for storing and asynchronously retrieving millions of objects.
-*   Utility for automatically baking individually authored maps into a continuous world.
-*   Asynchronous broad phase system for graphics, audio, streaming, and game systems.
-*   Archive format with per-structure versioning, JSON round-tripping, and viewer.
-*   Data visualizers to facilitate debugging and performance optimization.
