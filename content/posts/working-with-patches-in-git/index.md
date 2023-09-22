@@ -19,6 +19,8 @@ $ git init adder
 Now let's add `main.py` the file containing the full source of our application:
 
 ```python
+#!/usr/bin/env python
+
 import os
 import sys
 
@@ -55,6 +57,8 @@ def info(msg):
 We must also update the existing `main.py` file to call into this library:
 
 ```python
+#!/usr/bin/env python
+
 import os
 import sys
 import logging
