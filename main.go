@@ -75,7 +75,16 @@ func (self *titleFixer) Process(context *goldsmith.Context, inputFile *goldsmith
 	}
 
 	if titleMatch := self.titleExp.FindSubmatch(inputData.Bytes()); titleMatch != nil {
-		fixedData := bytes.NewReader(self.titleExp.ReplaceAll(inputData.Bytes(), nil))
+		var replaced bool
+		fixedData := bytes.NewReader(self.titleExp.ReplaceAllFunc(inputData.Bytes(), func(data []byte) []byte {
+			if replaced {
+				return data
+			} else {
+				replaced = true
+				return nil
+			}
+		}))
+
 		if fixedFile, err := context.CreateFileFromReader(inputFile.Path(), fixedData); err == nil {
 			fixedFile.SetProp("Title", strings.TrimSpace(string(titleMatch[1])))
 			fixedFile.CopyProps(inputFile)
