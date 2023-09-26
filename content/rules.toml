@@ -1,5 +1,6 @@
 [[drop]]
 reject = [
+    "**/.htaccess",
     "**/README.md",
     "**/dl/**/*.json",
     "**/dl/**/*.pdf",
@@ -27,7 +28,7 @@ reject = [
 [[drop]]
 accept = [
     "**/*-thumb.png",
-    "**/.*/**",
+    "**/.git/**",
     "**/basic/**",
     "**/bootstrap/**",
     "**/testdata/**",
