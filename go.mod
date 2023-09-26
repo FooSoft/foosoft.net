@@ -1,4 +1,4 @@
-module github.com/FooSoft/foosoft.net
+module foosoft.net
 
 go 1.18
 
