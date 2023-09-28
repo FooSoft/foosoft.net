@@ -1,81 +1,81 @@
 [submodule "content/projects/anki-connect/anki-connect"]
 	path = content/projects/anki-connect
-	url = git@github.com:FooSoft/anki-connect
+	url = http://armitage.local:3000/alex/anki-connect.git
 [submodule "content/projects/goldsmith/git"]
 	path = content/projects/goldsmith
-	url = git@github.com:FooSoft/goldsmith
+	url = http://armitage.local:3000/alex/goldsmith.git
 [submodule "content/projects/mangle/git"]
 	path = content/projects/mangle
-	url = git@github.com:FooSoft/mangle
+	url = http://armitage.local:3000/alex/mangle.git
 [submodule "content/projects/metacall/git"]
 	path = content/projects/metacall
-	url = git@github.com:FooSoft/metacall
+	url = http://armitage.local:3000/alex/metacall.git
 [submodule "content/projects/scrawl/git"]
 	path = content/projects/scrawl
-	url = git@github.com:FooSoft/scrawl
+	url = http://armitage.local:3000/alex/scrawl.git
 [submodule "content/projects/vim-argwrap/git"]
 	path = content/projects/vim-argwrap
-	url = git@github.com:FooSoft/vim-argwrap
+	url = http://armitage.local:3000/alex/vim-argwrap.git
 [submodule "content/projects/yomichan-import/git"]
 	path = content/projects/yomichan-import
-	url = git@github.com:FooSoft/yomichan-import
+	url = http://armitage.local:3000/alex/yomichan-import.git
 [submodule "content/projects/hlm2-wad-extract/git"]
 	path = content/projects/hlm2-wad-extract
-	url = git@github.com:FooSoft/hlm2-wad-extract
+	url = http://armitage.local:3000/alex/hlm2-wad-extract.git
 [submodule "content/projects/jmdict/git"]
 	path = content/projects/jmdict
-	url = git@github.com:FooSoft/jmdict
+	url = http://armitage.local:3000/alex/jmdict.git
 [submodule "content/projects/md2vim/git"]
 	path = content/projects/md2vim
-	url = git@github.com:FooSoft/md2vim
+	url = http://armitage.local:3000/alex/md2vim.git
 [submodule "content/projects/moonfall/git"]
 	path = content/projects/moonfall
-	url = git@github.com:FooSoft/moonfall
+	url = http://armitage.local:3000/alex/moonfall.git
 [submodule "content/projects/tetrys/git"]
 	path = content/projects/tetrys
-	url = git@github.com:FooSoft/tetrys
+	url = http://armitage.local:3000/alex/tetrys.git
 [submodule "content/projects/yomichan/git"]
 	path = content/projects/yomichan
-	url = git@github.com:FooSoft/yomichan
+	url = http://armitage.local:3000/alex/yomichan.git
 [submodule "content/projects/zero-epwing/git"]
 	path = content/projects/zero-epwing
-	url = git@github.com:FooSoft/zero-epwing
+	url = http://armitage.local:3000/alex/zero-epwing.git
 [submodule "content/projects/homemaker/git"]
 	path = content/projects/homemaker
-	url = git@github.com:FooSoft/homemaker
+	url = http://armitage.local:3000/alex/homemaker.git
 [submodule "content/projects/lazarus/git"]
 	path = content/projects/lazarus
-	url = git@github.com:FooSoft/lazarus
+	url = http://armitage.local:3000/alex/lazarus.git
 [submodule "content/projects/meganekko/git"]
 	path = content/projects/meganekko
-	url = git@github.com:FooSoft/meganekko
+	url = http://armitage.local:3000/alex/meganekko.git
 [submodule "content/projects/restaurant-search/git"]
 	path = content/projects/restaurant-search
-	url = git@github.com:FooSoft/restaurant-search
+	url = http://armitage.local:3000/alex/restaurant-search.git
 [submodule "content/projects/vfs/git"]
 	path = content/projects/vfs
-	url = git@github.com:FooSoft/vfs
+	url = http://armitage.local:3000/alex/vfs.git
 [submodule "content/projects/yomichan-anki/git"]
 	path = content/projects/yomichan-anki
-	url = git@github.com:FooSoft/yomichan-anki
+	url = http://armitage.local:3000/alex/yomichan-anki.git
 [submodule "content/projects/ankijoy/git"]
 	path = content/projects/ankijoy
-	url = git@github.com:FooSoft/ankijoy
+	url = http://armitage.local:3000/alex/ankijoy.git
 [submodule "content/projects/mdview"]
 	path = content/projects/mdview
-	url = git@github.com:FooSoft/mdview.git
+	url = http://armitage.local:3000/alex/mdview.git
 [submodule "content/projects/goldsmith-components"]
 	path = content/projects/goldsmith-components
-	url = git@github.com:FooSoft/goldsmith-components
+	url = http://armitage.local:3000/alex/goldsmith-components.git
 [submodule "content/projects/goldsmith-samples"]
 	path = content/projects/goldsmith-samples
-	url = git@github.com:FooSoft/goldsmith-samples.git
+	url = http://armitage.local:3000/alex/goldsmith-samples.git
 [submodule "content/projects/zero-epwing-go"]
 	path = content/projects/zero-epwing-go
-	url = git@github.com:foosoft/zero-epwing-go.git
+	url = http://armitage.local:3000/alex/zero-epwing-go.git
 [submodule "content/projects/guid.nvim"]
 	path = content/projects/guid.nvim
-	url = git@github.com:FooSoft/guid.nvim
+	url = http://armitage.local:3000/alex/guid.nvim.git
 [submodule "content/projects/revolver.nvim"]
 	path = content/projects/revolver.nvim
-	url = https://github.com/FooSoft/revolver.nvim.git
+	url = http://armitage.local:3000/alex/revolver.nvim.git
