@@ -1,2 +1,2 @@
 #!/bin/sh
-go run github.com/FooSoft/foosoft.net -watch .
+go run foosoft.net -watch .
