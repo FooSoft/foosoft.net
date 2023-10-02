@@ -1,17 +1,17 @@
-module foosoft.net
+module github.com/FooSoft/foosoft.net
 
 go 1.18
 
 require (
 	foosoft.net/projects/goldsmith v0.0.0-20221015201244-4456f3b206ed
 	foosoft.net/projects/goldsmith-components v0.0.0-20230219192940-3d570e2c2c02
+	github.com/PuerkitoBio/goquery v1.8.1
 	github.com/yuin/goldmark v1.5.6
 	github.com/yuin/goldmark-highlighting v0.0.0-20220208100518-594be1970594
 )
 
 require (
 	github.com/BurntSushi/toml v1.3.2 // indirect
-	github.com/PuerkitoBio/goquery v1.8.1 // indirect
 	github.com/alecthomas/chroma v0.10.0 // indirect
 	github.com/andybalholm/cascadia v1.3.2 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.6.0 // indirect
