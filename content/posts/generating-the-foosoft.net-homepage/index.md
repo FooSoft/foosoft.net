@@ -1,5 +1,5 @@
 +++
-Date = 2023-10-10
+Date = 2023-10-15
 Summary = "Exploring the uniquely custom process of generating this website with Goldsmith."
 Tags = ["web", "goldsmith", "generator"]
 +++
