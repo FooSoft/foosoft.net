@@ -79,3 +79,6 @@
 [submodule "content/projects/revolver.nvim"]
 	path = content/projects/revolver.nvim
 	url = https://github.com/FooSoft/revolver.nvim.git
+[submodule "content/projects/mex"]
+	path = content/projects/mex
+	url = http://armitage.local:3000/alex/mex.git

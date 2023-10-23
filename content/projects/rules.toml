@@ -170,3 +170,10 @@ props.Collection = "ProjectsActive"
 props.Description = "Neovim plugin for alternating between related files."
 props.GitHub = "revolver.nvim"
 props.Tags = ["extension", "lua", "mit license", "vim"]
+
+[[apply]]
+accept = ["mex/README.md"]
+# props.Collection = "ProjectsActive"
+# props.Description = "Neovim plugin for alternating between related files."
+props.GitHub = "mex"
+# props.Tags = ["extension", "lua", "mit license", "vim"]
