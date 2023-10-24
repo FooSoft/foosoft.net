@@ -173,7 +173,7 @@ props.Tags = ["extension", "lua", "mit license", "vim"]
 
 [[apply]]
 accept = ["mex/README.md"]
-# props.Collection = "ProjectsActive"
-# props.Description = "Neovim plugin for alternating between related files."
+props.Collection = "ProjectsActive"
+props.Description = "Utility for organizing and repacking manga archives."
 props.GitHub = "mex"
-# props.Tags = ["extension", "lua", "mit license", "vim"]
+props.Tags = ["golang", "manga", "mit license"]
