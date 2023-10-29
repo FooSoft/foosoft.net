@@ -418,7 +418,6 @@ the generated homepage: it's literally the same file! I view this as an invaluab
 separate from where the project is hosted. 
 
 ```
-.
 ├── build
 ├── cache
 ├── content
