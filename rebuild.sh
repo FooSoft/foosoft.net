@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash -e
 
 rm -rf cache
 rm -rf build
