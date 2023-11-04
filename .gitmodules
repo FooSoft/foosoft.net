@@ -1,84 +1,84 @@
-[submodule "content/projects/anki-connect/anki-connect"]
+[submodule "content/projects/anki-connect"]
 	path = content/projects/anki-connect
-	url = git@github.com:FooSoft/anki-connect
-[submodule "content/projects/goldsmith/git"]
+	url = http://192.168.1.128:3000/alex/anki-connect.git
+[submodule "content/projects/goldsmith"]
 	path = content/projects/goldsmith
-	url = git@github.com:FooSoft/goldsmith
-[submodule "content/projects/mangle/git"]
+	url = http://192.168.1.128:3000/alex/goldsmith.git
+[submodule "content/projects/mangle"]
 	path = content/projects/mangle
-	url = git@github.com:FooSoft/mangle
-[submodule "content/projects/metacall/git"]
+	url = http://192.168.1.128:3000/alex/mangle.git
+[submodule "content/projects/metacall"]
 	path = content/projects/metacall
-	url = git@github.com:FooSoft/metacall
-[submodule "content/projects/scrawl/git"]
+	url = http://192.168.1.128:3000/alex/metacall.git
+[submodule "content/projects/scrawl"]
 	path = content/projects/scrawl
-	url = git@github.com:FooSoft/scrawl
-[submodule "content/projects/vim-argwrap/git"]
+	url = http://192.168.1.128:3000/alex/scrawl.git
+[submodule "content/projects/vim-argwrap"]
 	path = content/projects/vim-argwrap
-	url = git@github.com:FooSoft/vim-argwrap
-[submodule "content/projects/yomichan-import/git"]
+	url = http://192.168.1.128:3000/alex/vim-argwrap.git
+[submodule "content/projects/yomichan-import"]
 	path = content/projects/yomichan-import
-	url = git@github.com:FooSoft/yomichan-import
-[submodule "content/projects/hlm2-wad-extract/git"]
+	url = http://192.168.1.128:3000/alex/yomichan-import.git
+[submodule "content/projects/hlm2-wad-extract"]
 	path = content/projects/hlm2-wad-extract
-	url = git@github.com:FooSoft/hlm2-wad-extract
-[submodule "content/projects/jmdict/git"]
+	url = http://192.168.1.128:3000/alex/hlm2-wad-extract.git
+[submodule "content/projects/jmdict"]
 	path = content/projects/jmdict
-	url = git@github.com:FooSoft/jmdict
-[submodule "content/projects/md2vim/git"]
+	url = http://192.168.1.128:3000/alex/jmdict.git
+[submodule "content/projects/md2vim"]
 	path = content/projects/md2vim
-	url = git@github.com:FooSoft/md2vim
-[submodule "content/projects/moonfall/git"]
+	url = http://192.168.1.128:3000/alex/md2vim.git
+[submodule "content/projects/moonfall"]
 	path = content/projects/moonfall
-	url = git@github.com:FooSoft/moonfall
-[submodule "content/projects/tetrys/git"]
+	url = http://192.168.1.128:3000/alex/moonfall.git
+[submodule "content/projects/tetrys"]
 	path = content/projects/tetrys
-	url = git@github.com:FooSoft/tetrys
-[submodule "content/projects/yomichan/git"]
+	url = http://192.168.1.128:3000/alex/tetrys.git
+[submodule "content/projects/yomichan"]
 	path = content/projects/yomichan
-	url = git@github.com:FooSoft/yomichan
-[submodule "content/projects/zero-epwing/git"]
+	url = http://192.168.1.128:3000/alex/yomichan.git
+[submodule "content/projects/zero-epwing"]
 	path = content/projects/zero-epwing
-	url = git@github.com:FooSoft/zero-epwing
-[submodule "content/projects/homemaker/git"]
+	url = http://192.168.1.128:3000/alex/zero-epwing.git
+[submodule "content/projects/homemaker"]
 	path = content/projects/homemaker
-	url = git@github.com:FooSoft/homemaker
-[submodule "content/projects/lazarus/git"]
+	url = http://192.168.1.128:3000/alex/homemaker.git
+[submodule "content/projects/lazarus"]
 	path = content/projects/lazarus
-	url = git@github.com:FooSoft/lazarus
-[submodule "content/projects/meganekko/git"]
+	url = http://192.168.1.128:3000/alex/lazarus.git
+[submodule "content/projects/meganekko"]
 	path = content/projects/meganekko
-	url = git@github.com:FooSoft/meganekko
-[submodule "content/projects/restaurant-search/git"]
+	url = http://192.168.1.128:3000/alex/meganekko.git
+[submodule "content/projects/restaurant-search"]
 	path = content/projects/restaurant-search
-	url = git@github.com:FooSoft/restaurant-search
-[submodule "content/projects/vfs/git"]
+	url = http://192.168.1.128:3000/alex/restaurant-search.git
+[submodule "content/projects/vfs"]
 	path = content/projects/vfs
-	url = git@github.com:FooSoft/vfs
-[submodule "content/projects/yomichan-anki/git"]
+	url = http://192.168.1.128:3000/alex/vfs.git
+[submodule "content/projects/yomichan-anki"]
 	path = content/projects/yomichan-anki
-	url = git@github.com:FooSoft/yomichan-anki
-[submodule "content/projects/ankijoy/git"]
+	url = http://192.168.1.128:3000/alex/yomichan-anki.git
+[submodule "content/projects/ankijoy"]
 	path = content/projects/ankijoy
-	url = git@github.com:FooSoft/ankijoy
+	url = http://192.168.1.128:3000/alex/ankijoy.git
 [submodule "content/projects/mdview"]
 	path = content/projects/mdview
-	url = git@github.com:FooSoft/mdview.git
+	url = http://192.168.1.128:3000/alex/mdview.git
 [submodule "content/projects/goldsmith-components"]
 	path = content/projects/goldsmith-components
-	url = git@github.com:FooSoft/goldsmith-components
+	url = http://192.168.1.128:3000/alex/goldsmith-components.git
 [submodule "content/projects/goldsmith-samples"]
 	path = content/projects/goldsmith-samples
-	url = git@github.com:FooSoft/goldsmith-samples.git
+	url = http://192.168.1.128:3000/alex/goldsmith-samples.git
 [submodule "content/projects/zero-epwing-go"]
 	path = content/projects/zero-epwing-go
-	url = git@github.com:foosoft/zero-epwing-go.git
+	url = http://192.168.1.128:3000/alex/zero-epwing-go.git
 [submodule "content/projects/guid.nvim"]
 	path = content/projects/guid.nvim
-	url = git@github.com:FooSoft/guid.nvim
+	url = http://192.168.1.128:3000/alex/guid.nvim.git
 [submodule "content/projects/revolver.nvim"]
 	path = content/projects/revolver.nvim
-	url = https://github.com/FooSoft/revolver.nvim.git
+	url = http://192.168.1.128:3000/alex/revolver.nvim.git
 [submodule "content/projects/mex"]
 	path = content/projects/mex
-	url = http://armitage.local:3000/alex/mex.git
+	url = http://192.168.1.128:3000/alex/mex.git
