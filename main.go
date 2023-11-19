@@ -156,7 +156,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		goldmark.WithExtensions(extension.GFM, extension.Typographer),
 		goldmark.WithParserOptions(parser.WithAutoHeadingID()),
 		goldmark.WithRendererOptions(html.WithUnsafe()),
-		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("solarized-dark"))),
+		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("nord"))),
 	)
 
 	collectionComparer := func(i, j *goldsmith.File) bool {
