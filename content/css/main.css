@@ -117,7 +117,7 @@ section blockquote p {
  */
 
 h1, h2, h3, h4, h5, h6 {
-    color: var(--nord6);
+    color: var(--nord7);
     font-family: roboto-slab, serif;
     font-weight: normal;
     margin: 1rem 0 1rem 0;
@@ -243,17 +243,15 @@ kbd {
 }
 
 #navbar-links a {
-    display: inline-block;
-    margin-left: 0.5rem;
-}
-
-#navbar-links a {
+    border-radius: 0.25rem;
     color: var(--nord5);
+    display: inline-block;
+    padding: 0.5rem;
     text-decoration: none;
 }
 
 #navbar-links a.active {
-    border-bottom: 1px var(--nord4) dashed;
+    background-color: var(--nord3);
     color: var(--nord6);
 }
 
