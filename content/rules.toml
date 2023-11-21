@@ -2,6 +2,7 @@
 reject = [
     "**/README.md",
     "**/dl/**/*.json",
+    "**/dl/**/*.mp4",
     "**/dl/**/*.pdf",
     "**/dl/**/*.tar.gz",
     "**/dl/**/*.zip",

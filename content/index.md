@@ -14,8 +14,7 @@ fictitious corporation. It is a combination of "Foo", a common [placeholder vari
 name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (think some faceless tech giant). Despite
 not being a real corporation, it continues to be a personal brand that I use for many of my projects.
 
-This website, like all my projects, features no tracking, ads, or social media integration. Take a look around and
-enjoy.
+This website, like my other projects, features no tracking, ads, or social media integration. Enjoy your stay.
 
 ![](img/alex.png)
 

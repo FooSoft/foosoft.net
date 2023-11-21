@@ -60,7 +60,7 @@ p, li {
     line-height: 150%;
 }
 
-img, iframe {
+img, iframe, video {
     max-width: 100%;
 }
 
