@@ -203,7 +203,7 @@ kbd {
 }
 
 .tag {
-    color: var(--nord10);
+    color: var(--nord9);
     text-decoration: none;
     white-space: nowrap;
 }
