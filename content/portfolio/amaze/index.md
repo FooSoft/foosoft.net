@@ -1,6 +1,6 @@
 +++
 Date = 2005-04-25
-Summary = "Building tools and writing gameplay code for several Nintendo DS games."
+Description = "Building tools and writing gameplay code for several Nintendo DS games."
 Tags = ["amaze", "cpp", "csharp", "directx", "games", "console"]
 +++
 

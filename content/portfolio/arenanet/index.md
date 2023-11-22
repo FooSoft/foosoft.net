@@ -1,6 +1,6 @@
 +++
 Date = 2007-09-27
-Summary = "Developing the custom Guild Wars 2 engine, tools, and core tech for new games."
+Description = "Developing the custom Guild Wars 2 engine, tools, and core tech for new games."
 Tags = ["arenanet", "cpp", "csharp", "directx", "games", "html", "javascript", "lua", "python"]
 +++
 
