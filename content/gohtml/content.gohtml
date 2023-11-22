@@ -22,7 +22,7 @@
 <h1>Tagged &ldquo;{{.Props.TagState.CurrentTag.RawName}}&rdquo;</h1>
 <ul>
     {{range .Props.TagState.CurrentTag.TaggedFiles}}
-    <li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Area}} (<span class="title">{{.Props.Area}}</span>{{end}})</li>
+    <li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Description}}: {{.Props.Description}}{{end}}</li>
     {{end}}
 </ul>
 
@@ -36,7 +36,7 @@
 {{.Props.Content}}
 
 <ul>
-    {{range .Props.TagState.TagsByCount}}
+    {{range .Props.TagState.TagsByName}}
     <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
     {{end}}
 </ul>
@@ -82,7 +82,7 @@
 
 {{.Props.Content}}
 
-{{template "story-list" .Props.Groups.posts}}
+{{template "post-list" .Props.Groups.posts}}
 {{template "footer" .}}
 {{end}}
 
@@ -92,7 +92,7 @@
 
 {{.Props.Content}}
 
-{{template "story-list" .Props.Groups.portfolio}}
+{{template "post-list" .Props.Groups.portfolio}}
 {{template "footer" .}}
 {{end}}
 

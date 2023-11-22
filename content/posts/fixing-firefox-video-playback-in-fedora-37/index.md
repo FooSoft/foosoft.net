@@ -1,6 +1,6 @@
 +++
 Date = 2022-11-18
-Summary = "Figuring out how to get Firefox video playback working in Fedora again."
+Description = "Figuring out how to get Firefox video playback working in Fedora again."
 Tags = ["firefox", "guide", "linux", "web"]
 +++
 

@@ -1,6 +1,6 @@
 +++
 Date = 2022-07-16
-Summary = "How to squash all commits in a topic branch without interactive pick/squash selection."
+Description = "How to squash all commits in a topic branch without interactive pick/squash selection."
 Tags = ["git", "guide"]
 +++
 

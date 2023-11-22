@@ -1,6 +1,6 @@
 +++
 Date = 2023-10-15
-Summary = "Exploring the uniquely custom process of generating this website with Goldsmith."
+Description = "Exploring the uniquely custom process of generating this website with Goldsmith."
 Tags = ["web", "goldsmith", "generator"]
 +++
 
@@ -178,7 +178,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     ```toml
     +++
     Date = 2023-10-10
-    Summary = "Exploring the uniquely custom process of generating this website with Goldsmith."
+    Description = "Exploring the uniquely custom process of generating this website with Goldsmith."
     Tags = ["web", "goldsmith", "generator"]
     +++
     ```
@@ -246,7 +246,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
         ItemConfig: syndicate.ItemConfig{
             TitleKey:        "Title",
             CreatedKey:      "Date",
-            DescriptionKey:  "Summary",
+            DescriptionKey:  "Description",
             ContentFromFile: true,
         },
     }

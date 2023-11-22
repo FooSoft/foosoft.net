@@ -53,7 +53,7 @@ body {
 }
 
 p {
-    margin: 1rem, 0, 1rem, 0;
+    margin: 1rem 0 1rem 0;
 }
 
 p, li {
@@ -297,21 +297,21 @@ kbd {
 }
 
 /*
- * Story
+ * Post
  */
 
-.story-date {
+.post-date {
     display: none;
 }
 
 @media screen and (min-width: 769px) {
-    .story-list {
+    .post-list {
         display: grid;
         grid-row-gap: 1rem;
         grid-template-columns: auto 1fr;
     }
 
-    .story-date {
+    .post-date {
         align-self: center;
         display: block;
         justify-self: end;
@@ -319,16 +319,16 @@ kbd {
         white-space: nowrap;
     }
 
-    .story-summary {
+    .post-description {
         border-left: 2px var(--nord2) solid;
         padding: 0.5rem 0 0.5rem 1rem;
     }
 
-    .story-summary > *:first-child {
+    .post-description > *:first-child {
         margin-top: 0;
     }
 
-    .story-summary > *:last-child {
+    .post-description > *:last-child {
         margin-bottom: 0;
     }
 }

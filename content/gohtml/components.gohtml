@@ -96,21 +96,21 @@
 {{end}}
 
 
-{{define "story-list-item"}}
-<div class="story-date">
+{{define "post-list-item"}}
+<div class="post-date">
     {{.Props.Date.Format "Jan 2, 2006"}}
 </div>
-<div class="story-summary">
+<div class="post-description">
     <h2><a href="/{{.Dir}}">{{.Props.Title}}</a></h2>
     {{template "tag-list" .}}
-    <p>{{.Props.Summary}}</p>
+    <p>{{.Props.Description}}</p>
 </div>
 {{end}}
 
 
-{{define "story-list"}}
-<div class="story-list">
-    {{range .}}{{template "story-list-item" .}}{{end}}
+{{define "post-list"}}
+<div class="post-list">
+    {{range .}}{{template "post-list-item" .}}{{end}}
 </div>
 {{end}}
 

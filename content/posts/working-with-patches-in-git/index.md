@@ -1,6 +1,6 @@
 +++
 Date = 2022-06-12
-Summary = "Generating and applying branch-agnostic patches for debug code in git."
+Description = "Generating and applying branch-agnostic patches for debug code in git."
 Tags = ["git", "guide"]
 +++
 

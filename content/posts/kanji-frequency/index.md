@@ -1,6 +1,6 @@
 +++
 Date = 2010-02-20
-Summary = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
+Description = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
 Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
 +++
 

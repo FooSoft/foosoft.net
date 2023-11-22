@@ -1,6 +1,6 @@
 +++
 Date = 2023-02-25
-Summary = "Winding down the Yomichan ecosystem after over a decade of development."
+Description = "Winding down the Yomichan ecosystem after over a decade of development."
 Tags = ["yomichan", "yomichan-import", "zero-epwing", "jmdict"]
 +++
 
