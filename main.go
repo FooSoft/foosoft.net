@@ -147,7 +147,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		ItemConfig: syndicate.ItemConfig{
 			TitleKey:        "Title",
 			CreatedKey:      "Date",
-			DescriptionKey:  "Summary",
+			DescriptionKey:  "Description",
 			ContentFromFile: true,
 		},
 	}
