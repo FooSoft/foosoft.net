@@ -1,7 +1,7 @@
 +++
 Date = 2019-04-15
 Description = "Writing critical platform components to power games on Xbox and Windows."
-Tags = ["cpp", "csharp", "html", "javascript", "microsoft", "python"]
+Tags = ["cpp", "csharp", "javascript", "microsoft", "python"]
 +++
 
 # Microsoft
