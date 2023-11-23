@@ -12,8 +12,8 @@ framesets](https://en.wikipedia.org/wiki/Frame_(World_Wide_Web)) to reduce boile
 fell out of favor due to issues with search engines and bookmarks, I had to rethink this approach.
 
 This website has been rebuilt more times than I care to count. The stack evolved from using
-[Wordpress](https://wordpress.com/) to [ConcreteCMS](https://www.concretecms.com/) to [Pelican](https://getpelican.com/)
-to [Hexo](https://hexo.io/), to [Hugo](https://gohugo.io/) before briefly pausing on
+[Wordpress](https://wordpress.com/), to [ConcreteCMS](https://www.concretecms.com/), to
+[Pelican](https://getpelican.com/), to [Hexo](https://hexo.io/), to [Hugo](https://gohugo.io/) before briefly pausing on
 [Metalsmith](https://metalsmith.io/). Static site generation seemed to be the way to go (and yes, of course my Wordpress
 site was hacked) for simplicity and portability. One problem I ran into was that most of the static site generators
 placed seemingly arbitrary restrictions on site structure. To enumerate a few of the issues:
