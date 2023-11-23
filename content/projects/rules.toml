@@ -29,14 +29,14 @@ accept = ["vim-argwrap/README.md"]
 props.Collection = "ProjectsActive"
 props.Description = "Wrap and unwrap function arguments, lists, and dictionaries in Vim."
 props.GitHub = "vim-argwrap"
-props.Tags = ["argwrap", "extension", "mit license", "vim", "vimscript"]
+props.Tags = ["vim-argwrap", "extension", "mit license", "vim"]
 
 [[apply]]
 accept = ["yomichan/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Japanese pop-up dictionary extension for Chrome and Firefox."
 props.GitHub = "yomichan"
-props.Tags = ["anki", "anki-connect", "chrome", "extension", "firefox", "gpl license", "japanese", "web", "yomichan"]
+props.Tags = ["anki", "anki-connect", "extension", "gpl license", "japanese", "web", "yomichan"]
 
 [[apply]]
 accept = ["yomichan-import/README.md"]
@@ -57,14 +57,14 @@ accept = ["hlm2-wad-extract/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Asset extractor for Hotline Miami 2 WAD files."
 props.GitHub = "hlm2-wad-extract"
-props.Tags = ["hlm2-wad-extract", "hotline miami", "python", "mit license"]
+props.Tags = ["hlm2-wad-extract", "games", "python", "mit license"]
 
 [[apply]]
 accept = ["homemaker/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Efficiently manage your dot-file configuration settings."
 props.GitHub = "homemaker"
-props.Tags = ["dot-files", "golang", "homemaker", "mit license"]
+props.Tags = ["golang", "homemaker", "mit license"]
 
 [[apply]]
 accept = ["jmdict/README.md"]
@@ -78,7 +78,7 @@ accept = ["mangle/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Manga processor for the Kindle e-book reader."
 props.GitHub = "mangle"
-props.Tags = ["kindle", "manga", "mangle", "pyqt", "python", "gpl license"]
+props.Tags = ["manga", "mangle", "pyqt", "python", "gpl license"]
 
 [[apply]]
 accept = ["md2vim/README.md"]
@@ -99,21 +99,21 @@ accept = ["restaurant-search/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Kansei-based semantic restaurant search engine prototype."
 props.GitHub = "restaurant-search"
-props.Tags = ["golang", "kansei", "keio university", "mit license", "search", "sql", "web", "research"]
+props.Tags = ["golang", "mit license", "web", "research"]
 
 [[apply]]
 accept = ["scrawl/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Command line CSS selector-based web scraper and downloader."
 props.GitHub = "scrawl"
-props.Tags = ["css", "golang", "mit license", "scrawl", "web"]
+props.Tags = ["golang", "mit license", "scrawl", "web"]
 
 [[apply]]
 accept = ["tetrys/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Simple Tetris clone written in Python."
 props.GitHub = "tetrys"
-props.Tags = ["tetrys", "python", "games", "pygame", "tetris", "mit license", "sdl"]
+props.Tags = ["tetrys", "python", "games", "pygame", "mit license", "sdl"]
 
 [[apply]]
 accept = ["yomichan-anki/README.md"]
@@ -127,7 +127,7 @@ accept = ["zero-epwing/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Sane data exporter for an insane dictionary format."
 props.GitHub = "zero-epwing"
-props.Tags = ["c", "epwing", "japanese", "libeb", "gpl license", "zero-epwing"]
+props.Tags = ["c", "epwing", "japanese", "gpl license", "zero-epwing"]
 
 [[apply]]
 accept = ["lazarus/README.md"]
@@ -162,7 +162,7 @@ accept = ["guid.nvim/README.md"]
 props.Collection = "ProjectsActive"
 props.Description = "Neovim plugin for manipulating GUIDs."
 props.GitHub = "guid.nvim"
-props.Tags = ["extension", "guid", "lua", "mit license", "vim"]
+props.Tags = ["extension", "lua", "mit license", "vim"]
 
 [[apply]]
 accept = ["revolver.nvim/README.md"]

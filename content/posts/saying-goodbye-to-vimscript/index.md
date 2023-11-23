@@ -1,7 +1,7 @@
 +++
 Date = 2022-11-12
 Description = "A walkthrough for completely migrating a Neovim configuration from Vimscript to Lua."
-Tags = ["guide", "lua", "vim", "vimscript"]
+Tags = ["guide", "lua", "vim"]
 +++
 
 # Saying Goodbye to Vimscript

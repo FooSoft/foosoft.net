@@ -1,7 +1,7 @@
 +++
 Date = 2010-02-20
 Description = "Procedurally analyzing large bodies of text to understand relative importance of knowing specific kanji."
-Tags = ["japanese", "kanji", "perl", "wikipedia", "research"]
+Tags = ["japanese", "perl", "research"]
 +++
 
 # Kanji Frequency in Wikipedia and Novels

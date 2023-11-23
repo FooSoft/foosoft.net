@@ -1,7 +1,7 @@
 +++
 Area = "projects"
 Layout = "page"
-Tags = ["ascii art", "btac", "cpp"]
+Tags = ["btac", "cpp"]
 Description = "Colored ASCII art generator that I wrote a really long time ago."
 Collection = "ProjectsComplete"
 +++

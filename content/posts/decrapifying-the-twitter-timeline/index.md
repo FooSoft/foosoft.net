@@ -1,7 +1,7 @@
 +++
 Date = 2018-07-22
 Description = "Taking a look at a couple of uBlock rules to block Twitter's forced engagement mechanism."
-Tags = ["twitter", "guide"]
+Tags = ["guide", "web"]
 +++
 
 # Decrapifying the Twitter Timeline
