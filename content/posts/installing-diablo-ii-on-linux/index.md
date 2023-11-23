@@ -1,7 +1,7 @@
 +++
 Date = 2018-04-28
 Description = "Installing Diablo II with the GLIDE3-to-OpenGL-Wrapper and PlugY on Linux using the original disk ISOs."
-Tags = ["diablo", "games", "guide"]
+Tags = ["diablo", "games", "guide", "linux"]
 +++
 
 # Installing Diablo II on Linux
