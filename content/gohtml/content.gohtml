@@ -19,7 +19,7 @@
 {{define "tag"}}
 {{template "header" .}}
 
-<h1>Tagged &ldquo;{{.Props.TagState.CurrentTag.RawName}}&rdquo;</h1>
+<h1>Tagged <a href="/{{.Props.TagState.CurrentTag.IndexFile.Dir}}" class="tag">{{.Props.TagState.CurrentTag.RawName}}</a></h1>
 <ul>
     {{range .Props.TagState.CurrentTag.TaggedFiles}}
     <li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Description}}: {{.Props.Description}}{{end}}</li>
@@ -37,7 +37,7 @@
 
 <ul>
     {{range .Props.TagState.TagsByName}}
-    <li><a href="/{{.IndexFile.Dir}}">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
+    <li><a href="/{{.IndexFile.Dir}}" class="tag">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
     {{end}}
 </ul>
 

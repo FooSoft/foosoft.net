@@ -9,7 +9,7 @@ Tags = ["yomichan", "yomichan-import", "zero-epwing", "jmdict"]
 Fellow Japanese learning friends, after careful consideration, I've made the decision to cease development of
 [Yomichan](/projects/yomichan) and related tools: [Yomichan Import](/projects/yomichan-import),
 [Zero-EPWING](/projects/zero-epwing), and [JMDict](/projects/jmdict). The [Anki-Connect](/projects/anki-connect) project
-continue to be supported for the foreseeable future.
+will continue to be supported for the foreseeable future.
 
 The original [Yomichan for Anki](/projects/yomichan-anki) project had its beginnings back in 2011, over a decade ago. I
 began the project shortly after embarking on my [AJATT](http://www.alljapaneseallthetime.com/blog/) Japanese language

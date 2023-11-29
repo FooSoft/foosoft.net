@@ -14,7 +14,7 @@
         {{if .Props.Title}}
         <title>FooSoft Productions - {{.Props.Title}}</title>
         {{else if eq .Props.Layout "tag"}}
-        <title>FooSoft Productions - Tagged "{{.Props.TagState.CurrentTag.RawName}}"</title>
+        <title>FooSoft Productions - Tagged #{{.Props.TagState.CurrentTag.RawName}}</title>
         {{else if eq .Props.Layout "index"}}
         <title>FooSoft Productions - Index of /{{.Dir}}</title>
         {{else}}
