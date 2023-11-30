@@ -36,7 +36,7 @@ accept = ["yomichan/README.md"]
 props.Collection = "ProjectsComplete"
 props.Description = "Japanese pop-up dictionary extension for Chrome and Firefox."
 props.GitHub = "yomichan"
-props.Tags = ["anki", "anki-connect", "extension", "gpl license", "japanese", "web", "yomichan"]
+props.Tags = ["anki", "anki-connect", "extension", "gpl license", "japanese", "web", "yomichan", "javascript"]
 
 [[apply]]
 accept = ["yomichan-import/README.md"]
