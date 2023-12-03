@@ -193,6 +193,13 @@ pre {
     border-radius: 0.25rem;
     overflow: auto;
     padding: 0.5rem;
+    position: relative;
+}
+
+pre > button {
+    position: absolute;
+    right: 0.1rem;
+    top: 0.1rem;
 }
 
 kbd {
