@@ -98,7 +98,7 @@ function initCopy() {
             button.title = 'Copy code';
             button.innerText = 'content_copy';
             button.addEventListener('click', () => {
-                navigator.clipboard.writeText(parseText(code));
+                navigator.clipboard.writeText(parseText(code).trim())
             });
 
             pre.appendChild(button);
