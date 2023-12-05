@@ -78,6 +78,19 @@ function initCopy() {
         return;
     }
 
+    const parseText = (node) => {
+        if (node.nodeType === 3) {
+            return node.nodeValue;
+        }
+
+        let text = '';
+        for (const child of node.childNodes) {
+            text += parseText(child);
+        }
+
+        return text;
+    }
+
     document.querySelectorAll('pre').forEach((pre) => {
         const code = pre.querySelector('code');
         if (code) {
@@ -85,7 +98,7 @@ function initCopy() {
             button.title = 'Copy code';
             button.innerText = 'content_copy';
             button.addEventListener('click', () => {
-                navigator.clipboard.writeText(code.innerText);
+                navigator.clipboard.writeText(parseText(code));
             });
 
             pre.appendChild(button);
