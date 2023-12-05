@@ -197,9 +197,30 @@ pre {
 }
 
 pre > button {
+    background-color: var(--nord3);
+    border-radius: 0 0 0 0.25rem;
+    border: none;
+    color: var(--nord9);
+    cursor: pointer;
+    font-family: material-icons;
+    padding: 0.25rem 0.5rem;
     position: absolute;
-    right: 0.1rem;
-    top: 0.1rem;
+    right: 0;
+    top: 0;
+    visibility: hidden;
+}
+
+pre > button:hover {
+    filter: brightness(var(--hover-brightness));
+}
+
+pre > button:active {
+    background-color: var(--nord9);
+    color: var(--nord3);
+}
+
+pre:hover > button {
+    visibility: visible;
 }
 
 kbd {
