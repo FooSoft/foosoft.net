@@ -17,6 +17,7 @@
     --nord15: #b48ead;
 
     --hover-brightness: 1.15;
+    --fade-duration: 150ms;
 }
 
 /*
@@ -203,10 +204,12 @@ pre > button {
     color: var(--nord9);
     cursor: pointer;
     font-family: material-icons;
+    opacity: 0;
     padding: 0.25rem 0.5rem;
     position: absolute;
     right: 0;
     top: 0;
+    transition: visibility 0s var(--fade-duration), opacity var(--fade-duration) linear;
     visibility: hidden;
 }
 
@@ -220,6 +223,8 @@ pre > button:active {
 }
 
 pre:hover > button {
+    opacity: 1;
+    transition: opacity var(--fade-duration) linear;
     visibility: visible;
 }
 
