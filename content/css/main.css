@@ -209,7 +209,7 @@ pre > button {
     position: absolute;
     right: 0;
     top: 0;
-    transition: visibility 0s var(--fade-duration), opacity var(--fade-duration) linear;
+    transition: visibility 0s var(--fade-duration), opacity var(--fade-duration) ease;
     visibility: hidden;
 }
 
@@ -224,7 +224,7 @@ pre > button:active {
 
 pre:hover > button {
     opacity: 1;
-    transition: opacity var(--fade-duration) linear;
+    transition: opacity var(--fade-duration) ease;
     visibility: visible;
 }
 

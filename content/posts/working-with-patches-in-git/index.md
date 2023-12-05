@@ -13,7 +13,7 @@ This is time consuming and error-prone; fortunately, git contains all the tools 
 
 Let's start by creating a new repository for `adder`, a simple tool that adds two numbers:
 ```bash
-$ git init adder
+git init adder
 ```
 
 Now let's add `main.py` the file containing the full source of our application:
@@ -42,8 +42,8 @@ if __name__ == '__main__':
 Next, we stage, and commit the change:
 
 ```bash
-$ git add main.py
-$ git commit -m "Add application to add numbers"
+git add main.py
+git commit -m "Add application to add numbers"
 ```
 
 Now let's pretend that there is some sort of regression and we must add logging to investigate the issue. First, we need
@@ -81,7 +81,7 @@ if __name__ == '__main__':
 
 With our local changes complete, let's review the differences against the `master` branch.
 ```bash
-$ git diff
+git diff
 ```
 
 The output of the above command is a valid patch file in of itself:
@@ -107,7 +107,7 @@ While the changes to `main.py` are shown, the contents of the newly added `loggi
 add it with:
 
 ```bash
-$ git add --intent-to-add logging.py
+git add --intent-to-add logging.py
 ```
 
 With this, both files are now correctly shown as changes:
@@ -141,13 +141,13 @@ index 7efa5d6..d3aadba 100755
 With the changes looking good, it's time to generate the patch file:
 
 ```bash
-$ git diff --output ~/logging.patch
+git diff --output ~/logging.patch
 ```
 
 Now that we have performing the required debugging and saved the day, we can revert all of our local debugging changes:
 
 ```bash
-$ git reset --hard
+git reset --hard
 ```
 
 Let's now pretend that some time has passed and we must debug the `add` function once again. Furthermore, as a result of
@@ -183,7 +183,7 @@ if __name__ == '__main__':
 As there are no conflicts in the modified chunks, we can now apply the patch:
 
 ```bash
-$ git apply ~/logging.patch
+git apply ~/logging.patch
 ```
 
 We can see that the `logging.py` file is created and `main.py` has been updated with the logging from before:

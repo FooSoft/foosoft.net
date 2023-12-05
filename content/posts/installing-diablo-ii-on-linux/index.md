@@ -14,10 +14,22 @@ process is even more involved if you wish to make the game look its best via the
 ## Install Base Game and Expansion
 
 1.  Install Wine:
-    *   Ubuntu: `sudo apt-get install wine`
-    *   Fedora: `sudo dnf install wine`
-2.  Make a virtual CD-ROM directory in your home directory: `mkdir ~/cdrom`.
-3.  Mount the Diablo II install disk image: `sudo mount -o loop /path/to/install.iso ~/cdrom`.
+    *   Ubuntu:
+        ```
+        sudo apt-get install wine
+        ```
+    *   Fedora:
+        ```
+        sudo dnf install wine
+        ```
+2.  Make a virtual CD-ROM directory in your home directory:
+    ```
+    mkdir ~/cdrom`
+    ```
+3.  Mount the Diablo II install disk image:
+    ```
+    sudo mount -o loop /path/to/install.iso ~/cdrom`
+    ```
 4.  Run `install.exe` from the CD-ROM, and select "Full Install" when prompted. \
     ![](./img/d2-install.png)
 5.  When prompted to do so, unmount the currently inserted disk: `sudo umount -f ~/cdrom`

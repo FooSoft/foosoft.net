@@ -41,7 +41,7 @@ Date:   Sun Jul 17 10:36:09 2022 -0700
 
 Typically, to squash the topic commits, you might execute the following:
 ```
-$ git rebase -i 9e2d24395008af39c6192df128bcbce0deaa2732
+git rebase -i 9e2d24395008af39c6192df128bcbce0deaa2732
 ```
 
 This command will open a text editor, prompting you to specify which commits to pick and which to squash:
@@ -93,8 +93,8 @@ There is nothing wrong with this approach, but it get cumbersome if you have doz
 to reset the branch to the start of the topic changes, and re-commit as follows:
 
 ```
-$ git reset --soft 9e2d24395008af39c6192df128bcbce0deaa2732
-$ git commit -m "Everything required for my new feature"
+git reset --soft 9e2d24395008af39c6192df128bcbce0deaa2732
+git commit -m "Everything required for my new feature"
 ```
 
 This operation has the advantage of being non-interactive, and produces the same result (at the cost of flexibility in
