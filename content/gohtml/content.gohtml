@@ -59,12 +59,12 @@
         <tr>
             {{if .IsDir}}
             <td class="directory-child">
-                <div class="directory-group"><span class="icon">&#xe2c7;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></div>
+                <div class="directory-group"><span class="icon">folder</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></div>
             </td>
             <td></td>
             {{else}}
             <td class="directory-child">
-                <div class="directory-group"><span class="icon">&#xe873;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></div>
+                <div class="directory-group"><span class="icon">description</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></div>
             </td>
             <td>{{.File.Size}}</td>
             {{end}}
