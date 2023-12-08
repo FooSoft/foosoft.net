@@ -55,6 +55,10 @@ body {
     margin: 0;
 }
 
+em {
+    font-family: roboto-slab, sans-serif;
+}
+
 p {
     margin: 1rem 0 1rem 0;
 }
