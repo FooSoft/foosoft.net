@@ -95,8 +95,7 @@ section a {
 }
 
 section a[href*='//']:not([href*='//foosoft.net'])::after {
-    color: var(--nord9);
-    content: '\e9ba';
+    content: '\e895';
     display: inline-block;
     font-family: material-icons;
     font-size: 0.75rem;
