@@ -6,6 +6,9 @@ Tags = ["yomichan", "yomichan-import", "zero-epwing", "jmdict"]
 
 # Sunsetting the Yomichan Project
 
+*Update: Yomitan, a community fork of Yomichan, has reached a stable release; see the [related
+post](/posts/passing-the-torch-to-yomitan) for details.*
+
 Fellow Japanese learning friends, after careful consideration, I've made the decision to cease development of
 [Yomichan](/projects/yomichan) and related tools: [Yomichan Import](/projects/yomichan-import),
 [Zero-EPWING](/projects/zero-epwing), and [JMDict](/projects/jmdict). The [Anki-Connect](/projects/anki-connect) project
