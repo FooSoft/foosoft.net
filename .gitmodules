@@ -1,84 +1,84 @@
 [submodule "content/projects/anki-connect"]
 	path = content/projects/anki-connect
-	url = git.foosoft.net/alex/anki-connect.git
+	url = ssh://git@git.foosoft.net:2222/alex/anki-connect.git
 [submodule "content/projects/goldsmith"]
 	path = content/projects/goldsmith
-	url = git.foosoft.net/alex/goldsmith.git
+	url = ssh://git@git.foosoft.net:2222/alex/goldsmith.git
 [submodule "content/projects/mangle"]
 	path = content/projects/mangle
-	url = git.foosoft.net/alex/mangle.git
+	url = ssh://git@git.foosoft.net:2222/alex/mangle.git
 [submodule "content/projects/metacall"]
 	path = content/projects/metacall
-	url = git.foosoft.net/alex/metacall.git
+	url = ssh://git@git.foosoft.net:2222/alex/metacall.git
 [submodule "content/projects/scrawl"]
 	path = content/projects/scrawl
-	url = git.foosoft.net/alex/scrawl.git
+	url = ssh://git@git.foosoft.net:2222/alex/scrawl.git
 [submodule "content/projects/vim-argwrap"]
 	path = content/projects/vim-argwrap
-	url = git.foosoft.net/alex/vim-argwrap.git
+	url = ssh://git@git.foosoft.net:2222/alex/vim-argwrap.git
 [submodule "content/projects/yomichan-import"]
 	path = content/projects/yomichan-import
-	url = git.foosoft.net/alex/yomichan-import.git
+	url = ssh://git@git.foosoft.net:2222/alex/yomichan-import.git
 [submodule "content/projects/hlm2-wad-extract"]
 	path = content/projects/hlm2-wad-extract
-	url = git.foosoft.net/alex/hlm2-wad-extract.git
+	url = ssh://git@git.foosoft.net:2222/alex/hlm2-wad-extract.git
 [submodule "content/projects/jmdict"]
 	path = content/projects/jmdict
-	url = git.foosoft.net/alex/jmdict.git
+	url = ssh://git@git.foosoft.net:2222/alex/jmdict.git
 [submodule "content/projects/md2vim"]
 	path = content/projects/md2vim
-	url = git.foosoft.net/alex/md2vim.git
+	url = ssh://git@git.foosoft.net:2222/alex/md2vim.git
 [submodule "content/projects/moonfall"]
 	path = content/projects/moonfall
-	url = git.foosoft.net/alex/moonfall.git
+	url = ssh://git@git.foosoft.net:2222/alex/moonfall.git
 [submodule "content/projects/tetrys"]
 	path = content/projects/tetrys
-	url = git.foosoft.net/alex/tetrys.git
+	url = ssh://git@git.foosoft.net:2222/alex/tetrys.git
 [submodule "content/projects/yomichan"]
 	path = content/projects/yomichan
-	url = git.foosoft.net/alex/yomichan.git
+	url = ssh://git@git.foosoft.net:2222/alex/yomichan.git
 [submodule "content/projects/zero-epwing"]
 	path = content/projects/zero-epwing
-	url = git.foosoft.net/alex/zero-epwing.git
+	url = ssh://git@git.foosoft.net:2222/alex/zero-epwing.git
 [submodule "content/projects/homemaker"]
 	path = content/projects/homemaker
-	url = git.foosoft.net/alex/homemaker.git
+	url = ssh://git@git.foosoft.net:2222/alex/homemaker.git
 [submodule "content/projects/lazarus"]
 	path = content/projects/lazarus
-	url = git.foosoft.net/alex/lazarus.git
+	url = ssh://git@git.foosoft.net:2222/alex/lazarus.git
 [submodule "content/projects/meganekko"]
 	path = content/projects/meganekko
-	url = git.foosoft.net/alex/meganekko.git
+	url = ssh://git@git.foosoft.net:2222/alex/meganekko.git
 [submodule "content/projects/restaurant-search"]
 	path = content/projects/restaurant-search
-	url = git.foosoft.net/alex/restaurant-search.git
+	url = ssh://git@git.foosoft.net:2222/alex/restaurant-search.git
 [submodule "content/projects/vfs"]
 	path = content/projects/vfs
-	url = git.foosoft.net/alex/vfs.git
+	url = ssh://git@git.foosoft.net:2222/alex/vfs.git
 [submodule "content/projects/yomichan-anki"]
 	path = content/projects/yomichan-anki
-	url = git.foosoft.net/alex/yomichan-anki.git
+	url = ssh://git@git.foosoft.net:2222/alex/yomichan-anki.git
 [submodule "content/projects/ankijoy"]
 	path = content/projects/ankijoy
-	url = git.foosoft.net/alex/ankijoy.git
+	url = ssh://git@git.foosoft.net:2222/alex/ankijoy.git
 [submodule "content/projects/mdview"]
 	path = content/projects/mdview
-	url = git.foosoft.net/alex/mdview.git
+	url = ssh://git@git.foosoft.net:2222/alex/mdview.git
 [submodule "content/projects/goldsmith-components"]
 	path = content/projects/goldsmith-components
-	url = git.foosoft.net/alex/goldsmith-components.git
+	url = ssh://git@git.foosoft.net:2222/alex/goldsmith-components.git
 [submodule "content/projects/goldsmith-samples"]
 	path = content/projects/goldsmith-samples
-	url = git.foosoft.net/alex/goldsmith-samples.git
+	url = ssh://git@git.foosoft.net:2222/alex/goldsmith-samples.git
 [submodule "content/projects/zero-epwing-go"]
 	path = content/projects/zero-epwing-go
-	url = git.foosoft.net/alex/zero-epwing-go.git
+	url = ssh://git@git.foosoft.net:2222/alex/zero-epwing-go.git
 [submodule "content/projects/guid.nvim"]
 	path = content/projects/guid.nvim
-	url = git.foosoft.net/alex/guid.nvim.git
+	url = ssh://git@git.foosoft.net:2222/alex/guid.nvim.git
 [submodule "content/projects/revolver.nvim"]
 	path = content/projects/revolver.nvim
-	url = git.foosoft.net/alex/revolver.nvim.git
+	url = ssh://git@git.foosoft.net:2222/alex/revolver.nvim.git
 [submodule "content/projects/mex"]
 	path = content/projects/mex
-	url = git.foosoft.net/alex/mex.git
+	url = ssh://git@git.foosoft.net:2222/alex/mex.git
