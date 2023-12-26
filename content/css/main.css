@@ -423,10 +423,10 @@ kbd {
 }
 
 /*
- * GitHub
+ * Git
  */
 
-.github-corner {
+.git-corner {
     border: 0;
     color: var(--nord5);
     fill: var(--nord1);
@@ -435,7 +435,7 @@ kbd {
     margin-top: -1rem;
 }
 
-.github-corner:hover .octo-arm {
+.git-corner:hover .octo-arm {
 	animation: octocat-wave 560ms ease-in-out;
 }
 
