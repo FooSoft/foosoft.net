@@ -4,32 +4,33 @@ Area = "projects"
 
 # Contributing
 
-My [repository server](http://git.foosoft.net/) does not permit user registrations. You will not be able to create
-issues or open pull requests. Hosting user content of any kind introduces many liabilities which I am not interested in
-taking on. This results in a workflow that's somewhat different from GitHub and other social coding sites. Follow the
-steps below if you are interested in participating in development.
+The [repository server](http://git.foosoft.net/) for this site does not allow user registration. You will not be able to
+create issues or open pull requests. Unfortunately, hosting user content of any kind introduces many liabilities which I
+am not interested in taking on. This limitation requires a workflow that differs from that of GitHub and other social
+coding sites. Follow the steps below if you are interested in participating in development.
 
-## Reporting Issues and Asking Questions
+## Reporting Issues
 
-I don't like the established method of tracking issues by creating and resolving tickets. It feels too much like work,
-and I don't like doing bug triage. Instead, hop onto [Discord](https://discord.gg/R7fVDrjsUZ) and ask there. Other users
-may be able to quickly help, and this keeps the process light and informal.
+I don't enjoy tracking issues via tickets when it comes to personal projects. It feels too much like work, and from my
+experience, most tickets just end up being support requests. I'd like to implement the lighter and more informal
+approach of using [Discord](https://discord.gg/R7fVDrjsUZ) for project-related communication. Chat by itself is
+insufficient for keeping track of long term goals, so I may still use a few tickets for those.
 
-## Submitting Code Changes
+## Submitting Changes
 
-Instead of forking and submitting pull requests, just email me your patch set at
-[contrib@foosoft.net](mailto:contrib@foosoft.net). Creating a patch set is easy:
+Instead of forking and submitting pull requests, simply email me your patchset at
+[contrib@foosoft.net](mailto:contrib@foosoft.net). Creating a patchset is easy:
 
 1.  Clone the project you wish to update:
     ```bash
     git clone git.foosoft.net/alex/name_of_project.git
     ```
-2.  Implement your feature or fix.
-3.  Create a patch set against the `origin/master` branch:
+2.  Implement your feature or bugfix.
+3.  Create a patchset against the `origin/master` branch:
     ```bash
     git format-patch origin/master
     ```
 4.  Email me the resulting `*.patch` files.
 
-Asking on [Discord](https://discord.gg/R7fVDrjsUZ) before making large changes to make sure that your work is consistent
-with the goals and scope of the project.
+Consider asking on [Discord](https://discord.gg/R7fVDrjsUZ) before coding large changes to make sure that your work is
+consistent with the goals and scope of the project.

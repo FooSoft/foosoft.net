@@ -10,4 +10,4 @@ others for fun alone. I primarily use and develop for Linux, but aim for cross-p
 
 Most of my code and packaged releases are available on my [repository server](https://git.foosoft.net/alex), so feel
 free to check out what I'm currently working on. If you are interested in participating, check the
-[contributing](contributing) page for details.
+[contributing](contributing) guide for details.
