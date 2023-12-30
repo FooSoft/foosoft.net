@@ -426,31 +426,11 @@ kbd {
  * Git
  */
 
-.git-corner {
-    border: 0;
-    color: var(--nord5);
-    fill: var(--nord1);
-    position: absolute;
-    right: 0;
-    margin-top: -1rem;
-}
-
-.git-corner:hover .octo-arm {
-	animation: octocat-wave 560ms ease-in-out;
-}
-
-@keyframes octocat-wave {
-	0%,100% {
-		transform: rotate(0);
-	}
-
-	20%,60% {
-		transform: rotate(-25deg);
-	}
-
-	40%,80% {
-		transform: rotate(10deg);
-	}
+.git-download {
+    color: var(--nord9);
+    font-family: material-icons;
+    text-decoration: none;
+    vertical-align: middle;
 }
 
 /*
