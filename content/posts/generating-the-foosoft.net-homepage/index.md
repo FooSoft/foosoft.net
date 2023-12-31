@@ -508,4 +508,4 @@ separate from where the project is hosted.
 While this may seem like there are a lot of steps required to build this site, the actual cognitive load is very low.
 The statically generated output for FooSoft.net is a perfect match for my expectations and requires no hacks. Iteration
 is fast and adding new features is a breeze. If this seems interesting, take a look at the
-[goldsmith-samples](https://github.com/FooSoft/goldsmith-samples) repository for some simple examples to get started!
+[goldsmith-samples](https://git.foosoft.net/alex/goldsmith-samples) repository for some simple examples to get started!

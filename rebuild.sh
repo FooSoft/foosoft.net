@@ -3,4 +3,4 @@
 rm -rf cache
 rm -rf build
 
-go run github.com/FooSoft/foosoft.net .
+go run git.foosoft.net/alex/foosoft.net.git

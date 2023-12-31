@@ -1,3 +1,3 @@
 #!/bin/bash -e
 
-go run github.com/FooSoft/foosoft.net -watch .
+go run git.foosoft.net/alex/foosoft.net.git -watch .
