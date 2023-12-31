@@ -1,7 +1,3 @@
-+++
-Area = "projects"
-+++
-
 # Contributing
 
 The [repository server](http://git.foosoft.net/) for this site does not allow user registration. You will not be able to
@@ -19,7 +15,7 @@ insufficient for keeping track of long term goals, so I may still use a few tick
 ## Submitting Changes
 
 Instead of forking and submitting pull requests, simply email me your patchset at
-[contrib@foosoft.net](mailto:contrib@foosoft.net). Creating a patchset is easy:
+[git@foosoft.net](mailto:git@foosoft.net). Creating a patchset is easy:
 
 1.  Clone the project you wish to update:
     ```bash
