@@ -3,8 +3,8 @@ module github.com/FooSoft/foosoft.net
 go 1.18
 
 require (
-	foosoft.net/projects/goldsmith v0.0.0-20231112041150-7f13496b6f50
-	foosoft.net/projects/goldsmith-components v0.0.0-20231003024729-72c21ce2e6f9
+	git.foosoft.net/alex/goldsmith v0.0.0-20231231032041-9ecb4797022b
+	git.foosoft.net/alex/goldsmith-components v0.0.0-20231231033305-ae9f5846194c
 	github.com/yuin/goldmark v1.6.0
 	github.com/yuin/goldmark-highlighting v0.0.0-20220208100518-594be1970594
 )
