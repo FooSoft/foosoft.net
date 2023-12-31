@@ -80,6 +80,10 @@ a:hover {
     filter: brightness(var(--hover-brightness));
 }
 
+li::marker {
+    color: var(--nord7);
+}
+
 /*
  * Section
  */
