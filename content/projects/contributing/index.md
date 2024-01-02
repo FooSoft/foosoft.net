@@ -9,7 +9,7 @@ coding sites. Follow the steps below if you are interested in participating in d
 
 I don't enjoy tracking issues via tickets when it comes to personal projects. It feels too much like work, and from my
 experience, most tickets just end up being support requests. I'd like to implement the lighter and more informal
-approach of using [Discord](https://discord.gg/R7fVDrjsUZ) for project-related communication. Chat by itself is
+approach of using [Discord server](https://discord.gg/R7fVDrjsUZ) for project-related communication. Chat by itself is
 insufficient for keeping track of long term goals, so I may still use a few tickets for those.
 
 ## Submitting Changes
@@ -29,5 +29,5 @@ Instead of forking and submitting pull requests, simply email me your patchset a
     ```
 5.  Email me the resulting `*.patch` files.
 
-Consider asking on [Discord](https://discord.gg/R7fVDrjsUZ) before coding large changes to make sure that your work is
-consistent with the goals and scope of the project.
+Consider asking on [Discord server](https://discord.gg/R7fVDrjsUZ) before coding large changes to make sure that your
+work is consistent with the goals and scope of the project.
