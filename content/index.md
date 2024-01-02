@@ -14,13 +14,14 @@ fictitious corporation. It is a combination of "Foo", a common [placeholder vari
 name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (think some faceless tech giant). Despite
 not being a real corporation, it continues to be a personal brand that I use for many of my projects.
 
-This website, like my other projects, features no tracking, ads, or social media integration. Enjoy your visit.
+This website, like my other projects, features zero tracking, ads, or social media integration. Enjoy your visit.
 
 ## Reaching Out
 
-If you'd like to get in touch, stop by the [Discord server](https://discord.gg/R7fVDrjsUZ) for most matters, or email me
-at [alex@foosoft.net](mailto:alex@foosoft.net) instead. Check out the [contributing](/projects/contributing) guide if
-you are interested in submitting code changes for any of my projects. Looking forward to hearing from you!
+If you'd like to get in touch, stop by the [Discord server](https://discord.gg/R7fVDrjsUZ) or email me at
+[alex@foosoft.net](mailto:alex@foosoft.net) directly. Check out the [contributing](/projects/contributing) guide if you
+are interested in participating in the development of my [projects](https://git.foosoft.net/alex) by submitting code
+patches. Talk to you soon.
 
 ![](img/alex.png)
 
