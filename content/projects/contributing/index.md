@@ -22,11 +22,12 @@ Instead of forking and submitting pull requests, simply email me your patchset a
     git clone git.foosoft.net/alex/name_of_project.git
     ```
 2.  Implement your feature or bugfix.
-3.  Create a patchset against the `origin/master` branch:
+3.  Commit the change to your local branch.
+4.  Create a patchset against the `origin/master` branch:
     ```bash
     git format-patch origin/master
     ```
-4.  Email me the resulting `*.patch` files.
+5.  Email me the resulting `*.patch` files.
 
 Consider asking on [Discord](https://discord.gg/R7fVDrjsUZ) before coding large changes to make sure that your work is
 consistent with the goals and scope of the project.
