@@ -20,7 +20,7 @@ This website, like my other projects, features no tracking, ads, or social media
 
 If you'd like to get in touch, stop by the [Discord server](https://discord.gg/R7fVDrjsUZ) for most matters, or email me
 at [alex@foosoft.net](mailto:alex@foosoft.net) instead. Check out the [contributing](/projects/contributing) guide if
-you are interested in submitting code changes for any of my projects.
+you are interested in submitting code changes for any of my projects. Looking forward to hearing from you!
 
 ![](img/alex.png)
 
