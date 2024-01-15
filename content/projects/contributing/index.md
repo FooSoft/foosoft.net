@@ -14,7 +14,7 @@ insufficient for keeping track of long term goals, so I may still use a few tick
 
 ## Submitting Changes
 
-Instead of forking and submitting pull requests, simply [email me](mailto:git@foosoft.net) your patchset. Creating a one
+Instead of forking and submitting pull requests, simply [email me](mailto:git@foosoft.net) your patchset. Creating one
 is easy:
 
 1.  Clone the project you wish to update:
