@@ -46,4 +46,5 @@ source to make them more reusable for others that choose to do so. I'm no longer
 the user base or hunting for GitHub stars. Amusingly, I've never noticed any correlation between the projects that were
 popular and the projects that I actually enjoyed working on.
 
-If you are interested in contributing to my projects, please see the new [contributing](/projects/contributing) guide.
+If you are interested in contributing to my projects, please see the new [contributing guide](/projects/contributing)
+for details.

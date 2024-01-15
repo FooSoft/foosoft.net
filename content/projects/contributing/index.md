@@ -1,4 +1,4 @@
-# Contributing
+# Contributing Guide
 
 The [project server](http://git.foosoft.net/alex) for this site does not permit user registration. You will not be able
 to create issues or open pull requests. Unfortunately, hosting user content of any kind introduces many liabilities
