@@ -450,6 +450,10 @@ kbd {
 }
 
 .split {
-    display: inline-block;
-    vertical-align: top;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.split-expand {
+    flex: 1 0 50%;
 }

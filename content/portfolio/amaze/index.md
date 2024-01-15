@@ -24,8 +24,7 @@ multiplayer capability for local wireless play.
 
 ![](img/poc-awe.png)
 
-</div>
-<div class="split">
+<div class="split-expand">
 
 *   World objects including pickups, breakables, obstacles, and puzzle elements.
 *   Map geometry traversal abilities such as ledge grab, sidle, and climbing.
@@ -34,6 +33,7 @@ multiplayer capability for local wireless play.
 *   Multiplayer lobbies, player matching, and the download and play feature.
 *   Versatile damage system which included various unique status effects.
 
+</div>
 </div>
 
 ## Pirates of the Caribbean: Dead Man's Chest
@@ -47,8 +47,7 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 
 ![](img/poc-dmc.png)
 
-</div>
-<div class="split">
+<div class="split-expand">
 
 *   World objects including powerups, breakables, obstacles, and puzzle elements.
 *   Paper-dolling system which allowed players and enemies to wield equipment.
@@ -57,6 +56,7 @@ campaign, this title features a co-op multi-player mode and three mini-games: *W
 *   Camera effect and rail system used throughout the adventure mode.
 *   Scripting support for in-game triggers, object, and events.
 
+</div>
 </div>
 
 ## Studio Tools and Support
@@ -76,8 +76,7 @@ project needs and personal preferences.
 
 ![](img/quintessence.png)
 
-</div>
-<div class="split">
+<div class="split-expand">
 
 *   Main tool UI in .NET Windows Forms.
 *   Visual Source Safe integration.
@@ -85,4 +84,5 @@ project needs and personal preferences.
 *   Exporting map formats to raw ROM data.
 *   Requirement gathering and user support.
 
+</div>
 </div>

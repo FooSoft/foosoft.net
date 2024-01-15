@@ -45,8 +45,7 @@ my career as a software engineer.
 
 ![](img/gw2.png)
 
-</div>
-<div class="split">
+<div class="split-expand">
 
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
@@ -57,4 +56,5 @@ my career as a software engineer.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
 
+</div>
 </div>
