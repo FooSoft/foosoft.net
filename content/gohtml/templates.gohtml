@@ -1,0 +1,214 @@
+{{define "header"}}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="darkreader" content="disable">
+        <link rel="alternate" type="application/atom+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.atom">
+        <link rel="alternate" type="application/feed+json" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.json">
+        <link rel="alternate" type="application/rss+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.xml">
+        <link rel="stylesheet" href="/css/main.css">
+        {{if .Props.Title}}
+        <title>FooSoft Productions - {{.Props.Title}}</title>
+        {{else if eq .Props.Layout "tag"}}
+        <title>FooSoft Productions - Tagged #{{.Props.TagState.CurrentTag.RawName}}</title>
+        {{else if eq .Props.Layout "index"}}
+        <title>FooSoft Productions - Index of /{{.Dir}}</title>
+        {{else}}
+        <title>FooSoft Productions</title>
+        {{end}}
+    </head>
+    <body>
+        <header>
+            <nav id="navbar">
+                <div id="navbar-brand">
+                    <a href="/"><img src="/img/brand.svg" alt="FooSoft Productions"></a>
+                </div>
+                <input type="checkbox" id="navbar-burger"/>
+                <label for="navbar-burger" id="navbar-plate" tabindex="-1">&#9776;</label>
+                <div id="navbar-links">
+                    {{$area := .Props.Area}}
+                    <a href="/" class="{{if $area}}{{if eq $area "readme"}}active{{end}}{{end}}">Readme</a>
+                    <a href="/posts" class="{{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}">Posts</a>
+                    <a href="/projects" class="{{if $area}}{{if eq $area "projects"}}active{{end}}{{end}}">Projects</a>
+                    <a href="/portfolio" class="{{if $area}}{{if eq $area "portfolio"}}active{{end}}{{end}}">Portfolio</a>
+                    <a href="/tags" class="{{if $area}}{{if eq $area "tags"}}active{{end}}{{end}}">Tags</a>
+                </div>
+            </nav>
+            <div id="lightbox" tabindex="0" class="hidden"></div>
+        </header>
+        <section>
+        {{template "title" .}}
+        {{template "tag-list" .}}
+{{end}}
+
+
+{{define "footer"}}
+        </section>
+        <script src="/js/main.js"></script>
+    </body>
+</html>
+{{end}}
+
+
+{{define "title"}}
+{{if .Props.Title}}<h1>{{.Props.Title}}{{if .Props.Git}}<a href="https://git.foosoft.net/alex/{{.Props.Git}}" class="git-download">&#xf090;</a>{{end}}</h1>{{end}}
+{{end}}
+
+
+{{define "tag-list"}}
+{{if .Props.TagState.CurrentTags}}
+<div class="tag-list">
+    {{range .Props.TagState.CurrentTags}}
+    <a class="tag" href="/{{.IndexFile.Dir}}">{{.RawName}}</a>
+    {{end}}
+</div>
+{{end}}
+{{end}}
+
+
+{{define "description-list"}}
+<ul>{{range .}}{{template "description-list-item" .}}{{end}}</ul>
+{{end}}
+
+{{define "description-list-item"}}
+<li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Description}}: {{.Props.Description}}{{end}}</li>
+{{end}}
+
+
+{{define "post-list"}}
+<div class="post-list">
+    {{range .}}{{template "post-list-item" .}}{{end}}
+</div>
+{{end}}
+
+{{define "post-list-item"}}
+<div class="post-date">
+    {{.Props.Date.Format "Jan 2, 2006"}}
+</div>
+<div class="post-description">
+    <h2><a href="/{{.Dir}}">{{.Props.Title}}</a></h2>
+    {{template "tag-list" .}}
+    <p>{{.Props.Description}}</p>
+</div>
+{{end}}
+
+
+{{define "page"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+
+{{template "footer" .}}
+{{end}}
+
+
+{{define "forward"}}
+{{template "header" .}}
+
+<p>The requested file has been moved to a <a href="{{.Props.PathNew}}">new location</a>. Please update your links and bookmarks.</p>
+
+{{template "footer" .}}
+{{end}}
+
+
+{{define "tag"}}
+{{template "header" .}}
+
+<h1>Tagged <a href="/{{.Props.TagState.CurrentTag.IndexFile.Dir}}" class="tag">{{.Props.TagState.CurrentTag.RawName}}</a></h1>
+<ul>
+    {{range .Props.TagState.CurrentTag.TaggedFiles}}
+    <li><a href="/{{.Dir}}">{{.Props.Title}}</a>{{if .Props.Description}}: {{.Props.Description}}{{end}}</li>
+    {{end}}
+</ul>
+
+{{template "footer" .}}
+{{end}}
+
+
+{{define "tags"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+
+<ul>
+    {{range .Props.TagState.TagsByName}}
+    <li><a href="/{{.IndexFile.Dir}}" class="tag">{{.RawName}}</a> ({{len .TaggedFiles}})</li>
+    {{end}}
+</ul>
+
+{{template "footer" .}}
+{{end}}
+
+
+{{define "index"}}
+{{template "header" .}}
+
+<h1>Index of /{{.Dir}}</h1>
+<table class="directory">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Size</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{range .Props.Files}}
+        <tr>
+            {{if .IsDir}}
+            <td class="directory-child">
+                <div class="directory-group"><span class="icon">&#xe2c7;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></div>
+            </td>
+            <td></td>
+            {{else}}
+            <td class="directory-child">
+                <div class="directory-group"><span class="icon">&#xe873;</span>&nbsp;<a href="/{{.Path}}">{{.Name}}</a></div>
+            </td>
+            <td>{{.File.Size}}</td>
+            {{end}}
+        </tr>
+        {{end}}
+    </tbody>
+</table>
+
+{{template "footer" .}}
+{{end}}
+
+
+{{define "posts"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+
+{{template "post-list" .Props.Groups.posts}}
+{{template "footer" .}}
+{{end}}
+
+
+{{define "portfolio"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+
+{{template "post-list" .Props.Groups.portfolio}}
+{{template "footer" .}}
+{{end}}
+
+
+{{define "projects"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+<h2>Active</h2>
+<p>These projects are ready to be used, but are still under active development.</p>
+{{template "description-list" .Props.Groups.ProjectsActive}}
+<h2>Complete</h2>
+<p>These projects have either met or exceeded the goals I had envisioned for them.</p>
+{{template "description-list" .Props.Groups.ProjectsComplete}}
+<h2>Abandoned</h2>
+<p>These projects were abandoned due to lack of time or interest, but may be of use as reference.</p>
+{{template "description-list" .Props.Groups.ProjectsAbandoned}}
+
+{{template "footer" .}}
+{{end}}
