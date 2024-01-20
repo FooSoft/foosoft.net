@@ -16,7 +16,7 @@ I think most would agree that GitHub was a social network of sorts from its outs
 Social networks back then (and other "big web" sites in general) were more focused providing user value in order to
 encourage platform adoption. Over time, as these platforms attained monopolies in their respective domains, user value
 took a back seat to attaining business goals. This phenomenon, coined as
-[enshittification](https://en.wikipedia.org/wiki/Enshittification) by Cory Doctorow is described as the following:
+[enshittification](https://en.wikipedia.org/wiki/Enshittification) by Cory Doctorow, is described as follows:
 
 > Here is how platforms die: first, they are good to their users; then they abuse their users to make things better for
 their business customers; finally, they abuse those business customers to claw back all the value for themselves. Then,
@@ -29,7 +29,7 @@ Unfortunately, while still providing user value, GitHub has advanced significant
 have been many examples of this over the past several years, such as:
 
 *   Forced algorithmic repository recommendations, many of which cannot be disabled.
-*   Inline advertisements: "Do you know you can ask your organization to pay for Copilot?"
+*   Inline advertisements: "Did you know you can ask your organization to pay for Copilot?"
 *   Arbitrary policy changes to require 2FA before letting me access my own repositories.
 *   Training AI for current and future [paid products](https://githubnext.com/) on my code with no way to opt out.
 
