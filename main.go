@@ -42,12 +42,12 @@ func (*indexRenamer) Name() string {
 	return "indexRenamer"
 }
 
-func (*indexRenamer) Initialize(context goldsmith.Context) error {
+func (*indexRenamer) Initialize(context *goldsmith.Context) error {
 	context.Filter(wildcard.New("**/README.md"))
 	return nil
 }
 
-func (*indexRenamer) Process(context goldsmith.Context, inputFile goldsmith.File) error {
+func (*indexRenamer) Process(context *goldsmith.Context, inputFile *goldsmith.File) error {
 	dir := path.Dir(inputFile.Path())
 	inputFile.Rename(path.Join(dir, "index.md"))
 	context.DispatchFile(inputFile)
@@ -62,13 +62,13 @@ func (*titleFixer) Name() string {
 	return "titleFixer"
 }
 
-func (self *titleFixer) Initialize(context goldsmith.Context) error {
+func (self *titleFixer) Initialize(context *goldsmith.Context) error {
 	self.titleExp = regexp.MustCompile(`(?m)^\s*#([^#].*)$`)
 	context.Filter(wildcard.New("**/*.md"))
 	return nil
 }
 
-func (self *titleFixer) Process(context goldsmith.Context, inputFile goldsmith.File) error {
+func (self *titleFixer) Process(context *goldsmith.Context, inputFile *goldsmith.File) error {
 	var inputData bytes.Buffer
 	if _, err := io.Copy(&inputData, inputFile); err != nil {
 		return err
@@ -159,7 +159,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("nord"))),
 	)
 
-	collectionComparer := func(i, j goldsmith.File) bool {
+	collectionComparer := func(i, j *goldsmith.File) bool {
 		if iData, iOk := i.Prop("Date"); iOk {
 			if jData, jOk := j.Prop("Date"); jOk {
 				return iData.(time.Time).UnixNano() > jData.(time.Time).UnixNano()
