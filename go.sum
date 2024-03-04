@@ -2,6 +2,8 @@ git.foosoft.net/alex/goldsmith v0.0.0-20240220062321-771b40e82e8e h1:X3xTBbE1eVD
 git.foosoft.net/alex/goldsmith v0.0.0-20240220062321-771b40e82e8e/go.mod h1:ig277iXKBJKLN9NGSmZlg5T2wWqFLgqHJyeMgrOFnlk=
 git.foosoft.net/alex/goldsmith v0.0.0-20240303191450-ab0c1c53d26a h1:DNzprW9r0hhBVpBABhpjOw8C9Ss93vXJXRoboArb4Xs=
 git.foosoft.net/alex/goldsmith v0.0.0-20240303191450-ab0c1c53d26a/go.mod h1:ig277iXKBJKLN9NGSmZlg5T2wWqFLgqHJyeMgrOFnlk=
+git.foosoft.net/alex/goldsmith v0.0.0-20240304005003-05f7ee528084 h1:h/uJoW7UPk/Z2vrL6j45ialjiVAMZY29knhBKxyw+Cc=
+git.foosoft.net/alex/goldsmith v0.0.0-20240304005003-05f7ee528084/go.mod h1:ig277iXKBJKLN9NGSmZlg5T2wWqFLgqHJyeMgrOFnlk=
 github.com/BurntSushi/toml v1.3.2 h1:o7IhLm0Msx3BaB+n3Ag7L8EVlByGnpq14C4YWiu/gL8=
 github.com/BurntSushi/toml v1.3.2/go.mod h1:CxXYINrC8qIiEnFrOxCa7Jy5BFHlXnUU2pbicEuybxQ=
 github.com/PuerkitoBio/goquery v1.8.1 h1:uQxhNlArOIdbrH1tr0UXwdVFgDcZDrZVdcpygAcwmWM=

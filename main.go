@@ -175,7 +175,8 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		return strings.Compare(i.Path(), j.Path()) < 0
 	}
 
-	errs := goldsmith.Begin(contentDir).
+	var gs goldsmith.Goldsmith
+	errs := gs.Begin(contentDir).
 		Cache(cacheDir).
 		Clean(true).
 		Chain(rule.New()).

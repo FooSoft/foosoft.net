@@ -3,7 +3,7 @@ module git.foosoft.net/alex/foosoft.net.git
 go 1.18
 
 require (
-	git.foosoft.net/alex/goldsmith v0.0.0-20240303191450-ab0c1c53d26a
+	git.foosoft.net/alex/goldsmith v0.0.0-20240304005003-05f7ee528084
 	github.com/yuin/goldmark v1.7.0
 	github.com/yuin/goldmark-highlighting/v2 v2.0.0-20230729083705-37449abec8cc
 )
