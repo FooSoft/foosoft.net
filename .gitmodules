@@ -64,9 +64,6 @@
 [submodule "content/projects/mdview"]
 	path = content/projects/mdview
 	url = ssh://git@git.foosoft.net:2222/alex/mdview.git
-[submodule "content/projects/goldsmith-components"]
-	path = content/projects/goldsmith-components
-	url = ssh://git@git.foosoft.net:2222/alex/goldsmith-components.git
 [submodule "content/projects/goldsmith-samples"]
 	path = content/projects/goldsmith-samples
 	url = ssh://git@git.foosoft.net:2222/alex/goldsmith-samples.git
