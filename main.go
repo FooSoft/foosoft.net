@@ -175,10 +175,12 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		return strings.Compare(i.Path(), j.Path()) < 0
 	}
 
-	var gs goldsmith.Goldsmith
+	gs := goldsmith.Goldsmith{
+		CacheDir: cacheDir,
+		Clean:    true,
+	}
+
 	errs := gs.Begin(contentDir).
-		Cache(cacheDir).
-		Clean(true).
 		Chain(rule.New()).
 		Chain(new(indexRenamer)).
 		Chain(new(titleFixer)).
