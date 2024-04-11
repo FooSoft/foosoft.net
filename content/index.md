@@ -16,7 +16,7 @@ not being a real corporation, it continues to be a personal brand that I use for
 for any reason, hop onto [Discord](https://discord.gg/R7fVDrjsUZ) or [email me](mailto:alex@foosoft.net) directly
 instead.
 
-This website, like my other projects, features zero tracking, ads, or social media integration. Enjoy your visit.
+This website, like my other projects, features zero big tech tracking, ads, or social media integration. Enjoy your visit.
 
 ![](img/alex.png)
 
