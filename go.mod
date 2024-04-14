@@ -3,7 +3,7 @@ module git.foosoft.net/alex/foosoft.net.git
 go 1.18
 
 require (
-	git.foosoft.net/alex/goldsmith v0.0.0-20240407053025-90326ba08171
+	git.foosoft.net/alex/goldsmith v0.0.0-20240409173451-0e6946b01046
 	github.com/yuin/goldmark v1.7.1
 	github.com/yuin/goldmark-highlighting/v2 v2.0.0-20230729083705-37449abec8cc
 )
@@ -11,9 +11,7 @@ require (
 require (
 	github.com/BurntSushi/toml v1.3.2 // indirect
 	github.com/PuerkitoBio/goquery v1.9.1 // indirect
-	github.com/alecthomas/assert/v2 v2.6.0 // indirect
 	github.com/alecthomas/chroma/v2 v2.13.0 // indirect
-	github.com/alecthomas/repr v0.4.0 // indirect
 	github.com/andybalholm/cascadia v1.3.2 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.6.1 // indirect
 	github.com/disintegration/imaging v1.6.2 // indirect
