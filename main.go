@@ -213,10 +213,12 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 }
 
 func main() {
-	update := flag.Bool("watch", false, "watch for file changes and update")
-	port := flag.Int("port", 8080, "server port")
-	flag.Parse()
+	var (
+		update = flag.Bool("watch", false, "watch for file changes and update")
+		port   = flag.Int("port", 8080, "server port")
+	)
 
+	flag.Parse()
 	if flag.NArg() != 1 {
 		log.Fatal("unexpected number of arguments")
 	}
