@@ -3,14 +3,14 @@ module git.foosoft.net/alex/foosoft.net.git
 go 1.18
 
 require (
-	git.foosoft.net/alex/goldsmith v0.0.0-20240409173451-0e6946b01046
+	git.foosoft.net/alex/goldsmith v0.0.0-20240506025616-0c0b3de8e4cd
 	github.com/yuin/goldmark v1.7.1
 	github.com/yuin/goldmark-highlighting/v2 v2.0.0-20230729083705-37449abec8cc
 )
 
 require (
 	github.com/BurntSushi/toml v1.3.2 // indirect
-	github.com/PuerkitoBio/goquery v1.9.1 // indirect
+	github.com/PuerkitoBio/goquery v1.9.2 // indirect
 	github.com/alecthomas/chroma/v2 v2.13.0 // indirect
 	github.com/andybalholm/cascadia v1.3.2 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.6.1 // indirect
@@ -18,10 +18,10 @@ require (
 	github.com/dlclark/regexp2 v1.11.0 // indirect
 	github.com/fsnotify/fsnotify v1.7.0 // indirect
 	github.com/gorilla/feeds v1.1.2 // indirect
-	github.com/tdewolff/minify/v2 v2.20.19 // indirect
-	github.com/tdewolff/parse/v2 v2.7.12 // indirect
-	golang.org/x/image v0.15.0 // indirect
+	github.com/tdewolff/minify/v2 v2.20.20 // indirect
+	github.com/tdewolff/parse/v2 v2.7.13 // indirect
+	golang.org/x/image v0.16.0 // indirect
 	golang.org/x/net v0.24.0 // indirect
-	golang.org/x/sys v0.19.0 // indirect
+	golang.org/x/sys v0.20.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
