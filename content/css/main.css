@@ -25,18 +25,18 @@
  */
 
 @font-face {
-    font-family: roboto;
-    src: url(/ttf/Roboto-Regular.ttf);
+    font-family: noto-serif;
+    src: url(/ttf/NotoSans-Regular);
 }
 
 @font-face {
-    font-family: roboto-mono;
-    src: url(/ttf/RobotoMono-Regular.ttf);
+    font-family: noto-serif;
+    src: url(/ttf/NotoSerif-Regular);
 }
 
 @font-face {
-    font-family: roboto-slab;
-    src: url(/ttf/RobotoSlab-Regular.ttf);
+    font-family: victor-mono;
+    src: url(/ttf/VictorMono-Regular.ttf);
 }
 
 @font-face {
@@ -51,7 +51,7 @@
 body {
     background-color: var(--nord0);
     color: var(--nord4);
-    font-family: roboto, sans-serif;
+    font-family: noto-serif, sans-serif;
     margin: 0;
 }
 
@@ -132,7 +132,7 @@ section blockquote p {
 
 h1, h2, h3, h4, h5, h6 {
     color: var(--nord7);
-    font-family: roboto-slab, serif;
+    font-family: noto-serif, serif;
     font-weight: normal;
     margin: 1rem 0 1rem 0;
 }
@@ -187,7 +187,7 @@ td {
  */
 
 pre, code, kbd {
-    font-family: roboto-mono, monospace;
+    font-family: victor-mono, monospace;
     font-size: 0.95rem;
 }
 
