@@ -30,8 +30,8 @@
 }
 
 @font-face {
-    font-family: noto-serif;
-    src: url(/ttf/NotoSerif-Regular);
+    font-family: roboto-mono;
+    src: url(/ttf/RobotoMono-Regular.ttf);
 }
 
 @font-face {
@@ -187,7 +187,7 @@ td {
  */
 
 pre, code, kbd {
-    font-family: victor-mono, monospace;
+    font-family: roboto-mono, monospace;
     font-size: 0.95rem;
 }
 
