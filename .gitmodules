@@ -79,3 +79,6 @@
 [submodule "content/projects/mex"]
 	path = content/projects/mex
 	url = ssh://git@git.yatskov.com:2222/alex/mex.git
+[submodule "content/projects/argonaut"]
+	path = content/projects/argonaut.nvim
+	url = https://git.yatskov.com/alex/argonaut.nvim

@@ -11,6 +11,13 @@ props.Git = "anki-connect"
 props.Tags = ["anki", "anki-connect", "extension", "gpl license", "japanese", "python", "yomichan"]
 
 [[apply]]
+accept = ["argonaut.nvim/README.md"]
+props.Collection = "ProjectsActive"
+props.Description = "Wrap and unwrap function arguments, lists, and dictionaries in Vim."
+props.Git = "argonaut.nvim"
+props.Tags = ["extension", "mit license", "vim", "lua"]
+
+[[apply]]
 accept = ["goldsmith/README.md"]
 props.Collection = "ProjectsActive"
 props.Description = "Static pipeline-based website generator written in Go."
@@ -26,10 +33,10 @@ props.Tags = ["generator", "golang", "markdown", "mdview", "mit license", "web"]
 
 [[apply]]
 accept = ["vim-argwrap/README.md"]
-props.Collection = "ProjectsActive"
+props.Collection = "ProjectsComplete"
 props.Description = "Wrap and unwrap function arguments, lists, and dictionaries in Vim."
 props.Git = "vim-argwrap"
-props.Tags = ["vim-argwrap", "extension", "mit license", "vim"]
+props.Tags = ["extension", "mit license", "vim"]
 
 [[apply]]
 accept = ["yomichan/README.md"]
