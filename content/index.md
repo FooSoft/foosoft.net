@@ -1,23 +1,7 @@
 +++
-Area = "readme"
-Layout = "page"
+Area = "posts"
+Layout = "posts"
+Title = "Posts"
 +++
 
-# Readme
-
-Hi, my name is Alex Yatskov; welcome to my homepage. I am a software engineer living in Washington State, USA. My
-interests include learning about technology, contributing to [open source](/projects), studying the
-[Japanese](/tags/japanese) language, and enjoying nature.
-
-FooSoft Productions goes back to my days in high school, when I thought it would be cool to attribute my work to a
-fictitious corporation. It is a combination of "Foo", a common [placeholder variable
-name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (think some faceless tech giant). Despite
-not being a real corporation, it continues to be a personal brand that I use for many of my projects. To get in touch
-for any reason, hop onto [Discord](https://discord.gg/R7fVDrjsUZ) or [email me](mailto:alex@foosoft.net) directly
-instead.
-
-This website, like my other projects, features zero tracking, ads, or social media integration. Enjoy your visit.
-
-![](img/alex.png)
-
-よろしくお願いします
+Opinions expressed are my own. Feeds are available in [RSS](/feeds/posts.xml), [Atom](/feeds/posts.atom), and [JSON](/feeds/posts.json) formats.

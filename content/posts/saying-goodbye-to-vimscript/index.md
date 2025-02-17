@@ -1,22 +1,14 @@
 +++
 Date = 2022-11-12
 Description = "A walkthrough for completely migrating a Neovim configuration from Vimscript to Lua."
-Tags = ["guide", "lua", "vim"]
+Title = "Saying Goodbye to Vimscript"
 +++
 
-# Saying Goodbye to Vimscript
-
-After using Neovim exclusively for the past several years, I've decided it's finally time to migrate all my
-configuration files from Vimscript to Lua. I no longer wish to remember the syntax peculiarities of an archaic language
-not used anywhere else. Similarly, I can't think of a reason to ever return to vanilla Vim. In this post, I summarize
-what needs to be done to switch to lua for others thinking of taking the dive.
+After using Neovim exclusively for the past several years, I've decided it's finally time to migrate all my configuration files from Vimscript to Lua. I no longer wish to remember the syntax peculiarities of an archaic language not used anywhere else. Similarly, I can't think of a reason to ever return to vanilla Vim. In this post, I summarize what needs to be done to switch to lua for others thinking of taking the dive.
 
 ## File Layout
 
-To get started with Lua, replace your `init.vim` file with `init.lua`. Note that if you have both files present at once,
-Neovim will complain and your configuration will not load. The scripts contained in the `ftplugin` directory can also be
-converted to Lua in the same way. Finally, it is also possible to split the configuration into multiple files by
-creating a `lua` subdirectory and using `require` to import scripts contained therein.
+To get started with Lua, replace your `init.vim` file with `init.lua`. Note that if you have both files present at once, Neovim will complain and your configuration will not load. The scripts contained in the `ftplugin` directory can also be converted to Lua in the same way. Finally, it is also possible to split the configuration into multiple files by creating a `lua` subdirectory and using `require` to import scripts contained therein.
 
 ```lua
 require('common')
@@ -47,11 +39,7 @@ With these changes, your directory structure may look similar to this:
     └── plugins
 ```
 
-If you use [Neovim Qt](https://github.com/equalsraf/neovim-qt), you may be wondering about the presence of `ginit.lua`
-from the above file listing. Unfortunately, Neovim Qt does not support a Lua-only configuration path and insists on
-using `ginit.vim` for GUI-specific configuration. Furthermore, attempting to include Neovim Qt specific commands in
-`init.lua` will cause errors on load (tests for GUI presence via `has` do not appear to work). Fortunately, we can to
-use auto command to conditionally `require` the `ginit.lua` file only when running under a GUI.
+If you use [Neovim Qt](https://github.com/equalsraf/neovim-qt), you may be wondering about the presence of `ginit.lua` from the above file listing. Unfortunately, Neovim Qt does not support a Lua-only configuration path and insists on using `ginit.vim` for GUI-specific configuration. Furthermore, attempting to include Neovim Qt specific commands in `init.lua` will cause errors on load (tests for GUI presence via `has` do not appear to work). Fortunately, we can to use auto command to conditionally `require` the `ginit.lua` file only when running under a GUI.
 
 ```lua
 vim.api.nvim_create_autocmd(
@@ -68,9 +56,7 @@ vim.api.nvim_create_autocmd(
 
 ## Color Scheme and Leader
 
-The color scheme can be set by executing the same `colorscheme` command as in Vim. There are two different ways to do
-this, with the latter looking a bit cleaner than the former. This pattern of treating the command name as a callable
-method in `cmd` extends to other commands (including ones exposed by plugins) as well.
+The color scheme can be set by executing the same `colorscheme` command as in Vim. There are two different ways to do this, with the latter looking a bit cleaner than the former. This pattern of treating the command name as a callable method in `cmd` extends to other commands (including ones exposed by plugins) as well.
 
 ```lua
 vim.cmd('colorscheme solarized8')
@@ -87,10 +73,7 @@ vim.g.mapleader = ' '
 
 ## Core Options
 
-Consider comparing your configuration against the [defaults](https://neovim.io/doc/user/options.html) listed in the
-documentation. Neovim ships with mostly sane defaults and you can reduce the size of your configuration file by skipping
-redundant settings. Note that boolean settings in Vim that start with no when `false` (such as `nonumber`) are
-represented by assignments instead.
+Consider comparing your configuration against the [defaults](https://neovim.io/doc/user/options.html) listed in the documentation. Neovim ships with mostly sane defaults and you can reduce the size of your configuration file by skipping redundant settings. Note that boolean settings in Vim that start with no when `false` (such as `nonumber`) are represented by assignments instead.
 
 ```lua
 vim.opt.autowrite = true
@@ -118,9 +101,7 @@ vim.opt.writebackup = false
 
 ## Plugin Configuration
 
-Plugins written for Vim are generally configured with global variables; these are exposed in the `vim.g` table.
-Vimscript supports namespaces via the `#` character, which can cause syntax issues for Lua. To workaround this problem,
-use the square bracket index operator on the table instead.
+Plugins written for Vim are generally configured with global variables; these are exposed in the `vim.g` table. Vimscript supports namespaces via the `#` character, which can cause syntax issues for Lua. To workaround this problem, use the square bracket index operator on the table instead.
 
 ```lua
 -- vim-airline
@@ -140,9 +121,7 @@ vim.g.go_version_warning = 0
 
 ## Key Mappings
 
-Key mappings are also reasonably straightforward. The main difference from vanilla Vim is that commands must start with
-with a `<cmd>` tag instead of the `:` prefix. When defining key mappings for a combination of modes (such as normal and
-visual), the mode parameter has to be specified as a Lua table; a comma-delimited string will not work.
+Key mappings are also reasonably straightforward. The main difference from vanilla Vim is that commands must start with with a `<cmd>` tag instead of the `:` prefix. When defining key mappings for a combination of modes (such as normal and visual), the mode parameter has to be specified as a Lua table; a comma-delimited string will not work.
 
 ```lua
 -- common keymaps
@@ -184,8 +163,7 @@ vim.keymap.set('n', '<leader>fl', vim.cmd.Lines)
 
 ## Auto Commands
 
-Auto commands are defined as a list of conditions followed by a table specifying what you want the action to do. Unlike
-key mappings, it is possible to declare the condition list as either a table or a comma-delimited string.
+Auto commands are defined as a list of conditions followed by a table specifying what you want the action to do. Unlike key mappings, it is possible to declare the condition list as either a table or a comma-delimited string.
 
 ```lua
 vim.api.nvim_create_autocmd(

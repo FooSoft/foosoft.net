@@ -1,6 +1,0 @@
-[[apply]]
-accept = ["*/*.md"]
-props.Area = "posts"
-props.Collection = "posts"
-props.Feed = "posts"
-props.Layout = "page"

@@ -1,16 +1,10 @@
 +++
 Date = 2022-07-16
 Description = "How to squash all commits in a topic branch without interactive pick/squash selection."
-Tags = ["git", "guide"]
+Title = "Squashing All Commits in a Git Topic Branch"
 +++
 
-# Squashing All Commits in a Git Topic Branch
-
-When all work in a [topic branch](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows#_topic_branch) is
-complete and we are ready to bring the changes back to the `master` branch (or open a pull request), it may be a good
-idea to clean up the commit history first. This is especially true if your commits are full of messages like "WIP",
-"fixing", "progress", etc. Even more frequently, the individual topic commits are nothing but noise and you simply want
-to squash all of them.
+When all work in a [topic branch](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows#_topic_branch) is complete and we are ready to bring the changes back to the `master` branch (or open a pull request), it may be a good idea to clean up the commit history first. This is especially true if your commits are full of messages like "WIP", "fixing", "progress", etc. Even more frequently, the individual topic commits are nothing but noise and you simply want to squash all of them.
 
 Let's assume that this is our commit log:
 ```git
@@ -89,14 +83,11 @@ squash c9e1e68 Progress
 ...
 ```
 
-There is nothing wrong with this approach, but it get cumbersome if you have dozens of commits. A quicker way would be
-to reset the branch to the start of the topic changes, and re-commit as follows:
+There is nothing wrong with this approach, but it get cumbersome if you have dozens of commits. A quicker way would be to reset the branch to the start of the topic changes, and re-commit as follows:
 
 ```
 git reset --soft 9e2d24395008af39c6192df128bcbce0deaa2732
 git commit -m "Everything required for my new feature"
 ```
 
-This operation has the advantage of being non-interactive, and produces the same result (at the cost of flexibility in
-specifying what to squash). If you are like me and prefer to squash all topic commits anyway, this may be an improvement
-to your git workflow.
+This operation has the advantage of being non-interactive, and produces the same result (at the cost of flexibility in specifying what to squash). If you are like me and prefer to squash all topic commits anyway, this may be an improvement to your git workflow.

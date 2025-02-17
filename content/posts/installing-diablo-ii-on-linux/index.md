@@ -1,15 +1,10 @@
 +++
 Date = 2018-04-28
 Description = "Installing Diablo II with the GLIDE3-to-OpenGL-Wrapper and PlugY on Linux using the original disk ISOs."
-Tags = ["diablo", "games", "guide", "linux"]
+Title = "Installing Diablo II on Linux"
 +++
 
-# Installing Diablo II on Linux
-
-Originally released in 2000, Diablo II can be a hassle to get up and running on any modern operating system. The setup
-process is even more involved if you wish to make the game look its best via the
-[GLIDE3-to-OpenGL-Wrapper](http://www.svenswrapper.de/english/), while enabling online-only features with
-[PlugY](http://plugy.free.fr/en/index.html) in single player... all on Linux, using images of the original disks!
+Originally released in 2000, Diablo II can be a hassle to get up and running on any modern operating system. The setup process is even more involved if you wish to make the game look its best via the [GLIDE3-to-OpenGL-Wrapper](http://www.svenswrapper.de/english/), while enabling online-only features with [PlugY](http://plugy.free.fr/en/index.html) in single player... all on Linux, using images of the original disks!
 
 ## Install Base Game and Expansion
 

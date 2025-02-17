@@ -1,15 +1,10 @@
 +++
 Date = 2022-06-12
 Description = "Generating and applying branch-agnostic patches for debug code in git."
-Tags = ["git", "guide"]
+Title = "Working With Patches in Git"
 +++
 
-# Working With Patches in Git
-
-As software developers, we often make local code changes for debugging, logging, and more. Oftentimes we are unable to
-commit these changes to the master code as they may make the application run slower, or even render it unusable for
-certain use cases. For lots of people that means the hacks have to be re-added every time they wish to debug something.
-This is time consuming and error-prone; fortunately, git contains all the tools needed to solve this problem.
+As software developers, we often make local code changes for debugging, logging, and more. Oftentimes we are unable to commit these changes to the master code as they may make the application run slower, or even render it unusable for certain use cases. For lots of people that means the hacks have to be re-added every time they wish to debug something. This is time consuming and error-prone; fortunately, git contains all the tools needed to solve this problem.
 
 Let's start by creating a new repository for `adder`, a simple tool that adds two numbers:
 ```bash
@@ -46,8 +41,7 @@ git add main.py
 git commit -m "Add application to add numbers"
 ```
 
-Now let's pretend that there is some sort of regression and we must add logging to investigate the issue. First, we need
-to add our custom logging library located in a new file, `logging.py`:
+Now let's pretend that there is some sort of regression and we must add logging to investigate the issue. First, we need to add our custom logging library located in a new file, `logging.py`:
 
 ```python
 def info(msg):
@@ -103,8 +97,7 @@ index 7efa5d6..d3aadba 100755
  def main(args):
 ```
 
-While the changes to `main.py` are shown, the contents of the newly added `logging.py` file are not. To fix this, simply
-add it with:
+While the changes to `main.py` are shown, the contents of the newly added `logging.py` file are not. To fix this, simply add it with:
 
 ```bash
 git add --intent-to-add logging.py
@@ -150,8 +143,7 @@ Now that we have performing the required debugging and saved the day, we can rev
 git reset --hard
 ```
 
-Let's now pretend that some time has passed and we must debug the `add` function once again. Furthermore, as a result of
-feature creep, the `adder` tool now also has to handle subtraction. The updated `main.py` file is shown below:
+Let's now pretend that some time has passed and we must debug the `add` function once again. Furthermore, as a result of feature creep, the `adder` tool now also has to handle subtraction. The updated `main.py` file is shown below:
 
 ```python
 import os
@@ -215,6 +207,4 @@ if __name__ == '__main__':
     main(sys.argv[1:])
 ```
 
-If you do run into conflicts, you can use the
-[reject](https://git-scm.com/docs/git-apply#Documentation/git-apply.txt---reject) flag to apply as many changes as
-possible, without failing the entire operation.
+If you do run into conflicts, you can use the [reject](https://git-scm.com/docs/git-apply#Documentation/git-apply.txt---reject) flag to apply as many changes as possible, without failing the entire operation.

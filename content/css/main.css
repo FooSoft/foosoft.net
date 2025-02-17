@@ -85,7 +85,7 @@ a:hover {
  */
 
 section {
-    margin: 6rem auto 1rem auto;
+    margin: 1rem auto;
     max-width: 64rem;
     padding: 0 1.5rem;
 }
@@ -94,7 +94,7 @@ section a {
     color: var(--nord8);
 }
 
-section a[href*='//']:not([href*='//foosoft.net']):not(.git-download)::after {
+section a[href*='//']:not([href*='//foosoft.net']):not([href*='//git.foosoft.net'])::after {
     content: '\e895';
     display: inline-block;
     font-family: material-icons;
@@ -241,28 +241,6 @@ kbd {
 }
 
 /*
- * Tag
- */
-
-.tag-list {
-    margin: -0.75rem 0 0.25rem 0;
-}
-
-.tag {
-    color: var(--nord9);
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-.tag + .tag {
-    margin-left: 0.25rem;
-}
-
-.tag::before {
-    content: '#';
-}
-
-/*
  * Navbar
  */
 
@@ -272,12 +250,7 @@ kbd {
     box-shadow: 0 2px 4px 0 rgba(0,0,0,0.2);
     display: flex;
     flex-wrap: wrap;
-    left: 0;
     padding: 1rem 1rem;
-    position: fixed;
-    right: 0;
-    top: 0;
-    z-index: 9998;
 }
 
 #navbar-brand {
@@ -403,34 +376,6 @@ kbd {
     position: absolute;
     top: 50%;
     transform: translate(-50%, -50%);
-}
-
-/*
- * Directory
- */
-
-.directory {
-    width: 100%;
-}
-
-.directory-child {
-    width: 95%;
-}
-
-.directory-group {
-    align-items: center;
-    display: flex;
-}
-
-/*
- * Git
- */
-
-.git-download {
-    color: var(--nord9);
-    font-family: material-icons;
-    text-decoration: none;
-    vertical-align: middle;
 }
 
 /*
