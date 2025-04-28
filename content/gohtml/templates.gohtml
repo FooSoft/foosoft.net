@@ -31,21 +31,25 @@
 {{define "footer"}}
         </main>
         <footer>
+            <hr>
             <small>Subscribe via <a href="/feeds/posts.xml/">rss</a>, or just say <a href="https://discord.gg/R7fVDrjsUZ">hello</a>.</small>
         </footer>
     </body>
 </html>
 {{end}}
 
+
 {{define "datetime"}}
     <time datetime="{{.Format "2006-01-02"}}">{{.Format "Jan 02, 2006"}}</time>
 {{end}}
+
 
 {{define "post-list"}}
 <ul class="post">
     {{range .}}{{template "post-list-item" .}}{{end}}
 </ul>
 {{end}}
+
 
 {{define "post-list-item"}}
 <li>

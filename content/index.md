@@ -17,4 +17,3 @@ FooSoft Productions goes back to my days in high school, when I thought it would
 
 *   [Keio University](http://www.sfc.keio.ac.jp/en/) / [Cyber Informatics](https://www.sfc.keio.ac.jp/en/academics/gsmg/program/ci.html) (M.S.)
 *   [University of Washington](http://www.bothell.washington.edu/) / [Computing Software Systems](https://www.uwb.edu/stem/about/divisions/css) (B.S.)
-Opinions expressed are my own.

@@ -23,7 +23,7 @@ body {
     font-family: Verdana, sans-serif;
     line-height: 1.5rem;
     margin: auto;
-    max-width: 50rem;
+    max-width: 48rem;
     padding: 1rem;
 }
 
@@ -45,20 +45,16 @@ header nav {
     color: var(--nord3);
 }
 
-header nav a {
-    /* margin-right: 0.5rem; */
-}
-
 main {
-    margin: 0 0.5rem;
+    margin: 0 0.25rem;
 }
 
 footer {
-    padding: 2rem 0;
+    padding: 1rem 0;
     text-align: center;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2, h3, h4, h5, h6, strong, b {
     color: var(--nord6);
 }
 
@@ -66,12 +62,13 @@ a {
     color: var(--nord8);
 }
 
-a:visited {
-    color: var(--nord15);
+hr {
+    border-style: none;
+    border-bottom: 1px var(--nord1) solid;
 }
 
-strong, b {
-    color: var(--nord6);
+a:visited {
+    color: var(--nord15);
 }
 
 time, pre, code, kbd {
@@ -97,8 +94,7 @@ img {
 }
 
 blockquote {
-    border-left: 1px solid var(--nord3);
-    color: var(--code-color);
+    border-left: 1px solid var(--nord1);
     font-style: italic;
     margin-left: 1rem;
     padding-left: 1rem;
