@@ -7,7 +7,7 @@ Hi, my name is Alex Yatskov; welcome to my homepage. I am a software engineer li
 
 FooSoft Productions goes back to my days in high school, when I thought it would be cool to attribute my work to a fictitious corporation. It is a combination of "Foo", a common [placeholder variable name](https://en.wikipedia.org/wiki/Foobar) used in programming, and "Soft" (think some faceless tech giant). Despite not being a real corporation, it continues to be a personal brand that I use for many of my projects.
 
-## Employment
+## Experience
 
 *   [Microsoft](./about/microsoft) / Principal Software Engineer
 *   [ArenaNet](./about/arenanet) / Programmer at Large
