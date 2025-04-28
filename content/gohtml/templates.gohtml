@@ -3,57 +3,57 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
         <meta name="darkreader-lock">
         <link rel="alternate" type="application/atom+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.atom">
         <link rel="alternate" type="application/feed+json" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.json">
         <link rel="alternate" type="application/rss+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.xml">
         <link rel="stylesheet" href="/css/main.css">
         <title>FooSoft Productions - {{.Props.Title}}</title>
-        <script defer src="/js/main.js"></script>
     </head>
     <body>
         <header>
-            <nav id="navbar">
-                <div id="navbar-brand">
-                    <a href="/"><img src="/img/brand.svg" alt="FooSoft Productions"></a>
-                </div>
-                <input type="checkbox" id="navbar-burger"/>
-                <label for="navbar-burger" id="navbar-plate" tabindex="-1">&#9776;</label>
-                <div id="navbar-links">
-                    {{$area := .Props.Area}}
-                    <a href="/" class="{{if $area}}{{if eq $area "posts"}}active{{end}}{{end}}">Posts</a>
-                    <a href="/about" class="{{if $area}}{{if eq $area "about"}}active{{end}}{{end}}">About</a>
-                </div>
+            <big class="title">FooSoft Productions</big>
+            <nav>
+                <a href="/">home</a> &nbsp;
+                <a href="/posts">posts</a> &nbsp;
+                <a href="https://git.sr.ht/~foosoft">code</a>
             </nav>
-            <div id="lightbox" tabindex="0" class="hidden"></div>
         </header>
-        <section>
+        <main>
             <h1>{{.Props.Title}}</h1>
+            {{if .Props.Date}}
+            <p>{{template "datetime" .Props.Date}}</p>
+            {{end}}
 {{end}}
 
 
 {{define "footer"}}
-        </section>
+        </main>
+        <footer>
+            <small>Subscribe via <a href="/feeds/posts.xml/">rss</a>, or just say <a href="https://discord.gg/R7fVDrjsUZ">hello</a>.</small>
+        </footer>
     </body>
 </html>
 {{end}}
 
+{{define "datetime"}}
+    <time datetime="{{.Format "2006-01-02"}}">{{.Format "Jan 02, 2006"}}</time>
+{{end}}
 
 {{define "post-list"}}
-<div class="post-list">
+<ul class="post">
     {{range .}}{{template "post-list-item" .}}{{end}}
-</div>
+</ul>
 {{end}}
 
 {{define "post-list-item"}}
-<div class="post-date">
-    {{.Props.Date.Format "Jan 2, 2006"}}
-</div>
-<div class="post-description">
-    <h2><a href="/{{.Dir}}">{{.Props.Title}}</a></h2>
-    <p>{{.Props.Description}}</p>
-</div>
+<li>
+    <span>
+        {{template "datetime" .Props.Date}}
+    </span>
+    <a href="/{{.Dir}}">{{.Props.Title}}</a>
+</li>
 {{end}}
 
 
@@ -72,15 +72,5 @@
 {{.Props.Content}}
 
 {{template "post-list" .Props.Groups.posts}}
-{{template "footer" .}}
-{{end}}
-
-
-{{define "about"}}
-{{template "header" .}}
-
-{{.Props.Content}}
-
-{{template "post-list" .Props.Groups.portfolio}}
 {{template "footer" .}}
 {{end}}

@@ -4,11 +4,5 @@ props.Layout = "page"
 
 [[apply]]
 accept = ["posts/*/*.md"]
-props.Area = "posts"
 props.Collection = "posts"
 props.Feed = "posts"
-
-[[apply]]
-accept = ["about/*/*.md"]
-props.Area = "about"
-props.Collection = "portfolio"

@@ -18,7 +18,6 @@ import (
 	"git.sr.ht/~foosoft/goldsmith/plugins/minify"
 	"git.sr.ht/~foosoft/goldsmith/plugins/rule"
 	"git.sr.ht/~foosoft/goldsmith/plugins/syndicate"
-	"git.sr.ht/~foosoft/goldsmith/plugins/thumbnail"
 	"github.com/yuin/goldmark"
 	highlighting "github.com/yuin/goldmark-highlighting/v2"
 	"github.com/yuin/goldmark/extension"
@@ -60,7 +59,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		goldmark.WithExtensions(extension.GFM, extension.Typographer),
 		goldmark.WithParserOptions(parser.WithAutoHeadingID()),
 		goldmark.WithRendererOptions(html.WithUnsafe()),
-		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("nord"))),
+		goldmark.WithExtensions(highlighting.NewHighlighting(highlighting.WithStyle("github-dark"))),
 	)
 
 	collectionComparer := func(i, j *goldsmith.File) bool {
@@ -91,7 +90,6 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(syndicate.New(baseUrl, "Feed").WithFeed("posts", feedConfig)).
 		Chain(collection.New().Comparer(collectionComparer)).
 		Chain(layout.New()).
-		Chain(thumbnail.New().Style(thumbnail.Crop)).
 		FilterPush(condition.New(self.dev)).Chain(livejs.New()).FilterPop().
 		FilterPush(condition.New(!self.dev)).Chain(minify.New()).FilterPop().
 		End(buildDir)
