@@ -23,7 +23,7 @@ body {
     font-family: Verdana, sans-serif;
     line-height: 1.5rem;
     margin: auto;
-    max-width: 48rem;
+    max-width: 52rem;
     padding: 1rem;
 }
 
@@ -52,6 +52,10 @@ main {
 footer {
     padding: 1rem 0;
     text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 2rem;
 }
 
 h1, h2, h3, h4, h5, h6, strong, b {
