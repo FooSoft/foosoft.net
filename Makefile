@@ -15,11 +15,6 @@ build:
 rebuild: clean build
 
 deploy: rebuild
-	rsync -arv --delete build/ foosoft.net:/var/www/foosoft.net
-
-diff: rebuild
-	rsync -arv --delete foosoft.net:/var/www/foosoft.net/* live/
-	meld build live
-
-sync:
-	git submodule update --remote --merge
+	tar -C build -cz . > site.tar.gz
+	hut pages publish -d foosoft.net site.tar.gz
+	rm site.tar.gz
