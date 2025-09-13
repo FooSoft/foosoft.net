@@ -11,10 +11,10 @@ clean:
 
 build:
 	go run . .
+	tar -C build -cz . > site.tar.gz
 
 rebuild: clean build
 
 deploy: rebuild
-	tar -C build -cz . > site.tar.gz
 	hut pages publish -d foosoft.net site.tar.gz
 	rm site.tar.gz
