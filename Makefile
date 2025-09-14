@@ -1,4 +1,6 @@
-.PHONY: serve clean build rebuild deploy diff sync
+.PHONY: serve clean build rebuild deploy
+
+export ARCHIVE=build.tar.gz
 
 all: build
 
@@ -8,13 +10,13 @@ serve:
 clean:
 	rm -rf cache
 	rm -rf build
+	rm -f $$ARCHIVE
 
 build:
 	go run . .
-	tar -C build -cz . > site.tar.gz
+	tar -czf $$ARCHIVE -C build .
 
 rebuild: clean build
 
 deploy: rebuild
-	hut pages publish -d foosoft.net site.tar.gz
-	rm site.tar.gz
+	hut pages publish -d foosoft.net $$ARCHIVE

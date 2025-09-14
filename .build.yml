@@ -1,9 +1,0 @@
-image: archlinux
-packages:
-  - go
-  - hut
-environment:
-  site: foosoft.net
-tasks:
-- build: make build
-- deploy: make deploy
