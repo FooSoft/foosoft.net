@@ -7,6 +7,11 @@ import (
 	"strings"
 	"time"
 
+	"github.com/yuin/goldmark"
+	highlighting "github.com/yuin/goldmark-highlighting/v2"
+	"github.com/yuin/goldmark/extension"
+	"github.com/yuin/goldmark/parser"
+	"github.com/yuin/goldmark/renderer/html"
 	"go.foosoft.net/goldsmith"
 	"go.foosoft.net/goldsmith/devserver"
 	"go.foosoft.net/goldsmith/filters/condition"
@@ -18,11 +23,6 @@ import (
 	"go.foosoft.net/goldsmith/plugins/minify"
 	"go.foosoft.net/goldsmith/plugins/rule"
 	"go.foosoft.net/goldsmith/plugins/syndicate"
-	"github.com/yuin/goldmark"
-	highlighting "github.com/yuin/goldmark-highlighting/v2"
-	"github.com/yuin/goldmark/extension"
-	"github.com/yuin/goldmark/parser"
-	"github.com/yuin/goldmark/renderer/html"
 )
 
 type builder struct {
