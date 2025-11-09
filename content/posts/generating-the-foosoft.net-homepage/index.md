@@ -15,7 +15,7 @@ This website has been rebuilt more times than I care to count. The stack evolved
 *   Bending the generator to work with your desired directory layout led to complexity and pain.
 *   Content generation was slow or non-reproducible between rebuilds.
 
-Out of all the static site I generators evaluated, Metalsmith came the closest to what I needed. I could finally begin to see a path forward to a homepage structured the way I wanted. Unfortunately, Metalsmith was quite temperamental due shortcuts added in the pipeline design in what I can only assume to be an attempt to make the generator easier to use. It became clear to me that I needed to build my own tooling to get the results I could be truly satisfied. [Goldsmith](https://git.sr.ht/~foosoft/goldsmith.git), my Golang-based static generator was born in late 2015.
+Out of all the static site I generators evaluated, Metalsmith came the closest to what I needed. I could finally begin to see a path forward to a homepage structured the way I wanted. Unfortunately, Metalsmith was quite temperamental due shortcuts added in the pipeline design in what I can only assume to be an attempt to make the generator easier to use. It became clear to me that I needed to build my own tooling to get the results I could be truly satisfied. [Goldsmith](https://git.sr.ht/~foosoft/goldsmith), my Golang-based static generator was born in late 2015.
 
 ## Goals
 
@@ -92,7 +92,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     Clean(true).
     ```
 
-4.  Chain the [rule plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/rule) to enable per-directory rules, which are specified in a `rules.toml` file:
+4.  Chain the [rule plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/rule) to enable per-directory rules, which are specified in a `rules.toml` file:
 
     ```go
     Chain(rule.New()).
@@ -146,7 +146,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     }
     ```
 
-6.  Chain the [frontmatter plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/frontmatter) to parse and strip out any metadata prefixed onto our files:
+6.  Chain the [frontmatter plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/frontmatter) to parse and strip out any metadata prefixed onto our files:
 
     ```go
     Chain(frontmatter.New()).
@@ -162,7 +162,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     +++
     ```
 
-7.  Chain the [markdown plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/markdown) to convert all Markdown files to HTML fragments:
+7.  Chain the [markdown plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/markdown) to convert all Markdown files to HTML fragments:
 
     ```go
     Chain(markdown.NewWithGoldmark(gm)).
@@ -179,7 +179,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     )
     ```
 
-8.  Push a [condition filter](https://godoc.org/git.sr.ht/~foosoft/goldsmith/filters/condition) that ensures that pipeline manipulation within its scope only happens when the page is not being generated in `devMode` (preparing content for deployment to the web server):
+8.  Push a [condition filter](https://godoc.org/go.foosoft.net/goldsmith/filters/condition) that ensures that pipeline manipulation within its scope only happens when the page is not being generated in `devMode` (preparing content for deployment to the web server):
 
     ```go
     FilterPush(condition.New(!self.dev)).
@@ -188,9 +188,9 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     FilterPop().
     ```
 
-    When generating the site for deployment, we chain the [absolute plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/absolute) to convert all relative URLs to absolute ones using the `baseUrl` (https://foosoft.net) prefix. This is required to ensure that all relative references are resolvable when the site's content is displayed in an RSS reader. We also apply the [minify plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/minify) to reduce the site's content to the minimal possible size without impacting behavior. We do not want to do this in development mode since it makes debugging the code a lot tricker! Once these two steps are completed, we pop off the condition filter and resume unconditional processing.
+    When generating the site for deployment, we chain the [absolute plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/absolute) to convert all relative URLs to absolute ones using the `baseUrl` (https://foosoft.net) prefix. This is required to ensure that all relative references are resolvable when the site's content is displayed in an RSS reader. We also apply the [minify plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/minify) to reduce the site's content to the minimal possible size without impacting behavior. We do not want to do this in development mode since it makes debugging the code a lot tricker! Once these two steps are completed, we pop off the condition filter and resume unconditional processing.
 
-9.  Chain the [syndicate plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/syndicate) to generate feeds for selected articles (like this one):
+9.  Chain the [syndicate plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/syndicate) to generate feeds for selected articles (like this one):
 
     ```go
     Chain(syndicate.New(baseUrl, "Feed").WithFeed("posts", feedConfig)).
@@ -216,7 +216,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     }
     ```
 
-10. Chain the [collection plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/collection) to group related pages into lists based on the value of the `Collection` metadata property:
+10. Chain the [collection plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/collection) to group related pages into lists based on the value of the `Collection` metadata property:
 
     ```go
     Chain(collection.New().Comparer(collectionComparer)).
@@ -242,7 +242,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     }
     ```
 
-11. Conditionally chain the [index plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/index) to generate directory index pages for paths that do not match the `**/*.gohtml` pattern:
+11. Conditionally chain the [index plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/index) to generate directory index pages for paths that do not match the `**/*.gohtml` pattern:
 
     ```go
     FilterPush(operator.Not(wildcard.New("**/*.gohtml"))).
@@ -258,7 +258,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     }
     ```
 
-12. Chain the [tags plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/tags) to generate tag indices from page metadata:
+12. Chain the [tags plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/tags) to generate tag indices from page metadata:
 
     ```go
     Chain(tags.New().IndexMeta(tagMeta)).
@@ -273,7 +273,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     }
     ```
 
-13. Chain the [forward plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/forward) to generate stub pages for content on the homepage that has been moved to a different URL:
+13. Chain the [forward plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/forward) to generate stub pages for content on the homepage that has been moved to a different URL:
 
     ```go
     Chain(forward.New(forwardMeta).PathMap(forwardPathMap)).
@@ -296,7 +296,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     }
     ```
 
-14. Chain the [layout plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/layout) to apply [Go HTML templates](https://pkg.go.dev/html/template) to our page HTML fragments:
+14. Chain the [layout plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/layout) to apply [Go HTML templates](https://pkg.go.dev/html/template) to our page HTML fragments:
 
     ```go
     Chain(layout.New()).
@@ -312,7 +312,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     {{end}}
     ```
 
-15. Chain the [thumbnail plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/thumbnail) to automatically generate thumbnails for all processed image files:
+15. Chain the [thumbnail plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/thumbnail) to automatically generate thumbnails for all processed image files:
 
     ```go
     Chain(thumbnail.New().Style(thumbnail.Crop)).
@@ -320,7 +320,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
 
     By default, this produces PNGs thumbnails resized to 128x128 pixels. The filename is automatically determined by appending `-thumb.png` to the source image filename after stripping the extension. For example, `foo.png` becomes `foo-thumb.png`.
 
-16. Conditionally chain the [livejs plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/livejs) in development mode to inject JavaScript to refresh the page when a change is detected:
+16. Conditionally chain the [livejs plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/livejs) in development mode to inject JavaScript to refresh the page when a change is detected:
 
     ```go
     FilterPush(condition.New(self.dev)).
@@ -330,7 +330,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
 
     This script continuously queries the server to detect changes. It should never be enabled on the homepage once it has been deployed.
 
-17. Conditionally chain the [minify plugin](https://godoc.org/git.sr.ht/~foosoft/goldsmith/plugins/minify) once more to also minify the HTML templates we applied a couple of steps ago:
+17. Conditionally chain the [minify plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/minify) once more to also minify the HTML templates we applied a couple of steps ago:
 
     ```go
     FilterPush(condition.New(!self.dev)).
@@ -444,4 +444,4 @@ One unique thing about the on-disk organization of FooSoft.net is that projects 
 
 ## Conclusion
 
-While this may seem like there are a lot of steps required to build this site, the actual cognitive load is very low. The statically generated output for FooSoft.net is a perfect match for my expectations and requires no hacks. Iteration is fast and adding new features is a breeze. If this seems interesting, take a look at the [goldsmith-samples](https://git.sr.ht/~foosoft/goldsmith-samples) repository for some simple examples to get started!
+While this may seem like there are a lot of steps required to build this site, the actual cognitive load is very low. The statically generated output for FooSoft.net is a perfect match for my expectations and requires no hacks. Iteration is fast and adding new features is a breeze. If this seems interesting, take a look at the [goldsmith-samples](https://go.foosoft.net/goldsmith-samples) repository for some simple examples to get started!

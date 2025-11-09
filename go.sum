@@ -1,7 +1,7 @@
-git.sr.ht/~foosoft/goldsmith v0.0.0-20250518054658-3539069f9f40 h1:4fblScoNWgFlcNAxx4ePMxj0t27N61PCRaEA8XtVWhc=
-git.sr.ht/~foosoft/goldsmith v0.0.0-20250518054658-3539069f9f40/go.mod h1:1WMNNj7quH/H3kvQrcYt8zgHxRikzuPmfL/KtQlEXwA=
-git.sr.ht/~foosoft/goldsmith v0.0.0-20250906183420-d67b0658e7d7 h1:5SbTtWAR9N8KJfYfT6LlfqwSHCo0lo6nMrof6EcoGaQ=
-git.sr.ht/~foosoft/goldsmith v0.0.0-20250906183420-d67b0658e7d7/go.mod h1:Y67V2MO83KLmKCp2wSyTJe2g2r/FV3PJuUmH5F9QwRQ=
+go.foosoft.net/goldsmith v0.0.0-20250518054658-3539069f9f40 h1:4fblScoNWgFlcNAxx4ePMxj0t27N61PCRaEA8XtVWhc=
+go.foosoft.net/goldsmith v0.0.0-20250518054658-3539069f9f40/go.mod h1:1WMNNj7quH/H3kvQrcYt8zgHxRikzuPmfL/KtQlEXwA=
+go.foosoft.net/goldsmith v0.0.0-20250906183420-d67b0658e7d7 h1:5SbTtWAR9N8KJfYfT6LlfqwSHCo0lo6nMrof6EcoGaQ=
+go.foosoft.net/goldsmith v0.0.0-20250906183420-d67b0658e7d7/go.mod h1:Y67V2MO83KLmKCp2wSyTJe2g2r/FV3PJuUmH5F9QwRQ=
 github.com/BurntSushi/toml v1.5.0 h1:W5quZX/G/csjUnuI8SUYlsHs9M38FC7znL0lIO+DvMg=
 github.com/BurntSushi/toml v1.5.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
 github.com/PuerkitoBio/goquery v1.10.3 h1:pFYcNSqHxBD06Fpj/KsbStFRsgRATgnf3LeXiUkhzPo=
