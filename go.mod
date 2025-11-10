@@ -5,7 +5,7 @@ go 1.24.0
 require (
 	github.com/yuin/goldmark v1.7.13
 	github.com/yuin/goldmark-highlighting/v2 v2.0.0-20230729083705-37449abec8cc
-	go.foosoft.net/goldsmith v0.0.0-20251109191153-9234ea60274f
+	go.foosoft.net/goldsmith v0.0.0-20251109193143-18853b7e31dd
 )
 
 require (
