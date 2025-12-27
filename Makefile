@@ -10,13 +10,13 @@ serve:
 clean:
 	rm -rf cache
 	rm -rf build
-	rm -f $$ARCHIVE
+	rm -f $ARCHIVE
 
 build:
 	go run . .
-	tar -czf $$ARCHIVE -C build .
+	tar -czf $ARCHIVE -C build .
 
 rebuild: clean build
 
 deploy: rebuild
-	hut pages publish -d foosoft.net $$ARCHIVE
+	hut pages publish -d foosoft.net $ARCHIVE
