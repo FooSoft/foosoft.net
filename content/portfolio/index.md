@@ -3,7 +3,7 @@ Title = "Portfolio"
 Layout = "page"
 +++
 
-I have over two decades of professional experience, working on projects ranging from Nintendo DS games and massively multiplayer online worlds to device drivers and firmware. My curiosity has made me a polyglot, adept at using a wide range of technologies across the entire stack.
+I have two decades of professional experience, working on projects ranging from Nintendo DS games and massively multiplayer online worlds to device drivers and firmware. Over the years, I've developed a broad skillset that enables me to solve problems at both high and low levels.
 
 ## Experience
 
