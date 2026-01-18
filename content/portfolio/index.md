@@ -3,7 +3,7 @@ Title = "Portfolio"
 Layout = "page"
 +++
 
-I have two decades of professional experience on projects ranging from online games to device drivers and firmware. This work has equipped me with skills to effectively engineer solutions across a wide range of software.
+I have two decades of professional experience on projects ranging from online games to device drivers and firmware. This work has equipped me with skills to effectively engineer solutions across a wide range of software systems.
 
 ## Experience
 
