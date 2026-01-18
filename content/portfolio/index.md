@@ -3,7 +3,7 @@ Title = "Portfolio"
 Layout = "page"
 +++
 
-I have two decades of professional experience, working on projects ranging from Nintendo DS games and massively multiplayer online worlds to device drivers and firmware. Over the years, I've developed a broad skillset that enables me to solve problems at both high and low levels.
+I have two decades of professional experience on projects ranging from online games to device drivers and firmware. This work has equipped me with skills to effectively engineer solutions across a wide range of software.
 
 ## Experience
 

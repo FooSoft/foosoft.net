@@ -23,11 +23,7 @@ Despite having just shipped the final expansion, [Guild Wars: Eye of the North](
 
 My seven year long career at ArenaNet allowed me to get in on the ground floor of the making of a ground breaking MMO, working with my coworkers to help see it become an award winning, best selling release. Being able to work on the entire application stack for many years was an incredible learning experience for me; I acquired countless skills that shaped my career as a software engineer.
 
-<div class="split">
-
 ![](img/gw2.png)
-
-<div class="split-expand">
 
 *   Core map systems including decals, audio zones, and environment maps.
 *   Rapid content iteration for designers via live-preview from within the game.
@@ -37,6 +33,3 @@ My seven year long career at ArenaNet allowed me to get in on the ground floor o
 *   In-game web browser integration for auction house and gem shop.
 *   Python module for inspecting game assets, which extended capabilities of tech artists.
 *   Web-based build monitoring and management tool.
-
-</div>
-</div>
