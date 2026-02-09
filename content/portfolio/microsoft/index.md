@@ -4,7 +4,9 @@ Description = "Writing critical platform components to power games on Xbox and W
 Title = "Microsoft"
 +++
 
-I joined Microsoft in the spring of 2019, excited by the opportunity to develop platform features to enable game developers deliver games to millions of players all around the world. Up until this point in my career, I have focused on building low-level engine modules to empower gameplay programmers and designers to realize their vision of a game. Seeing the end result and knowing that a game world is running on a foundation that you helped build is deeply satisfying. That being said, my impact was limited to the handful of titles which my employer developed. With this in mind, there is no way I would pass up a chance to write low level code that would support countless games spanning every conceivable genre on Xbox and Windows!
+I joined the gaming organization at Microsoft because I was excited to work on platform features that enable developers to ship games at scale. Up until this point, I had focused on building engine components which empowered gameplay programmers and designers to realize their vision, one game at a time. I could not pass up the opportunity to write code that would back countless games running on Xbox and Windows.
+
+## Gaming Input Fundamentals
 
 ## Gaming Experiences and Platform 
 
