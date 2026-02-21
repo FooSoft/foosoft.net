@@ -4,14 +4,16 @@ Description = "Writing critical platform components to power games on Xbox and W
 Title = "Microsoft"
 +++
 
-I joined Microsoft in the spring of 2019, excited by the opportunity to develop platform features to enable game developers deliver games to millions of players all around the world. Up until this point in my career, I have focused on building low-level engine modules to empower gameplay programmers and designers to realize their vision of a game. Seeing the end result and knowing that a game world is running on a foundation that you helped build is deeply satisfying. That being said, my impact was limited to the handful of titles which my employer developed. With this in mind, there is no way I would pass up a chance to write low level code that would support countless games spanning every conceivable genre on Xbox and Windows!
+I joined Microsoft’s gaming organization because I was excited to work on features that help developers launch games at scale. Before this, I focused on building engine parts that let game programmers and designers bring their ideas to life, one game at a time. It was hard to turn down the chance to write code that supports so many games on Xbox and Windows.
+
+## Gaming Input Fundamentals
+
+On the input team, one of my chief responsibilities has been to transform GameInput into a more modern and accessible API. One of the most interesting challenges for me has been preserving compatibility with existing games during the extensive re-architecture process. I needed to implement support for new input hardware capabilities and improve cross-platform support, while also greatly simplifying the design to make it easier for others to contribute features. In addition to being the architect of the new design, my responsibilities have included mentoring new developers, working with external partners, and managing many details of release management and planning.
+
+The input space on Windows (and by extension, Xbox) is broad and complex. My other efforts have involved working on controller firmware and driver support for new controller features, owning the entire stack from game to device.
 
 ## Gaming Experiences and Platform 
 
-In the role of Senior Software Engineer on the GXP team, I design and implement game platform APIs which are in use on Windows and multiple generations of Xbox consoles. These modules are primarily leveraged by titles to communicate with the underlying operating system. The interfaces that I am responsible for perform critical tasks including:
+As a member of the platform team, I designed and built game platform APIs used on Windows and Xbox consoles. These APIs help games interact with the operating system and handle tasks like managing display settings (including HDR and DolbyVision), tracking in-game users and controllers, and letting games switch between processes.
 
-*   Managing global display state, including handling HDR and DolbyVision when needed.
-*   Allocation and tracking of in-game users and handling controller association.
-*   Enabling games to seamlessly transfer execution to new processes (as often seen in bundles).
-
-My API ownership includes the responsibility of building and maintaining test coverage, as well as helping ensure that our partners are able to accomplish their goals on our platforms. This work often involves communicating directly with external developers to diagnose problems without having access to game code (or sometimes even a way to reproduce the issue). This experience has done wonders for my theorycrafting skills. I have gotten much better at quickly zeroing in on viable solutions despite not always having the luxury to exhaustively inspect a given problem.
+I was also responsible for creating and maintaining tests for these APIs, and for helping external developers solve problems on our platforms. Often, I had to troubleshoot issues without access to game code or a way to reproduce the problem, which taught me how to quickly find practical solutions.
