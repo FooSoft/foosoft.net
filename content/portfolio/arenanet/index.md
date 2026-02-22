@@ -20,8 +20,6 @@ As a *Programmer at Large*, I was responsible for building out various core engi
 
 After shipping the final Guild Wars expansion, the team quickly pivoted to building a new game engine, content tools, and level editor. As one of my major tasks, I developed a viewport which allowed designers to place and manipulate objects in the game world. Over time, my work lead me to the engine team, where I focused on core systems like map loading and file streaming, while also supporting the art and content pipelines. My work involved:
 
-![](img/gw2.png)
-
 *   Map systems like decals, audio zones, and environment maps
 *   Live content preview for designers
 *   Tools for art and content pipelines
@@ -30,3 +28,5 @@ After shipping the final Guild Wars expansion, the team quickly pivoted to build
 *   An in-game web browser for the auction house and shop
 *   Python tools for asset inspection
 *   Web-based build monitoring
+
+![](img/gw2.png)
