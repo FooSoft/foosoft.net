@@ -8,20 +8,20 @@ While at [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment)
 
 ## Pirates of the Caribbean: At World's End
 
-This sequel to Dead Man's Chest featured improved platforming (hooking, sidling, rope swinging, climbing) and two new minigames, *Liar's Dice* and *Dueling*, both with local wireless multiplayer. I worked on:
+This sequel to Dead Man's Chest featured improved platforming (hooking, sidling, rope swinging, climbing) and two new minigames, *Liar's Dice* and *Dueling*, both supporting local wireless multiplayer. I worked on:
 
 *   World objects (pickups, breakables, obstacles, puzzles)
 *   Platforming abilities (ledge grab, sidle, climbing)
 *   Touch screen dueling mode and multiplayer
 *   Enemy AI and waypointless pathfinding
 *   Multiplayer lobbies and download play
-*   Damage system with status effects
+*   Damage system and status effects
 
 ![](img/poc-awe.png)
 
 ## Pirates of the Caribbean: Dead Man's Chest
 
-My first commercial title at Amaze, closely following the Disney movie. It included a single-player campaign, co-op multiplayer, and three minigames: *Walk the Plank*, *Shoot the Monkey*, and *Boom Barge*. My contributions:
+This was the first commercial project I worked on, a game closely following the Disney movie of the same name. It included a single-player campaign, co-op multiplayer, and three minigames: *Walk the Plank*, *Shoot the Monkey*, and *Boom Barge*. My contributions:
 
 *   World objects (powerups, breakables, obstacles, puzzles)
 *   Paper-dolling system for equipment

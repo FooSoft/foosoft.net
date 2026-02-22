@@ -8,22 +8,21 @@ I joined [ArenaNet](https://en.wikipedia.org/wiki/ArenaNet) in 2007 to help buil
 
 ## Arch Engine
 
-As "Programmer at Large", I was trusted to work on critical engine features. My main responsibility was rearchitecting the codebase to support very large streaming worlds, a first for the studio. This effort involved:
+As a *Programmer at Large*, I was responsible for building out various core engine systems. One of my main roles included retrofitting the existing codebase to support very large streaming worlds, a first for the studio. This effort involved:
 
-*   Game object streaming for open worlds
-*   A sparse database to handle millions of objects
+*   Open world game object streaming
+*   Sparse database to track millions of objects
 *   Tools to merge maps into a seamless world
-*   Asynchronous systems for graphics, audio, and game logic
-*   An archive format with versioning and JSON support
+*   Binary archive format with versioning support
 *   Data visualizers for debugging and optimization
 
 ## Guild Wars 2
 
-After shipping the final Guild Wars expansion, the team quickly shifted to building a new game engine, content tools, and level editor. I first helped connect the C# content editor with the C++ game engine. Later, I joined the engine team to improve core systems like map loading and the asynchronous file system, while also supporting the art and content pipeline. My work involved:
+After shipping the final Guild Wars expansion, the team quickly pivoted to building a new game engine, content tools, and level editor. As one of my major tasks, I developed a viewport which allowed designers to place and manipulate objects in the game world. Over time, my work lead me to the engine team, where I focused on core systems like map loading and file streaming, while also supporting the art and content pipelines. My work involved:
 
 ![](img/gw2.png)
 
-*   Core map systems like decals, audio zones, and environment maps
+*   Map systems like decals, audio zones, and environment maps
 *   Live content preview for designers
 *   Tools for art and content pipelines
 *   An in-game interactive map system
