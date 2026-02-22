@@ -1,5 +1,4 @@
 +++
-Date = 2019-04-15
 Description = "Writing critical platform components to power games on Xbox and Windows."
 Title = "Microsoft"
 +++

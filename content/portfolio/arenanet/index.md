@@ -1,5 +1,4 @@
 +++
-Date = 2007-09-27
 Description = "Developing the custom Guild Wars 2 engine, tools, and core tech for new games."
 Title = "ArenaNet"
 +++

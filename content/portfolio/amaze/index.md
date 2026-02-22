@@ -1,5 +1,4 @@
 +++
-Date = 2005-04-25
 Description = "Building tools and writing gameplay code for several Nintendo DS games."
 Title = "Amaze Entertainment"
 +++
@@ -34,12 +33,12 @@ This was the first commercial project I worked on, a game closely following the 
 
 ## Studio Tools and Support
 
-I helped develop in-house tools, most notably *Quintessence*, a level scripting tool used on all 3D games at the studio. Designers used it to add enemies, objects, triggers, spawn points, and camera paths to maps. My work included:
+I helped develop in-house tools, most notably *Quintessence*, a level scripting tool used on all 3D games at the studio. Designers used it to add enemies, objects, triggers, spawn points, and camera paths to maps. My contributions included:
 
-*   Main UI in .NET Windows Forms
+*   User interface via .NET Windows Forms
 *   Visual Source Safe integration
 *   DirectX rendering and camera features
-*   Exporting maps to ROM data
-*   Gathering requirements and supporting users
+*   Map serialization to ROM data
+*   Requirement gathering and user support
 
 ![](img/quintessence.png)
