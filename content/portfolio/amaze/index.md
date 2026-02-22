@@ -9,6 +9,10 @@ While at [Amaze Entertainment](http://en.wikipedia.org/wiki/Amaze_Entertainment)
 
 This sequel to Dead Man's Chest featured improved platforming (hooking, sidling, rope swinging, climbing) and two new minigames, *Liar's Dice* and *Dueling*, both supporting local wireless multiplayer. I worked on:
 
+<div class="image-with-list">
+
+![](img/poc-awe.png)
+
 *   World objects (pickups, breakables, obstacles, puzzles)
 *   Platforming abilities (ledge grab, sidle, climbing)
 *   Touch screen dueling mode and multiplayer
@@ -16,11 +20,15 @@ This sequel to Dead Man's Chest featured improved platforming (hooking, sidling,
 *   Multiplayer lobbies and download play
 *   Damage system and status effects
 
-![](img/poc-awe.png)
+</div>
 
 ## Pirates of the Caribbean: Dead Man's Chest
 
 This was the first commercial project I worked on, a game closely following the Disney movie of the same name. It included a single-player campaign, co-op multiplayer, and three minigames: *Walk the Plank*, *Shoot the Monkey*, and *Boom Barge*. My contributions:
+
+<div class="image-with-list">
+
+![](img/poc-dmc.png)
 
 *   World objects (powerups, breakables, obstacles, puzzles)
 *   Paper-dolling system for equipment
@@ -29,11 +37,15 @@ This was the first commercial project I worked on, a game closely following the 
 *   Camera effects and rail system
 *   Scripting for triggers and events
 
-![](img/poc-dmc.png)
+</div>
 
 ## Studio Tools and Support
 
 I helped develop in-house tools, most notably *Quintessence*, a level scripting tool used on all 3D games at the studio. Designers used it to add enemies, objects, triggers, spawn points, and camera paths to maps. My contributions included:
+
+<div class="image-with-list">
+
+![](img/quintessence.png)
 
 *   User interface via .NET Windows Forms
 *   Visual Source Safe integration
@@ -41,4 +53,4 @@ I helped develop in-house tools, most notably *Quintessence*, a level scripting 
 *   Map serialization to ROM data
 *   Requirement gathering and user support
 
-![](img/quintessence.png)
+</div>

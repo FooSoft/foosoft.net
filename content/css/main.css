@@ -116,3 +116,19 @@ ul.post li {
 ul.post li span {
     flex: 0 0 8rem;
 }
+
+.image-with-list {
+    align-items: flex-start;
+    display: flex;
+}
+
+.image-with-list img {
+    max-width: none;
+    flex-shrink: 0; /* Prevent image from shrinking */
+}
+
+@media (max-width: 600px) {
+    .image-with-list {
+        flex-direction: column;
+    }
+}
