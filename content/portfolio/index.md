@@ -3,7 +3,7 @@ Title = "Portfolio"
 Layout = "page"
 +++
 
-I have over two decades of professional experience on projects ranging from online games to device drivers and firmware. The various challenges I navigated along the way have equipped me with the necessary skills to reliably engineer solutions across a wide range of software systems.
+I'm a Redmond-based developer who loves working at the platform level to bootstrap high level features critical to the success of our products. I have two decades of experience in writing performance critical C++ code used by millions of people every day. A broad set of skills allows me to work effectively across the entire stack, ranging from web dashboards and rapid prototyping to device driver and firmware work. Much of my free time is consumed by my open source projects and the never-ending Japanese learning journey.
 
 ## Experience
 
