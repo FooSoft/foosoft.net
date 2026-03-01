@@ -9,9 +9,9 @@ Browse the links below to learn more about my background, or take a look at [my 
 
 ## Experience
 
-*   [Microsoft](https://www.microsoft.com) / Principal Software Engineer ([view details](./microsoft))
-*   [ArenaNet](https://www.arena.net/) / Programmer at Large ([view details](./arenanet))
-*   [Amaze Entertainment](https://en.wikipedia.org/wiki/Amaze_Entertainment) / Tools and Gameplay Programmer ([view details](./amaze))
+*   [Microsoft](https://www.microsoft.com) / Principal Software Engineer [[details](./microsoft)]
+*   [ArenaNet](https://www.arena.net/) / Programmer at Large [[details](./arenanet)]
+*   [Amaze Entertainment](https://en.wikipedia.org/wiki/Amaze_Entertainment) / Tools and Gameplay Programmer [[details](./amaze)]
 
 ## Education
 
