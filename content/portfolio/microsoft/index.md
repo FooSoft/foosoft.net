@@ -7,7 +7,7 @@ I joined Microsoft’s gaming organization because I was excited to work on feat
 
 ## Gaming Input Fundamentals
 
-On the input team, one of my chief responsibilities has been to transform GameInput into a more modern and accessible API. One of the most interesting challenges for me has been preserving compatibility with existing games during the extensive re-architecture process. I needed to implement support for new input hardware capabilities and improve cross-platform support, while also greatly simplifying the design to make it easier for others to contribute features. In addition to being the architect of the new design, my responsibilities have included mentoring new developers, working with external partners, and managing many details of release management and planning.
+On the input team, one of my chief responsibilities has been to transform [GameInput](https://aka.ms/gameinput) into a more modern and accessible API. One of the most interesting challenges for me has been preserving compatibility with existing games during the extensive re-architecture process. I needed to implement support for new input hardware capabilities and improve cross-platform support, while also greatly simplifying the design to make it easier for others to contribute features. In addition to being the architect of the new design, my responsibilities have included mentoring new developers, working with external partners, and managing many details of release management and planning.
 
 The input space on Windows (and by extension, Xbox) is broad and complex. My other efforts have involved working on controller firmware and driver support for new controller features, owning the entire stack from game to device.
 
