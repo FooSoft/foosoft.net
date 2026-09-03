@@ -18,7 +18,7 @@ Stack trace of thread 12147:
 
 The game was stable when I launched `BinLinux/BeamNG.drive.x64` directly. Disabling the Steam Overlay did not help, so I started comparing environment variables. The important difference turned out to be one set by Flatpak Steam:
 
-```text
+```bash
 LD_AUDIT=/app/links/$LIB/libshared-library-guard.so
 ```
 
