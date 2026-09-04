@@ -30,4 +30,4 @@ LD_AUDIT= %command%
 
 Flatpak Steam uses the dynamic linker's `LD_AUDIT` mechanism to load `libshared-library-guard.so`. Its job is to stop games from loading bundled libraries that are known to conflict with newer versions provided by Steam or the system. Clearing `LD_AUDIT` keeps the guard from loading, which stopped the crashes for me.
 
-The exact cause remains unknown. It could involve library loading, symbol resolution, audit callback reentrancy, or simply the timing of Chromium Embedded Framework initialization. Since the workaround is narrow in scope, I will leave further investigation as an exercise for the reader.
+The exact cause remains unknown. It could involve an interaction with the dynamic linker or simply the timing of Chromium Embedded Framework initialization. Since the workaround is narrow in scope, I will leave further investigation as an exercise for the reader.
