@@ -11,7 +11,7 @@ This sequel to Dead Man's Chest featured improved platforming (hooking, sidling,
 
 <div class="image-with-list">
 
-![](img/poc-awe.png)
+![Gameplay from Pirates of the Caribbean: At World's End](img/poc-awe.png)
 
 *   World objects (pickups, breakables, obstacles, puzzles)
 *   Platforming abilities (ledge grab, sidle, climbing)
@@ -28,9 +28,9 @@ This was the first commercial project I worked on, a game closely following the 
 
 <div class="image-with-list">
 
-![](img/poc-dmc.png)
+![Gameplay from Pirates of the Caribbean: Dead Man's Chest](img/poc-dmc.png)
 
-*   World objects (powerups, breakables, obstacles, puzzles)
+*   World objects (power-ups, breakables, obstacles, puzzles)
 *   Paper-dolling system for equipment
 *   Minigames (single and multiplayer)
 *   AI for enemies and bosses
@@ -41,16 +41,16 @@ This was the first commercial project I worked on, a game closely following the 
 
 ## Studio Tools and Support
 
-I helped develop in-house tools, most notably *Quintessence*, a level scripting tool used on all 3D games at the studio. Designers used it to add enemies, objects, triggers, spawn points, and camera paths to maps. My contributions included:
+I helped develop in-house tools, most notably *Quintessence*, a level-scripting tool used on all 3D games at the studio. Designers used it to add enemies, objects, triggers, spawn points, and camera paths to maps. My contributions included:
 
 <div class="image-with-list">
 
-![](img/quintessence.png)
+![The Quintessence level-scripting tool](img/quintessence.png)
 
 *   User interface via .NET Windows Forms
-*   Visual Source Safe integration
+*   Visual SourceSafe integration
 *   DirectX rendering and camera features
 *   Map serialization to ROM data
-*   Requirement gathering and user support
+*   Requirements gathering and user support
 
 </div>

@@ -11,8 +11,8 @@ On the input team, one of my central responsibilities has been to transform [Gam
 
 The input space on Windows (and by extension, Xbox) is broad and complex. My other efforts have involved working on controller firmware and driver support for new controller features, owning the entire stack from game to device.
 
-## Gaming Experiences and Platform 
+## Gaming Experiences and Platform
 
-As a member of the platform team, I designed and built game platform APIs used on Windows and Xbox consoles. These APIs help games interact with the operating system and handle tasks like managing display settings (including HDR and DolbyVision), tracking in-game users and controllers, and letting games switch between processes.
+As a member of the platform team, I designed and built game platform APIs used on Windows and Xbox consoles. These APIs help games interact with the operating system and handle tasks like managing display settings (including HDR and Dolby Vision), tracking in-game users and controllers, and letting games switch between processes.
 
 I was also responsible for creating and maintaining tests for these APIs, and for helping external developers solve problems on our platforms. Often, I had to troubleshoot issues without access to game code or a way to reproduce the problem, which taught me how to quickly find practical solutions.

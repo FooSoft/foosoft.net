@@ -9,7 +9,7 @@ I joined [ArenaNet](https://en.wikipedia.org/wiki/ArenaNet) in 2007 to help buil
 
 As a *Programmer at Large*, I was responsible for building out various core engine systems. One of my main roles included retrofitting the existing codebase to support very large streaming worlds, a first for the studio. This effort involved:
 
-*   Open world streaming of game objects
+*   Open-world streaming of game objects
 *   Scalable database for tracking millions of objects
 *   Tools for merging maps into a seamless world
 *   Versioned binary archive format
@@ -17,11 +17,11 @@ As a *Programmer at Large*, I was responsible for building out various core engi
 
 ## Guild Wars 2
 
-After shipping the final Guild Wars expansion, the team quickly pivoted to building a new game engine, content tools, and level editor. As one of my major tasks, I developed a viewport which allowed designers to place and manipulate objects in the game world. Over time, my work lead me to the engine team, where I focused on core systems like map loading and file streaming, while also supporting the art and content pipelines. My work involved:
+After shipping the final Guild Wars expansion, the team quickly pivoted to building a new game engine, content tools, and level editor. As one of my major tasks, I developed a viewport which allowed designers to place and manipulate objects in the game world. Over time, my work led me to the engine team, where I focused on core systems like map loading and file streaming, while also supporting the art and content pipelines. My work involved:
 
 <div class="image-with-list">
 
-![](img/gw2.png)
+![Gameplay from Guild Wars 2](img/gw2.png)
 
 *   Map features such as decals, audio zones, and environment mapping
 *   Real-time content preview tools for designers

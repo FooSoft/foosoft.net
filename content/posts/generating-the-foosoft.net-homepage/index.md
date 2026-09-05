@@ -6,16 +6,16 @@ Title = "Generating the FooSoft.net Homepage"
 
 The first iterations of FooSoft.net go back to the early 2000s, back when I was still in school. Back then, the site was entirely hand-written (proudly in Notepad!) and relied extensively on [HTML framesets](https://en.wikipedia.org/wiki/Frame_(World_Wide_Web)) to reduce boilerplate code. Over the years, as frames fell out of favor due to issues with search engines and bookmarks, I had to rethink this approach.
 
-This website has been rebuilt more times than I care to count. The stack evolved from using [Wordpress](https://wordpress.com/), to [ConcreteCMS](https://www.concretecms.com/), to [Pelican](https://getpelican.com/), to [Hexo](https://hexo.io/), to [Hugo](https://gohugo.io/) before briefly pausing on [Metalsmith](https://metalsmith.io/). Static site generation seemed to be the way to go (and yes, of course my Wordpress site was hacked) for simplicity and portability. One problem I ran into was that most of the static site generators placed seemingly arbitrary restrictions on site structure. To enumerate a few of the issues:
+This website has been rebuilt more times than I care to count. The stack evolved from using [WordPress](https://wordpress.com/), to [ConcreteCMS](https://www.concretecms.com/), to [Pelican](https://getpelican.com/), to [Hexo](https://hexo.io/), to [Hugo](https://gohugo.io/) before briefly pausing on [Metalsmith](https://metalsmith.io/). Static site generation seemed to be the way to go (and yes, of course my WordPress site was hacked) for simplicity and portability. One problem I ran into was that most of the static site generators placed seemingly arbitrary restrictions on site structure. To enumerate a few of the issues:
 
 *   Text content has to live in a different directory from linked assets such as images and downloads.
 *   Blog posts can be tagged with keywords but ordinary content pages cannot be.
 *   Differences in implementation for blog posts and content pages make templating difficult.
-*   Standalone HTML content (such as [reveal.js](https://revealjs.com/) presentations) were broken by the generator.
+*   Standalone HTML content (such as [reveal.js](https://revealjs.com/) presentations) was broken by the generator.
 *   Bending the generator to work with your desired directory layout led to complexity and pain.
 *   Content generation was slow or non-reproducible between rebuilds.
 
-Out of all the static site I generators evaluated, Metalsmith came the closest to what I needed. I could finally begin to see a path forward to a homepage structured the way I wanted. Unfortunately, Metalsmith was quite temperamental due shortcuts added in the pipeline design in what I can only assume to be an attempt to make the generator easier to use. It became clear to me that I needed to build my own tooling to get the results I could be truly satisfied. [Goldsmith](https://git.sr.ht/~foosoft/goldsmith), my Golang-based static generator was born in late 2015.
+Out of all the static site generators I evaluated, Metalsmith came the closest to what I needed. I could finally begin to see a path forward to a homepage structured the way I wanted. Unfortunately, Metalsmith was quite temperamental due to shortcuts added in the pipeline design in what I can only assume to be an attempt to make the generator easier to use. It became clear to me that I needed to build my own tooling to get the results I could be truly satisfied with. [Goldsmith](https://git.sr.ht/~foosoft/goldsmith), my Go-based static generator, was born in late 2015.
 
 ## Goals
 
@@ -31,7 +31,7 @@ Here is a sampling of some hard requirements I relied on to guide me through imp
 
 ## Implementation
 
-Let's just dive into the code. Many details have been omitted for the sake of brevity; let's just focus flow for now:
+Let's just dive into the code. Many details have been omitted for the sake of brevity; let's just focus on flow for now:
 
 ```go
 func build(contentDir, buildDir, cacheDir string, devMode bool) {
@@ -98,7 +98,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     Chain(rule.New()).
     ```
 
-    Rules can skip files matching a patterns set. To prevent `.git` directories from being published, we can use the `drop` directive:
+    Rules can skip files matching a set of patterns. To prevent `.git` directories from being published, we can use the `drop` directive:
 
     ```toml
     [[drop]]
@@ -188,7 +188,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     FilterPop().
     ```
 
-    When generating the site for deployment, we chain the [absolute plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/absolute) to convert all relative URLs to absolute ones using the `baseUrl` (https://foosoft.net) prefix. This is required to ensure that all relative references are resolvable when the site's content is displayed in an RSS reader. We also apply the [minify plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/minify) to reduce the site's content to the minimal possible size without impacting behavior. We do not want to do this in development mode since it makes debugging the code a lot tricker! Once these two steps are completed, we pop off the condition filter and resume unconditional processing.
+    When generating the site for deployment, we chain the [absolute plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/absolute) to convert all relative URLs to absolute ones using the `baseUrl` (https://foosoft.net) prefix. This is required to ensure that all relative references are resolvable when the site's content is displayed in an RSS reader. We also apply the [minify plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/minify) to reduce the site's content to the minimal possible size without impacting behavior. We do not want to do this in development mode since it makes debugging the code a lot trickier! Once these two steps are completed, we pop off the condition filter and resume unconditional processing.
 
 9.  Chain the [syndicate plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/syndicate) to generate feeds for selected articles (like this one):
 
@@ -196,7 +196,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     Chain(syndicate.New(baseUrl, "Feed").WithFeed("posts", feedConfig)).
     ```
 
-    Only pages with the `Feed` metadata property with the value  `posts` are considered during feed generation. We must also provide a basic site configuration and declare the desired feed formats.
+    Only pages with the `Feed` metadata property with the value `posts` are considered during feed generation. We must also provide a basic site configuration and declare the desired feed formats.
 
     ```go
     feedConfig := syndicate.FeedConfig{
@@ -264,7 +264,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     Chain(tags.New().IndexMeta(tagMeta)).
     ```
 
-    By default, this plugin builds lists based on the contents of the `Tags` property. Some additional configuration may be provided to to specify what metadata is assigned to newly generated tag index pages.
+    By default, this plugin builds lists based on the contents of the `Tags` property. Some additional configuration may be provided to specify what metadata is assigned to newly generated tag index pages.
 
     ```go
     tagMeta := map[string]any{
@@ -318,7 +318,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     Chain(thumbnail.New().Style(thumbnail.Crop)).
     ```
 
-    By default, this produces PNGs thumbnails resized to 128x128 pixels. The filename is automatically determined by appending `-thumb.png` to the source image filename after stripping the extension. For example, `foo.png` becomes `foo-thumb.png`.
+    By default, this produces PNG thumbnails resized to 128x128 pixels. The filename is automatically determined by appending `-thumb.png` to the source image filename after stripping the extension. For example, `foo.png` becomes `foo-thumb.png`.
 
 16. Conditionally chain the [livejs plugin](https://godoc.org/go.foosoft.net/goldsmith/plugins/livejs) in development mode to inject JavaScript to refresh the page when a change is detected:
 
@@ -338,7 +338,7 @@ func build(contentDir, buildDir, cacheDir string, devMode bool) {
     FilterPop().
     ```
 
-    This plugin is chained twice so that both the RSS output (which is spun-off earlier in the pipeline) as well as the full site are minified.
+    This plugin is chained twice so that both the RSS output (which is spun off earlier in the pipeline) and the full site are minified.
 
 18. Finally, write out all the generated files to the `buildDir` directory.
 
@@ -354,7 +354,7 @@ If a plugin reports an error while processing a file, the file stops propagating
 
 ## Directory Structure
 
-One unique thing about the on-disk organization of FooSoft.net is that projects are actually included as submodules within the website repository. This makes it easy to keep the project's `README.md` up to date with the data shown on the generated homepage: it's literally the same file! I view this as an invaluable feature for keeping the project brand separate from where the project is hosted. 
+One unique thing about the on-disk organization of FooSoft.net is that projects are actually included as submodules within the website repository. This makes it easy to keep the project's `README.md` up to date with the data shown on the generated homepage: it's literally the same file! I view this as an invaluable feature for keeping the project brand separate from where the project is hosted.
 
 ```
 ├── build

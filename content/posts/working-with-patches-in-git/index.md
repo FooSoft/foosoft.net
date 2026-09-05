@@ -1,17 +1,18 @@
 +++
 Date = 2022-06-12
-Description = "Generating and applying branch-agnostic patches for debug code in git."
+Description = "Generating and applying branch-agnostic patches for debug code in Git."
 Title = "Working With Patches in Git"
 +++
 
-As software developers, we often make local code changes for debugging, logging, and more. Oftentimes we are unable to commit these changes to the master code as they may make the application run slower, or even render it unusable for certain use cases. For lots of people that means the hacks have to be re-added every time they wish to debug something. This is time consuming and error-prone; fortunately, git contains all the tools needed to solve this problem.
+As software developers, we often make local code changes for debugging, logging, and more. Oftentimes we are unable to commit these changes to the master code as they may make the application run slower, or even render it unusable for certain use cases. For lots of people, that means the hacks have to be re-added every time they wish to debug something. This is time-consuming and error-prone; fortunately, Git contains all the tools needed to solve this problem.
 
 Let's start by creating a new repository for `adder`, a simple tool that adds two numbers:
+
 ```bash
 git init adder
 ```
 
-Now let's add `main.py` the file containing the full source of our application:
+Now let's add `main.py`, the file containing the full source of our application:
 
 ```python
 #!/usr/bin/env python
@@ -34,7 +35,7 @@ if __name__ == '__main__':
     main(sys.argv[1:])
 ```
 
-Next, we stage, and commit the change:
+Next, we stage and commit the change:
 
 ```bash
 git add main.py
@@ -73,28 +74,26 @@ if __name__ == '__main__':
     main(sys.argv[1:])
 ```
 
-With our local changes complete, let's review the differences against the `master` branch.
+With our local changes complete, let's review the differences against the `master` branch:
+
 ```bash
 git diff
 ```
 
-The output of the above command is a valid patch file in of itself:
+The output of the above command is a valid patch file in and of itself:
 
 ```diff
 index 7efa5d6..d3aadba 100755
 --- a/main.py
 +++ b/main.py
-@@ -2,8 +2,10 @@
- 
+@@ -3,2 +3,3 @@
  import os
  import sys
 +import logging
- 
+@@ -6,2 +7,3 @@
  def add(a, b):
 +    logging.info(f'adding numbers {a} and {b}')
      return a + b
- 
- def main(args):
 ```
 
 While the changes to `main.py` are shown, the contents of the newly added `logging.py` file are not. To fix this, simply add it with:
@@ -118,17 +117,14 @@ diff --git a/main.py b/main.py
 index 7efa5d6..d3aadba 100755
 --- a/main.py
 +++ b/main.py
-@@ -2,8 +2,10 @@
- 
+@@ -3,2 +3,3 @@
  import os
  import sys
 +import logging
- 
+@@ -6,2 +7,3 @@
  def add(a, b):
 +    logging.info(f'adding numbers {a} and {b}')
      return a + b
- 
- def main(args):
 ```
 
 With the changes looking good, it's time to generate the patch file:
@@ -137,7 +133,7 @@ With the changes looking good, it's time to generate the patch file:
 git diff --output ~/logging.patch
 ```
 
-Now that we have performing the required debugging and saved the day, we can revert all of our local debugging changes:
+Now that we have performed the required debugging and saved the day, we can revert all of our local debugging changes:
 
 ```bash
 git reset --hard
@@ -183,8 +179,10 @@ We can see that the `logging.py` file is created and `main.py` has been updated 
 ```python
 import os
 import sys
+import logging
 
 def add(a, b):
+    logging.info(f'adding numbers {a} and {b}')
     return a + b
 
 def main(args):
@@ -207,4 +205,4 @@ if __name__ == '__main__':
     main(sys.argv[1:])
 ```
 
-If you do run into conflicts, you can use the [reject](https://git-scm.com/docs/git-apply#Documentation/git-apply.txt---reject) flag to apply as many changes as possible, without failing the entire operation.
+If you do run into conflicts, you can use the [reject](https://git-scm.com/docs/git-apply#Documentation/git-apply.txt---reject) flag to apply as many changes as possible without failing the entire operation.

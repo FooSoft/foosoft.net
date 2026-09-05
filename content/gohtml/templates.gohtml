@@ -5,6 +5,9 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
         <meta name="darkreader-lock" content="true">
+        {{if .Props.Description}}
+        <meta name="description" content="{{.Props.Description}}">
+        {{end}}
         <link rel="alternate" type="application/atom+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.atom">
         <link rel="alternate" type="application/feed+json" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.json">
         <link rel="alternate" type="application/rss+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.xml">
@@ -14,9 +17,9 @@
     <body>
         <header>
             <a href="/" class="title">FooSoft Productions</a>
-            <nav>
-                <a href="/">Home</a> &nbsp;
-                <a href="/portfolio">Portfolio</a> &nbsp;
+            <nav aria-label="Primary navigation">
+                <a href="/">Home</a>
+                <a href="/portfolio">Portfolio</a>
                 <a href="https://git.sr.ht/~foosoft">Projects</a>
             </nav>
         </header>
@@ -32,7 +35,7 @@
         </main>
         <footer>
             <hr>
-            <small>Subscribe via <a href="/feeds/posts.xml">rss</a> or say <a href="mailto:web@foosoft.net">hello</a>.</small>
+            <small>Subscribe via <a href="/feeds/posts.xml">RSS</a> or say <a href="mailto:web@foosoft.net">hello</a>.</small>
         </footer>
     </body>
 </html>
