@@ -29,9 +29,32 @@ body {
 }
 
 header {
+    align-items: center;
     background-color: var(--nord1);
     border-radius: 0.25rem;
+    display: flex;
+    gap: 1rem;
     padding: 1rem;
+}
+
+header .avatar-link {
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+header .avatar {
+    border: 0.1875rem solid var(--nord6);
+    border-radius: 50%;
+    box-sizing: border-box;
+    display: block;
+    height: 4rem;
+    object-fit: cover;
+    width: 4rem;
+}
+
+header .header-content {
+    min-width: 0;
 }
 
 header a.title {
@@ -42,11 +65,24 @@ header a.title {
 }
 
 header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
     margin-top: 0.5rem;
 }
 
-header nav a + a {
-    margin-left: 0.5rem;
+header nav a, header nav a:visited {
+    color: var(--nord8);
+    text-decoration: none;
+    text-underline-offset: 0.2em;
+}
+
+header nav a[aria-current] {
+    color: var(--nord6);
+}
+
+header nav a:hover, header nav a:focus-visible {
+    text-decoration: underline;
 }
 
 main {

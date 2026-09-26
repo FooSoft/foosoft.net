@@ -2,6 +2,7 @@ package main
 
 import (
 	"flag"
+	"html/template"
 	"log"
 	"path/filepath"
 	"strings"
@@ -89,7 +90,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(syndicate.New(baseUrl, "Feed").WithFeed("posts", feedConfig)).
 		Chain(collection.New().Comparer(collectionComparer)).
-		Chain(layout.New()).
+		Chain(layout.New().Helpers(template.FuncMap{"hasPrefix": strings.HasPrefix})).
 		FilterPush(condition.New(self.dev)).Chain(livejs.New()).FilterPop().
 		FilterPush(condition.New(!self.dev)).Chain(minify.New()).FilterPop().
 		End(buildDir)
