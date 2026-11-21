@@ -12,7 +12,7 @@
         <link rel="alternate" type="application/feed+json" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.json">
         <link rel="alternate" type="application/rss+xml" title="FooSoft Productions" href="https://foosoft.net/feeds/posts.xml">
         <link rel="stylesheet" href="/css/main.css">
-        <title>FooSoft Productions - {{.Props.Title}}</title>
+        <title>FooSoft Productions - {{template "title" .}}</title>
     </head>
     <body>
         <header>
@@ -21,7 +21,7 @@
                 <nav aria-label="Primary navigation">
                     <a href="/"{{if eq .Path "index.html"}} aria-current="page"{{else if hasPrefix .Path "posts/"}} aria-current="true"{{end}}>Home</a>
                     <a href="/portfolio"{{if eq .Path "portfolio/index.html"}} aria-current="page"{{else if hasPrefix .Path "portfolio/"}} aria-current="true"{{end}}>Portfolio</a>
-                    <a href="https://git.sr.ht/~foosoft">Projects</a>
+                    <a href="/projects"{{if eq .Path "projects/index.html"}} aria-current="page"{{else if hasPrefix .Path "projects/"}} aria-current="true"{{end}}>Projects</a>
                 </nav>
             </div>
             <a class="avatar-link" href="mailto:web@foosoft.net" aria-label="Email Alex Yatskov">
@@ -29,9 +29,13 @@
             </a>
         </header>
         <main>
-            <h1>{{.Props.Title}}</h1>
+            {{if .Props.Repo}}
+            {{template "repo-heading" .}}
+            {{else}}
+            <h1>{{template "title" .}}</h1>
             {{if .Props.Date}}
             <p>{{template "datetime" .Props.Date}}</p>
+            {{end}}
             {{end}}
 {{end}}
 
@@ -45,6 +49,9 @@
     </body>
 </html>
 {{end}}
+
+
+{{define "title"}}{{with .Props.Title}}{{.}}{{else}}{{.Props.Repo.Name}}{{end}}{{end}}
 
 
 {{define "datetime"}}
@@ -84,5 +91,129 @@
 {{.Props.Content}}
 
 {{template "post-list" .Props.Groups.posts}}
+{{template "footer" .}}
+{{end}}
+
+
+{{define "projects"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+
+<ul>
+    {{range .Props.Groups.projects}}
+    <li><a href="/{{.Dir}}/">{{.Props.Title}}</a>{{with .Props.Description}} / {{.}}{{end}}</li>
+    {{end}}
+</ul>
+{{template "footer" .}}
+{{end}}
+
+
+{{define "repo-heading"}}
+<div class="heading">
+    <h1>{{template "title" .}}</h1>
+    <nav aria-label="Repository navigation">
+        {{$root := or .Props.RepoRoot "./"}}
+        <a href="{{$root}}"{{if eq .Props.Layout "project"}} aria-current="page"{{end}}>About</a>
+        <a href="{{$root}}files.html"{{if eq .Props.Layout "gitfiles"}} aria-current="page"{{else if eq .Props.Layout "gitfile"}} aria-current="true"{{end}}>Files</a>
+        <a href="{{$root}}log.html"{{if eq .Props.Layout "gitlog"}} aria-current="page"{{else if eq .Props.Layout "gitcommit"}} aria-current="true"{{end}}>Log</a>
+        <a href="{{$root}}refs.html"{{if eq .Props.Layout "gitrefs"}} aria-current="page"{{end}}>Refs</a>
+    </nav>
+</div>
+<p><samp>https://git.foosoft.net/{{.Props.Repo.Name}}.git</samp></p>
+{{end}}
+
+
+{{define "project"}}
+{{template "header" .}}
+
+{{.Props.Content}}
+
+{{with .Props.Repo.ReadmeHTML}}
+<div class="readme">
+{{.}}
+</div>
+{{end}}
+{{template "footer" .}}
+{{end}}
+
+
+{{define "gitlog"}}
+{{template "header" .}}
+
+<ul class="post">
+    {{range .Props.Repo.Commits}}
+    <li>
+        <span>{{template "datetime" .AuthorDate}}</span>
+        <a href="{{$.Props.RepoRoot}}{{.Page}}">{{.Subject}}</a>
+    </li>
+    {{end}}
+</ul>
+{{template "footer" .}}
+{{end}}
+
+
+{{define "gitfiles"}}
+{{template "header" .}}
+
+<ul class="post">
+    {{range .Props.Repo.Files}}
+    <li>
+        <span><samp>{{.Size}} B</samp></span>
+        <a href="{{$.Props.RepoRoot}}{{.Page}}">{{.Path}}</a>
+    </li>
+    {{end}}
+</ul>
+{{template "footer" .}}
+{{end}}
+
+
+{{define "gitrefs"}}
+{{template "header" .}}
+
+{{with .Props.Repo.Head}}
+<h2>Branch</h2>
+<ul class="post">
+    <li>
+        <span>{{template "datetime" .AuthorDate}}</span>
+        <a href="{{$.Props.RepoRoot}}{{.Page}}">{{$.Props.Repo.Branch}}</a>
+    </li>
+</ul>
+{{end}}
+
+{{with .Props.Repo.Tags}}
+<h2>Tags</h2>
+<ul class="post">
+    {{range .}}
+    <li>
+        <span>{{template "datetime" .Commit.AuthorDate}}</span>
+        {{if .Commit.Page}}<a href="{{$.Props.RepoRoot}}{{.Commit.Page}}">{{.Name}}</a>{{else}}{{.Name}}{{end}}
+    </li>
+    {{end}}
+</ul>
+{{end}}
+{{template "footer" .}}
+{{end}}
+
+
+{{define "gitcommit"}}
+{{template "header" .}}
+
+{{with .Props.Commit}}
+<p>{{template "datetime" .AuthorDate}} / {{.Author}} / <samp>{{.Hash}}</samp></p>
+<pre>{{.Message}}</pre>
+{{end}}
+
+{{.Props.Content}}
+{{template "footer" .}}
+{{end}}
+
+
+{{define "gitfile"}}
+{{template "header" .}}
+
+<h2>{{.Props.Entry.Path}}</h2>
+
+{{.Props.Content}}
 {{template "footer" .}}
 {{end}}

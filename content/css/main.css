@@ -64,24 +64,27 @@ header a.title {
     text-decoration: none;
 }
 
-header nav {
+nav {
     display: flex;
     flex-wrap: wrap;
     gap: 0.25rem 1rem;
+}
+
+header nav {
     margin-top: 0.5rem;
 }
 
-header nav a, header nav a:visited {
+nav a, nav a:visited {
     color: var(--nord8);
     text-decoration: none;
     text-underline-offset: 0.2em;
 }
 
-header nav a[aria-current] {
+nav a[aria-current] {
     color: var(--nord6);
 }
 
-header nav a:hover, header nav a:focus-visible {
+nav a:hover, nav a:focus-visible {
     text-decoration: underline;
 }
 
@@ -102,7 +105,7 @@ h2, h3, h4, h5, h6 {
     margin: 2rem 0 0.75rem;
 }
 
-h1, h2, h3, h4, h5, h6, strong, b {
+h1, h2, h3, h4, h5, h6, strong, b, th {
     color: var(--nord6);
 }
 
@@ -124,7 +127,7 @@ a:focus-visible {
     outline-offset: 0.15rem;
 }
 
-time, pre, code, kbd {
+time, pre, code, kbd, samp {
     font-family: monospace;
     font-size: 0.9rem;
 }
@@ -173,6 +176,41 @@ ul.post li span {
 
 .image-with-list {
     display: flex;
+}
+
+table {
+    display: block;
+    overflow-x: auto;
+}
+
+th, td {
+    padding: 0.25rem 0.75rem 0.25rem 0;
+    text-align: left;
+}
+
+.heading {
+    align-items: baseline;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    justify-content: space-between;
+    margin-bottom: 1.34rem;
+}
+
+.heading h1 {
+    margin-bottom: 0;
+}
+
+.readme > h1:first-child {
+    display: none;
+}
+
+.add {
+    color: var(--nord14);
+}
+
+.del {
+    color: var(--nord11);
 }
 
 @media (max-width: 600px) {

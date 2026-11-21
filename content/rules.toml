@@ -6,3 +6,9 @@ props.Layout = "page"
 accept = ["posts/*/*.md"]
 props.Collection = "posts"
 props.Feed = "posts"
+
+[[apply]]
+accept = ["projects/*/index.md"]
+props.Layout = "project"
+props.Collection = "projects"
+props.Branch = "master"

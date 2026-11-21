@@ -18,6 +18,7 @@ import (
 	"go.foosoft.net/goldsmith/filters/condition"
 	"go.foosoft.net/goldsmith/plugins/collection"
 	"go.foosoft.net/goldsmith/plugins/frontmatter"
+	"go.foosoft.net/goldsmith/plugins/gitrepo"
 	"go.foosoft.net/goldsmith/plugins/layout"
 	"go.foosoft.net/goldsmith/plugins/livejs"
 	"go.foosoft.net/goldsmith/plugins/markdown"
@@ -87,6 +88,7 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 	errs := gs.Begin(contentDir).
 		Chain(rule.New()).
 		Chain(frontmatter.New()).
+		Chain(gitrepo.New(filepath.Dir(contentDir))).
 		Chain(markdown.NewWithGoldmark(gm)).
 		Chain(syndicate.New(baseUrl, "Feed").WithFeed("posts", feedConfig)).
 		Chain(collection.New().Comparer(collectionComparer)).
