@@ -15,7 +15,7 @@ This website has been rebuilt more times than I care to count. The stack evolved
 *   Bending the generator to work with your desired directory layout led to complexity and pain.
 *   Content generation was slow or non-reproducible between rebuilds.
 
-Out of all the static site generators I evaluated, Metalsmith came the closest to what I needed. I could finally begin to see a path forward to a homepage structured the way I wanted. Unfortunately, Metalsmith was quite temperamental due to shortcuts added in the pipeline design in what I can only assume to be an attempt to make the generator easier to use. It became clear to me that I needed to build my own tooling to get the results I could be truly satisfied with. [Goldsmith](https://git.sr.ht/~foosoft/goldsmith), my Go-based static generator, was born in late 2015.
+Out of all the static site generators I evaluated, Metalsmith came the closest to what I needed. I could finally begin to see a path forward to a homepage structured the way I wanted. Unfortunately, Metalsmith was quite temperamental due to shortcuts added in the pipeline design in what I can only assume to be an attempt to make the generator easier to use. It became clear to me that I needed to build my own tooling to get the results I could be truly satisfied with. [Goldsmith](https://github.com/FooSoft/goldsmith), my Go-based static generator, was born in late 2015.
 
 ## Goals
 
